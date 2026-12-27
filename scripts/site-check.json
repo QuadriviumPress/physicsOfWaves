@@ -1,5 +1,7 @@
 {
   "search": {
     "ch-01-harmonic-oscillation": true
-  }
+  },
+  "maxWebBytes": 15000000,
+  "maxExportBytes": 1000000
 }

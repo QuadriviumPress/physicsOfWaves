@@ -71,5 +71,7 @@ site:
     - title: LibreTexts edition
       url: https://phys.libretexts.org/Bookshelves/Waves_and_Acoustics/The_Physics_of_Waves_(Goergi)
   nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
     - title: Sources & Attribution
       url: https://github.com/QuadriviumPress/physicsOfWaves/blob/main/SOURCES.md
