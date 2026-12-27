@@ -1413,7 +1413,7 @@ The focusing property of a lens can be used to project an image of an object on 
 :::{figure} ../images/lt-33319-clipboard_e5ad44c326e9120f541f44b5a2ecbe9c6.png
 :label: fig-11-40
 :enumerator: 11.40
-:alt: Figure
+:alt: Rays from a point on the object converge through a convex lens to a point on the screen. The lens separates distances d₁ and d₂.
 :::
 
 the object is focused back to a single point on the screen. As in $Figures \text { } 11.36$ and $11.37$, the distances satisfy the thin lens formula, 

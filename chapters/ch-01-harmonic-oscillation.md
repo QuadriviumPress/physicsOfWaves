@@ -881,7 +881,7 @@ Note that we could have just as easily taken our complex solution to be $e^{+i\o
 :::{figure} ../images/lt-24242-screen_shot_2021-04-27_at_11.53.30_pm.png
 :label: fig-1-9
 :enumerator: 1.9
-:alt: Figure
+:alt: A rotating point in the complex plane projects onto an axis to trace a sinusoid over time.
 
 :::
 
@@ -896,14 +896,14 @@ $$
 :::{figure} ../images/lt-24243-screen_shot_2021-04-27_at_11.55.19_pm.png
 :label: fig-1-10
 :enumerator: 1.10
-:alt: Figure
+:alt: An inductor and capacitor form a closed loop. Below, a mass attached to a spring models the same oscillation.
 
 :::
 
 :::{figure} ../images/lt-24244-screen_shot_2021-04-27_at_11.56.15_pm.png
 :label: fig-1-11
 :enumerator: 1.11
-:alt: Figure
+:alt: Circuit diagrams mark the capacitor plates with opposite charges and show the current direction and voltage relative to ground.
 
 :::
 
@@ -945,7 +945,7 @@ The correspondence between the two systems is the following:
 :::{figure} ../images/lt-24245-screen_shot_2021-04-27_at_11.58.17_pm.png
 :label: fig-1-12
 :enumerator: 1.12
-:alt: Figure
+:alt: The mechanical and electrical variables correspond in pairs. Mass maps to inductance, spring stiffness to inverse capacitance, and displacement to charge.
 
 :::
 
@@ -1030,7 +1030,7 @@ One more example may be useful. Let us consider the torsion pendulum, shown in [
 :::{figure} ../images/lt-24246-screen_shot_2021-04-28_at_12.10.53_am.png
 :label: fig-1-14
 :enumerator: 1.14
-:alt: Figure
+:alt: A horizontal bar hangs from a vertical wire. From above, the bar turns through angle θ from its equilibrium position.
 
 :::
 
@@ -1085,7 +1085,7 @@ where $x(t)$ is the function described by [1.126](#eq-1-126), [1.128](#eq-1-128)
 :::{figure} ../images/lt-24248-screen_shot_2021-04-28_at_12.18.41_am.png
 :label: fig-1-15
 :enumerator: 1.15
-:alt: Figure
+:alt: Two sinusoidal displacement graphs show how changing the time origin shifts the phase without changing the period.
 
 :::
 
@@ -1094,7 +1094,7 @@ Like the harmonic oscillator, this system oscillates regularly and indefinitely.
 :::{figure} ../images/lt-24249-screen_shot_2021-04-28_at_12.19.36_am.png
 :label: fig-1-16
 :enumerator: 1.16
-:alt: Figure
+:alt: The solid displacement curve oscillates twice as fast as the dotted reference curve and has a smaller amplitude.
 
 :::
 

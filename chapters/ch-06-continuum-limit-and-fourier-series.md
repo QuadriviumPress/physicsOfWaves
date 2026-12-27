@@ -105,7 +105,7 @@ Equation [6.8](#eq-6-8) is called the Fourier series for a function satisfying [
 :::{figure} ../images/lt-33584-clipboard_eb79f99020141fc62e62a83cf38881cf7.png
 :label: fig-6-1
 :enumerator: 6.1
-:alt: Figure
+:alt: The string is fixed at the left wall. Its right end is attached to a massless ring free to slide along a vertical rod.
 
 :::
 

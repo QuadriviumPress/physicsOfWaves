@@ -55,7 +55,7 @@ which gives a complete description of the motion of the string.
 :::{figure} ../images/lt-32886-clipboard_ec5b9c9bb8c0ae21e2fba16d99f112485.png
 :label: fig-12-11
 :enumerator: 12.11
-:alt: Figure
+:alt: A laptop icon marks the accompanying computer demonstration of polarization.
 
 :::
 
@@ -970,7 +970,7 @@ The vector $\hat{z}-\hat{r}(\hat{r} \cdot \hat{z})$ is the component of $\hat{z}
 :::{figure} ../images/lt-32979-clipboard_e722a88257bc70109f6be0999c93c93c4.png
 :label: fig-12-13
 :enumerator: 12.13
-:alt: Evidently, the magnitude of \hat{z}-\hat{r}(\hat{r} \cdot \hat{z}) is \sin \theta. This means that the intensity of the electromagnetic wave at an angle \theta from the z axis is proportional to \sin ^{2} \theta. The intensity pattern can be conveniently represented in polar coordinates, where we…
+:alt: Subtracting the projection of the vertical unit vector along the radial direction leaves a perpendicular vector of length sin θ.
 
 Evidently, the magnitude of $\hat{z}-\hat{r}(\hat{r} \cdot \hat{z})$ is $\sin \theta$. This means that the intensity of the electromagnetic wave at an angle $\theta$ from the $z$ axis is proportional to $\sin ^{2} \theta$. The intensity pattern can be conveniently represented in polar coordinates, where we plot the intensity as a function of $\theta$. The result is shown below. This is the “antenna pattern” for the oscillating
 :::
