@@ -8,6 +8,8 @@ label: ch-10-signals-and-fourier-analysis
 
 # 10. Signals and Fourier Analysis
 
+[Chapter checklist](#review-10-checklist) · [Problems](#review-10-problems)
+
 Traveling waves with a definite frequency carry energy but no information. They are just there, always have been and always will be. To send information, we must send a nonharmonic signal.
 
 ::::{admonition} Chapter Preview
@@ -936,6 +938,9 @@ _____________________
 
 <sup>7</sup>Notice that the result is inversely proportional to the electron mass. This is why we are concentrating on electrons rather than protons. The protons don’t move as fast!
 
+(review-10-checklist)=
+## Review
+
 ::::{admonition} Chapter Checklist
 :class: checklist
 
@@ -954,6 +959,7 @@ You should now be able to:
 6. Understand the effect of free charges on the dispersion relation of electromagnetic waves.
 ::::
 
+(review-10-problems)=
 ## Problems
 
 ::::{exercise}

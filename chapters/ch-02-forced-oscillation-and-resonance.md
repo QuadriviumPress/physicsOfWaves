@@ -8,6 +8,8 @@ label: ch-02-forced-oscillation-and-resonance
 
 # 2. Forced Oscillation and Resonance
 
+[Chapter checklist](#review-02-checklist) · [Problems](#review-02-problems)
+
 The forced oscillation problem will be crucial to our understanding of wave phenomena. Complex exponentials are even more useful for the discussion of damping and forced oscillations. They will help us to discuss forced oscillations without getting lost in algebra.
 
 ::::{admonition} Chapter Preview
@@ -406,6 +408,9 @@ In between, at least two of the three terms on the left-hand side of [2.41](#eq-
 
 Try it! There is no substitute for actually doing this experiment. It will really give you a feel for what resonance is all about. Start by moving your hand at a very low frequency, so that the block stays in phase with the motion of your hand. Then very gradually increase the frequency. If you change the frequency slowly enough, the contributions from the transient free oscillation will be small, and you will stay near the steady state solution. As the frequency increases, you will first see that because of friction, the block starts to lag behind your hand. As you go through resonance, this lag will increase and go through $90^{\circ}$. Finally at very high frequency, the block will be $180^{\circ}$ out of phase with your hand and its displacement (the amplitude of its motion) will be very small.
 
+(review-02-checklist)=
+## Review
+
 ::::{admonition} Chapter Checklist
 :class: checklist
 
@@ -420,6 +425,7 @@ You should now be able to:
 4. Feel it in your bones!
 ::::
 
+(review-02-problems)=
 ## Problems
 
 ::::{exercise}

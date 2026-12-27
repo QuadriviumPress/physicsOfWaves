@@ -8,6 +8,8 @@ label: ch-13-interference-and-diffraction
 
 # 13. Interference and Diffraction
 
+[Chapter checklist](#review-13-checklist) · [Problems](#review-13-problems)
+
 A “beam” of light is very familiar. A laser pointer, for example, produces a pattern of light that is almost like a transverse section of a plane wave. But not quite. The laser beam spreads as it travels. You might think that this is simply due to the imperfections in the laser. But, in fact, no matter how hard you try to perfect your laser, you cannot avoid some spreading. The problem is “diffraction.”
 
 Interference is a crucial part of the physics of diffraction. We have seen it already in one-dimensional situations such as interferometers and reflection from thin films. Here we begin to see what amazing things it does in more than one dimension.
@@ -1216,6 +1218,9 @@ Thus the contribution to scattering from all of the planes of lattice points add
 
 This physical interpretation goes with the name “Bragg scattering.” The planes, [13.123](#eq-13-123) (or [13.126](#eq-13-126)) are the Bragg planes of the crystal. Note that as the vector $\vec{d}$ in the dual lattice gets longer, the corresponding Bragg planes get closer together, but they are also less dense, containing fewer scattering centers per unit area. Generally the scattering is weaker for large $|\vec{d}|$.
 
+(review-13-checklist)=
+## Review
+
 ::::{admonition} Chapter Checklist
 :class: checklist
 
@@ -1236,6 +1241,7 @@ You should now be able to:
 7. Understand how a zone plate can focus a plane wave.
 ::::
 
+(review-13-problems)=
 ## Problems
 
 ::::{exercise}

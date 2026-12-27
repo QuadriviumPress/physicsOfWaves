@@ -255,12 +255,35 @@ def link_prose(text: str, labels: set[str]) -> tuple[str, int]:
     return text, n
 
 
+def add_review_links(text, path):
+    """Handle both raw LibreTexts headings and the standardized checklist."""
+    chapter = path.name.split("-")[1]
+    target = f"review-{chapter}-problems"
+    heading = PROBLEMS_HEAD_RE.search(text)
+    if not heading or f"({target})=" in text:
+        return text
+    title = heading[0].rstrip()
+    if title == "Problems":
+        text = text[:heading.start()] + "## " + text[heading.start():]
+    text = text[:heading.start()] + f"({target})=\n" + text[heading.start():]
+    nav = f"[Problems](#{target})"
+    checklist = re.search(r"^(?:[:]{4}\{admonition\} |##+ (?:\d+\.\d+: )?)Chapter Checklist$", text, re.M)
+    if checklist:
+        label = f"review-{chapter}-checklist"
+        # The HTML theme renders IDs on headings but not on admonitions.
+        review = "## Review\n\n" if checklist[0].startswith(":") else ""
+        text = text[:checklist.start()] + f"({label})=\n{review}" + text[checklist.start():]
+        nav = f"[Chapter checklist](#{label}) · {nav}"
+    return re.sub(r"^# .+$", lambda m: f"{m[0]}\n\n{nav}", text, count=1, flags=re.M)
+
+
 def main() -> int:
     paths = sorted(CHAPTERS.glob("ch-*.md"))
     total = 0
     for path in paths:
         text = path.read_text(encoding="utf-8")
         new, count = wrap_chapter(text)
+        new = add_review_links(new, path)
         if new != text:
             path.write_text(new, encoding="utf-8")
         print(f"{path.name}: {count} exercises")

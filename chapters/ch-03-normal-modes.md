@@ -8,6 +8,8 @@ label: ch-03-normal-modes
 
 # 3. Normal Modes
 
+[Chapter checklist](#review-03-checklist) · [Problems](#review-03-problems)
+
 Systems with several degrees of freedom appear to be much more complicated than the simple harmonic oscillator. What we will see in this chapter is that this is an illusion. When we look at it in the right way, we can see the simple oscillators inside the more complicated system.
 
 ::::{admonition} Chapter Preview
@@ -1347,6 +1349,9 @@ $$
 The average power lost to friction in the example of 3.140.
 :::
 
+(review-03-checklist)=
+## Review
+
 ::::{admonition} Chapter Checklist
 :class: checklist
 
@@ -1375,6 +1380,7 @@ You should now be able to:
 11. * Explicitly solve forced oscillation problems with or without damping for systems with three or fewer degrees of freedom.
 ::::
 
+(review-03-problems)=
 ## Problems
 
 ::::{exercise}

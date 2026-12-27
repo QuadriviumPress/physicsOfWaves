@@ -8,6 +8,8 @@ label: ch-07-longitudinal-oscillations-and-sound
 
 # 7. Longitudinal Oscillations and Sound
 
+[Chapter checklist](#review-07-checklist) · [Problems](#review-07-problems)
+
 Transverse oscillations of a continuous system are easy to visualize because you can see directly the function that describes the displacement. The mathematics of longitudinal oscillations of a continuous linear space translation invariant system is the same. It must be, because it is completely determined by the space translation invariance. But the physics is different.
 
 ::::{admonition} Chapter Preview
@@ -485,6 +487,9 @@ ___________________
 
 <sup>3</sup>See, for example, Halliday and Resnick.
 
+(review-07-checklist)=
+## Review
+
 ::::{admonition} Chapter Checklist
 :class: checklist
 
@@ -499,6 +504,7 @@ You should now be able to:
 4. Be able to use the Helmholtz approximation to estimate the frequency of the lowest mode of a bottle.
 ::::
 
+(review-07-problems)=
 ## Problems
 
 ::::{exercise}

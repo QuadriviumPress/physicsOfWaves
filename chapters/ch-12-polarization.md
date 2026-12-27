@@ -8,6 +8,8 @@ label: ch-12-polarization
 
 # 12. Polarization
 
+[Chapter checklist](#review-12-checklist) · [Problems](#review-12-problems)
+
 In this chapter, we return to (9.46)-(9.48) and examine the consequences of Maxwell’s equations in a homogeneous material for a general traveling electromagnetic plane wave. The extra complication is polarization.
 
 ::::{admonition} Chapter Preview
@@ -1085,6 +1087,9 @@ __________________
 
 <sup>5</sup> This equation makes use of δ-function notation. To a physicist, a δ-function δ(x) is just a function that has area 1 and is so sharply peaked around x = 0 that we don’t care exactly what it looks like. All that matters is the area and where the peak is. The δ3 ~ ¡ ~r − R(t) ¢ in the equation is actually the product of three delta functions, for the x, y and z components, and just tells you that ~r = (x, y, z) = R~(t) = ¡ X(t), Y (t), Z(t) ¢ — that is that the particle is moving along the trajectory R~(t). For a mathematical discussion of the δ-function you can look at [http://mathworld.wolfram.com/DeltaFunction.html](http://mathworld.wolfram.com/DeltaFunction.html). But don’t be frightened. It is just a simple device for ignoring small details that we don’t care about. If you translate the integral into words or pictures, it may help.
 
+(review-12-checklist)=
+## Review
+
 ::::{admonition} Chapter Checklist
 :class: checklist
 
@@ -1105,6 +1110,7 @@ You should now be able to:
 7. Calculate the reflection and transmission of a plane electromagnetic wave from a plane boundary between dielectrics for any angle and find and explain Brewster's angle.
 ::::
 
+(review-12-problems)=
 ## Problems
 
 ::::{exercise}

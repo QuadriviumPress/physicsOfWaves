@@ -8,6 +8,8 @@ label: ch-09-the-boundary-at-infinity
 
 # 9. The Boundary at Infinity
 
+[Chapter checklist](#review-09-checklist) · [Problems](#review-09-problems)
+
 Although the wave phenomena we can see in the laboratory live in finite regions of space, it is often convenient to analyze them as if the traveling waves come in from and go out to infinity. We have described traveling waves in infinite translation invariant systems. But traveling waves are more complicated and more interesting in systems in which there are boundaries that break the translation symmetry.
 
 ::::{admonition} Chapter Preview
@@ -849,6 +851,9 @@ $$
 
 In qualitative terms, the reflection vanishes because of a destructive interference between the reflected waves from the two boundaries. This has practical applications to nonreflective coatings for optical components.
 
+(review-09-checklist)=
+## Review
+
 ::::{admonition} Chapter Checklist
 :class: checklist
 
@@ -865,6 +870,7 @@ You should now be able to:
 5. *Use transfer matrices to simplify the analysis of scattering from more than one boundary.
 ::::
 
+(review-09-problems)=
 ## Problems
 
 ::::{exercise}

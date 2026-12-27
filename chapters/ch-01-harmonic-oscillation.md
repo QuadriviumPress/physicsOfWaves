@@ -8,6 +8,8 @@ label: ch-01-harmonic-oscillation
 
 # 1. Harmonic Oscillation
 
+[Chapter checklist](#review-01-checklist) · [Problems](#review-01-problems)
+
 Oscillators are the basic building blocks of waves. We begin by discussing the harmonic oscillator. We will identify the general principles that make the harmonic oscillator so special and important. To make use of these principles, we must introduce the mathematical device of complex numbers. But the advantage of introducing this mathematics is that we can understand the solution to the harmonic oscillator problem in a new way. We show that the properties of linearity and time translation invariance lead to solutions that are complex exponential functions of time.
 
 ::::{admonition} Chapter Preview
@@ -1108,6 +1110,9 @@ Motion of the nonlinear oscillator for initial velocity $v/2$, with the $v$ solu
 
 Then, because of linearity, we can build up any solution as a linear combination of the basis solutions. In a situation like [1.125](#eq-1-125), we do not have this option.
 
+(review-01-checklist)=
+## Review
+
 ::::{admonition} Chapter Checklist
 :class: checklist
 
@@ -1132,6 +1137,7 @@ You should now be able to:
 9. Understand time translation invariance in nonlinear systems.
 ::::
 
+(review-01-problems)=
 ## Problems
 
 ::::{exercise}

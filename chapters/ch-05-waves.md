@@ -8,6 +8,8 @@ label: ch-05-waves
 
 # 5. Waves
 
+[Chapter checklist](#review-05-checklist) · [Problems](#review-05-problems)
+
 The climax of this book comes early. Here we identify the crucial features of a system that supports waves — space translation invariance and local interactions.
 
 ::::{admonition} Chapter Preview
@@ -855,6 +857,9 @@ _____________________
 
 <sup>6</sup>This is not exactly true, however. Relativity imposes constraints. See chapter 11.
 
+(review-05-checklist)=
+## Review
+
 ::::{admonition} Chapter Checklist
 :class: checklist
 
@@ -873,6 +878,7 @@ You should now be able to:
 6. Analyze space translation invariant systems of coupled $LC$ circuits.
 ::::
 
+(review-05-problems)=
 ## Problems
 
 ::::{exercise}

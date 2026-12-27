@@ -8,6 +8,8 @@ label: ch-11-two-and-three-dimensions
 
 # 11. Two and Three Dimensions
 
+[Chapter checklist](#review-11-checklist) · [Problems](#review-11-problems)
+
 The concepts of space translation invariance and local interactions can be extended to systems with more than one space dimension in a straightforward way. But in two and three dimensions, these ideas alone are not enough to determine the normal modes of an arbitrary system. One needs extra tricks, or plain hard work.
 
 ::::{admonition} Chapter Preview
@@ -1747,6 +1749,9 @@ ____________________
 
 <sup>8</sup>If you have seen spherical coordinates, you may remember that you cannot compute the Laplacian, $\vec{\nabla} \cdot \vec{\nabla}$, simply as $\frac{\partial^{2}}{\partial r^{2}}$. You don’t need to remember the details here because we compute it from scratch for the function, $\chi(|\vec{r}|, t)$.
 
+(review-11-checklist)=
+## Review
+
 ::::{admonition} Chapter Checklist
 :class: checklist
 
@@ -1771,6 +1776,7 @@ You should now be able to:
 9. Solve problems involving spherical waves where the displacement involves only $r$ and $t$;
 ::::
 
+(review-11-problems)=
 ## Problems
 
 ::::{exercise}

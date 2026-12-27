@@ -8,6 +8,8 @@ label: ch-06-continuum-limit-and-fourier-series
 
 # 6. Continuum Limit and Fourier Series
 
+[Chapter checklist](#review-06-checklist) · [Problems](#review-06-problems)
+
 “Continuous” is in the eye of the beholder. Most systems that we think of as continuous are actually made up of discrete pieces. In this chapter, we show that a discrete system can look continuous at distance scales much larger than the separation between the parts. We will also explore the physics and mathematics of Fourier series.
 
 ::::{admonition} Chapter Preview
@@ -249,6 +251,9 @@ _____________________
 
 <sup>2</sup>This is why transverse oscillations are easier to visualize than longitudinal oscillations — compare with [7.5](#eq-7-5).
 
+(review-06-checklist)=
+## Review
+
 ::::{admonition} Chapter Checklist
 :class: checklist
 
@@ -259,6 +264,7 @@ You should now be able to:
 2. Use the Fourier series to set up and solve the initial value problem for a massive string with various boundary conditions.
 ::::
 
+(review-06-problems)=
 ## Problems
 
 ::::{exercise}

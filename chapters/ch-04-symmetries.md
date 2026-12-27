@@ -8,6 +8,8 @@ label: ch-04-symmetries
 
 # 4. Symmetries
 
+[Chapter checklist](#review-04-checklist) · [Problems](#review-04-problems)
+
 Symmetry is an important concept in physics and mathematics (and art!). In this chapter, we show how the mathematics of symmetry can be used to simplify the analysis of the normal modes of symmetrical systems.
 
 ::::{admonition} Chapter Preview
@@ -465,6 +467,9 @@ _____________________
 
 <sup>4</sup>Even this is not the most general possibility. In general, we might have to consider sets of modes that go into one another under matrix multiplication. That is not necessary here because the symmetry transformations all commute with one another.
 
+(review-04-checklist)=
+## Review
+
 ::::{admonition} Chapter Checklist
 :class: checklist
 
@@ -473,6 +478,7 @@ You should now be able to:
 1. Apply symmetry arguments to find the normal modes of systems of coupled oscillators by finding the eigenvalues and eigenvectors of the symmetry matrix.
 ::::
 
+(review-04-problems)=
 ## Problems
 
 ::::{exercise}
