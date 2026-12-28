@@ -1,4 +1,6 @@
 version: 1
+# Shared navigation, theme and link rules. Run npm ci first.
+extends: node_modules/@quadriviumpress/myst-tools/myst.base.yml
 project:
   id: physics-of-waves
   title: The Physics of Waves
@@ -14,15 +16,6 @@ project:
     content: CC-BY-NC-SA-4.0
   open_access: true
   github: QuadriviumPress/physicsOfWaves
-  error_rules:
-    # Remote hosts often answer 403, 404, or 5xx to the CI checker even when the
-    # page is fine in a browser. Internal links and missing files still fail.
-    - rule: link-resolves
-      severity: ignore
-      keys:
-        - "{http,https}://**"
-    - rule: doi-link-valid
-      severity: ignore
   keywords:
     - waves
     - vibrations
@@ -59,7 +52,6 @@ project:
     - file: SOURCES.md
       searchable: false
 site:
-  template: book-theme
   title: The Physics of Waves
   options:
     favicon: images/favicon.svg
@@ -71,8 +63,3 @@ site:
   actions:
     - title: LibreTexts edition
       url: https://phys.libretexts.org/Bookshelves/Waves_and_Acoustics/The_Physics_of_Waves_(Goergi)
-  nav:
-    - title: Book catalogue
-      url: https://quadriviumpress.github.io/
-    - title: Sources & Attribution
-      url: /sources
