@@ -294,20 +294,22 @@ $$
 
 The equation of motion for the undamped harmonic oscillator, [1.3](#eq-1-3), has this form with α = m, β = 0 and γ = K. Solutions to [1.32](#eq-1-32) have the property that
 
-If x(t) is a solution, x(t + a) will be a solution also.
-
 $$
-\frac{d}{dt}x(t + a) = [\frac{d}{dt}(t + a)] [\frac{d}{dt'}x(t')]_{t'=t+a} = [\frac{d}{dt'}x(t')]_{t'=t+a} \tag{1.33} \label{eq-1-33}
+\text{If } x(t) \text{ is a solution, } x(t + a) \text{ will be a solution also.} \tag{1.33} \label{eq-1-33}
 $$
 
-The physical reason for [1.33](#eq-1-33) is that we can change the initial setting on our clock and the physics will look the same. The solution $x(t + a)$ can be obtained from the solution $x(t)$ by changing the clock setting by a. The time label has been “translated” by a. We will refer to the property, [1.33](#eq-1-33), as**time translation invariance.**
+$$
+\frac{d}{dt}x(t + a) = [\frac{d}{dt}(t + a)] [\frac{d}{dt'}x(t')]_{t'=t+a} = [\frac{d}{dt'}x(t')]_{t'=t+a} \tag{1.34} \label{eq-1-34}
+$$
+
+The physical reason for [1.33](#eq-1-33) is that we can change the initial setting on our clock and the physics will look the same. The solution $x(t + a)$ can be obtained from the solution $x(t)$ by changing the clock setting by a. The time label has been “translated” by a. We will refer to the property, [1.33](#eq-1-33), as **time translation invariance.**
 
 Most physical systems that you can think of are time translation invariant in the absence of an external force. To get an oscillator without time translation invariance, you would have to do something rather bizarre, such as somehow making the spring constant depend on time.
 
 For the free motion of the harmonic oscillator, although the equation of motion is certainly time translation invariant, the manifestation of time translation invariance on the solution, [1.6](#eq-1-6) is not as simple as it could be. The two parts of the solution, one proportional to $\cos (ωt)$ and the other to $\sin (ωt)$, get mixed up when the clock is reset. For example,
 
 $$
-\cos[ω(t + a)] = (\cos ωa) (\cos ωt) − (\sin ωa) (\sin ωt). \tag{1.34} \label{eq-1-34}
+\cos[ω(t + a)] = (\cos ωa) (\cos ωt) − (\sin ωa) (\sin ωt). \tag{1.35} \label{eq-1-35}
 $$
 
 It will be very useful to find another way of writing the solution that behaves more simply under resetting of the clocks. To do this, we will have to work with complex numbers.
@@ -315,13 +317,13 @@ It will be very useful to find another way of writing the solution that behaves 
 To motivate the introduction of complex numbers, we will begin by exhibiting the relation between simple harmonic motion and uniform circular motion. Consider uniform circular motion in the x-y plane around a circle centered at the origin, $x = y = 0$, with radius R and with clockwise velocity $v = Rω$. The x and y coordinates of the motion are
 
 $$
-x(t) = R \cos(ωt − φ), y(t) = −R \sin(ωt − φ), \tag{1.35} \label{eq-1-35}
+x(t) = R \cos(ωt − φ), y(t) = −R \sin(ωt − φ), \tag{1.36} \label{eq-1-36}
 $$
 
-where $φ$ is the counterclockwise angle in radians of the position at $t = 0$ from the positive x axis. The $x(t)$ in [1.35](#eq-1-35) is identical to the $x(t)$ in [1.6](#eq-1-6) with
+where $φ$ is the counterclockwise angle in radians of the position at $t = 0$ from the positive x axis. The $x(t)$ in [1.36](#eq-1-36) is identical to the $x(t)$ in [1.6](#eq-1-6) with
 
 $$
-x(0) = R \cos φ , x'(0) = ωR \sin φ . \tag{1.36} \label{eq-1-36}
+x(0) = R \cos φ , x'(0) = ωR \sin φ . \tag{1.37} \label{eq-1-37}
 $$
 
 Simple harmonic motion is equivalent to **one component** of uniform circular motion. This relation is illustrated in [figure 1.4](#fig-1-4) and in program 1-1 on the programs disk. As the point moves around the circle at constant velocity, $Rω$, the $x$ coordinate executes simple harmonic motion with angular velocity $ω$. If we wish, we can choose the two constants required to fix the solution of [1.3](#eq-1-3) to be $R$ and $φ$, instead of $x(0)$ and $x'(0)$. In this language, the action of resetting of the clock is more transparent. Resetting the clock changes the value of $φ$ without changing anything else.
@@ -339,10 +341,10 @@ The relation between uniform circular motion and simple harmonic motion.
 The simplest possible behavior for a solution $z(t)$ under time translation is
 
 $$
-z(t + a) = h(a) z(t). \tag{1.37} \label{eq-1-37}
+z(t + a) = h(a) z(t). \tag{1.38} \label{eq-1-38}
 $$
 
-That is, we would like to find a solution that reproduces itself up to an overall constant, $h(a)$ when we reset our clocks by $a$. Because we are always free to multiply a solution of a homogeneous linear equation of motion by a constant, the change from $z(t)$ to $h(a) z(t)$ doesn’t amount to much. We will call a solution satisfying [1.37](#eq-1-37) an “irreducible<sup>3</sup> solution” with respect to time translations, because its behavior under time translations (resettings of the clock) is as simple as it can possibly be.
+That is, we would like to find a solution that reproduces itself up to an overall constant, $h(a)$ when we reset our clocks by $a$. Because we are always free to multiply a solution of a homogeneous linear equation of motion by a constant, the change from $z(t)$ to $h(a) z(t)$ doesn’t amount to much. We will call a solution satisfying [1.38](#eq-1-38) an “irreducible<sup>3</sup> solution” with respect to time translations, because its behavior under time translations (resettings of the clock) is as simple as it can possibly be.
 
 It turns out that for systems whose equations of motion are linear and time translation invariant, as we will see in more detail below, we can always find irreducible solutions that
 
@@ -350,20 +352,20 @@ It turns out that for systems whose equations of motion are linear and time tran
 
 *<sup>3</sup>The word “irreducible” is borrowed from the theory of group representations. In the language of group theory, the irreducible solution is an “irreducible representation of the translation group.” It just means “as simple as possible.”*
 
-have the property, [1.37](#eq-1-37). However, for simple harmonic motion, this requires complex numbers. You can see this by noting that changing the clock setting by $π/ω$ just changes the sign of the solution with angular frequency $ω$, because both the $\cos$ and $\sin$ terms change sign:
+have the property, [1.38](#eq-1-38). However, for simple harmonic motion, this requires complex numbers. You can see this by noting that changing the clock setting by $π/ω$ just changes the sign of the solution with angular frequency $ω$, because both the $\cos$ and $\sin$ terms change sign:
 
 $$
-\cos(ωt + π) = − \cos ωt, \sin(ωt + π) = − \sin ωt. \tag{1.38} \label{eq-1-38}
+\cos(ωt + π) = − \cos ωt, \sin(ωt + π) = − \sin ωt. \tag{1.39} \label{eq-1-39}
 $$
 
 But then from [1.38](#eq-1-38) and [1.39](#eq-1-39), we can write
 
 $$
-−z(t) = z(t + π/ω) = z(t + π/2ω + π/2ω) \tag{1.39} \label{eq-1-39}
+−z(t) = z(t + π/ω) = z(t + π/2ω + π/2ω) \tag{1.40} \label{eq-1-40}
 $$
 
 $$
-= h(π/2ω) z(t + π/2ω) = h(π/2ω)^2 z(t). \tag{1.40} \label{eq-1-40}
+= h(π/2ω) z(t + π/2ω) = h(π/2ω)^2 z(t).
 $$
 
 Thus we cannot find such a solution unless $h(π/2ω)$ has the property
@@ -450,21 +452,21 @@ z + z' = (a + a') + i(b + b'), \tag{1.46} \label{eq-1-46}
 $$
 
 $$
-z − z' = (a − a') + i(b − b'), \tag{1.47} \label{eq-1-47}
+z − z' = (a − a') + i(b − b'),
 $$
 
 $$
-zz' = (aa' − bb' ) + i(ab' + ba'). \tag{1.48} \label{eq-1-48}
+zz' = (aa' − bb' ) + i(ab' + ba').
 $$
 
 For example:
 
 $$
-(3 + 4i) + (−2 + 7i) = (3 − 2) + (4 + 7)i = 1 + 11i , \tag{1.49} \label{eq-1-49}
+(3 + 4i) + (−2 + 7i) = (3 − 2) + (4 + 7)i = 1 + 11i , \tag{1.47} \label{eq-1-47}
 $$
 
 $$
-(3 + 4i) · (5 + 7i) = (3 · 5 − 4 · 7) + (3 · 7 + 4 · 5)i = −13 + 41i. \tag{1.50} \label{eq-1-50}
+(3 + 4i) · (5 + 7i) = (3 · 5 − 4 · 7) + (3 · 7 + 4 · 5)i = −13 + 41i. \tag{1.48} \label{eq-1-48}
 $$
 
 It is worth playing with complex multiplication and getting to know the complex plane. At this point, you should check out program 1-2.
@@ -472,25 +474,25 @@ It is worth playing with complex multiplication and getting to know the complex 
 Division is more complicated. To divide a complex number $z$ by a real number $r$ is easy; just divide both the real and the imaginary parts by $r$ to get $z/r = a/r + ib/r.$ To divide by a complex number, $z'$, we can use the fact that $z'^* z' = |z'|^2$ is real. If we multiply the numerator and the denominator of $z/z' by z'^*$, we can write:
 
 $$
-z/z' = z'^*z/|z'|^2 = (aa' + bb' )/(a'^2 + b'^2) + i(ba' − ab' )/(a'^2 + b'^2). \tag{1.51} \label{eq-1-51}
+z/z' = z'^*z/|z'|^2 = (aa' + bb' )/(a'^2 + b'^2) + i(ba' − ab' )/(a'^2 + b'^2). \tag{1.49} \label{eq-1-49}
 $$
 
 For example:
 
 $$
-(3 + 4i)/(2 + i) = (3 + 4i) · (2 − i)/5 = (10 + 5i)/5 = 2 + i . \tag{1.52} \label{eq-1-52}
+(3 + 4i)/(2 + i) = (3 + 4i) · (2 − i)/5 = (10 + 5i)/5 = 2 + i . \tag{1.50} \label{eq-1-50}
 $$
 
 With these definitions for the arithmetic operations, the absolute value behaves in a very simple way under multiplication and division. Under multiplication, the absolute value of a product of two complex numbers is the product of the absolute values:
 
 $$
-|z z' | = |z| |z' | . \tag{1.53} \label{eq-1-53}
+|z z' | = |z| |z' | . \tag{1.51} \label{eq-1-51}
 $$
 
 Division works the same way so long as you don’t divide by zero:
 
 $$
-|z/z' | = |z|/|z' | \quad \text{if } z' \neq 0 . \tag{1.54} \label{eq-1-54}
+|z/z' | = |z|/|z' | \quad \text{if } z' \neq 0 . \tag{1.52} \label{eq-1-52}
 $$
 
 Mathematicians call a set of objects on which addition and multiplication are defined and for which there is an absolute value satisfying [1.51](#eq-1-51) and [1.52](#eq-1-52) a division algebra. It is a peculiar (although irrelevant, for us) mathematical fact that the complex numbers are one of only four division algebras, the others being the real numbers and more bizarre things called quaternions and octonions obtained by relaxing the requirements of commutativity and associativity (respectively) of the multiplication laws.
@@ -504,57 +506,57 @@ Note that the complex conjugate of any sum, product, etc, of complex numbers can
 Consider a complex number $z = a + ib$ with absolute value 1. Because $|z| = 1$ implies $a^2 + b^2 = 1$, we can write $a$ and $b$ as the cosine and sine of an angle $θ$.
 
 $$
-z = \cos θ + i\sin θ for |z| = 1 . \tag{1.55} \label{eq-1-55}
+z = \cos θ + i\sin θ for |z| = 1 . \tag{1.53} \label{eq-1-53}
 $$
 
 Because
 
 $$
-\tan θ = \frac{\sin θ}{\cos θ} = \frac{b}{a} \tag{1.56} \label{eq-1-56}
+\tan θ = \frac{\sin θ}{\cos θ} = \frac{b}{a} \tag{1.54} \label{eq-1-54}
 $$
 
 the angle $θ$ is the argument of $z$:
 
 $$
-arg(\cos θ + i\sin θ) = θ . \tag{1.57} \label{eq-1-57}
+arg(\cos θ + i\sin θ) = θ . \tag{1.55} \label{eq-1-55}
 $$
 
 Let us think about $z$ as a function of $θ$ and consider the calculus. The derivative with respect to $θ$ is:
 
 $$
-\frac{∂}{∂θ} (\cos θ + i\sin θ) = − \sin θ + i \cos θ = i(\cos θ + i\sin θ) \tag{1.58} \label{eq-1-58}
+\frac{∂}{∂θ} (\cos θ + i\sin θ) = − \sin θ + i \cos θ = i(\cos θ + i\sin θ) \tag{1.56} \label{eq-1-56}
 $$
 
 A function that goes into itself up to a constant under differentiation is an exponential. In particular, if we had a function of $θ$, $f(θ)$, that satisfied $\frac{∂}{∂θ} f(θ) = kf(θ)$ for real $k$, we would conclude that $f(θ) = e^{kθ}.$ Thus if we want the calculus to work in the same way for complex numbers as for real numbers, we must conclude that
 
 $$
-e^{iθ} = \cos θ + i\sin θ. \tag{1.59} \label{eq-1-59}
+e^{iθ} = \cos θ + i\sin θ. \tag{1.57} \label{eq-1-57}
 $$
 
 We can check this relation by noting that the Taylor series expansions of the two sides are equal. The Taylor expansion of the exponential, cos, and sin functions are:
 
 $$
-e^x = 1 + x + \frac{x^2}{2} + \frac{x^3}{3!} + \frac{x^4}{4!} + … \tag{1.60} \label{eq-1-60}
+e^x = 1 + x + \frac{x^2}{2} + \frac{x^3}{3!} + \frac{x^4}{4!} + … \tag{1.58} \label{eq-1-58}
 $$
 
 $$
-\cos(x) = 1 - \frac{x^2}{2} + \frac{x^4}{4!} + … \tag{1.61} \label{eq-1-61}
+\cos(x) = 1 - \frac{x^2}{2} + \frac{x^4}{4!} + …
 $$
 
 $$
-\sin(x) = x - \frac{x^3}{3!} + … \tag{1.62} \label{eq-1-62}
+\sin(x) = x - \frac{x^3}{3!} + …
 $$
 
 Thus the Taylor expansion of the left side of [1.57](#eq-1-57) is
 
 $$
-1 + iθ + (iθ)^2/2 + (iθ)^3/3! + ... \tag{1.63} \label{eq-1-63}
+1 + iθ + (iθ)^2/2 + (iθ)^3/3! + ... \tag{1.59} \label{eq-1-59}
 $$
 
 while the Taylor expansion of the right side is
 
 $$
-(1 − θ^2/2 + ...) + i(θ − θ^3/6 +...) \tag{1.64} \label{eq-1-64}
+(1 − θ^2/2 + ...) + i(θ − θ^3/6 +...) \tag{1.60} \label{eq-1-60}
 $$
 
 The powers of $i$ in [1.59](#eq-1-59) work in just the right way to reproduce the pattern of minus signs in [1.60](#eq-1-60).
@@ -562,47 +564,47 @@ The powers of $i$ in [1.59](#eq-1-59) work in just the right way to reproduce th
 Furthermore, the multiplication law works properly:
 
 $$
-e^{iθ}e^{iθ'} = (\cos θ + i\sin θ)(\cos θ' + i\sin θ' ) \tag{1.65} \label{eq-1-65}
+e^{iθ}e^{iθ'} = (\cos θ + i\sin θ)(\cos θ' + i\sin θ' ) \tag{1.61} \label{eq-1-61}
 $$
 
 $$
-= (\cos θ \cos θ' − \sin θ \sin θ' ) + i(\sin θ \cos θ' + \cos θ \sin θ' ) \tag{1.66} \label{eq-1-66}
+= (\cos θ \cos θ' − \sin θ \sin θ' ) + i(\sin θ \cos θ' + \cos θ \sin θ' )
 $$
 
 $$
-= \cos(θ + θ' ) + i\sin(θ + θ' ) = e^{i(θ + θ')} . \tag{1.67} \label{eq-1-67}
+= \cos(θ + θ' ) + i\sin(θ + θ' ) = e^{i(θ + θ')} .
 $$
 
 Thus [1.57](#eq-1-57) makes sense in all respects. This connection between complex exponentials and trigonometric functions is called Euler’s Identity. It is extremely useful. For one thing, the logic can be reversed and the trigonometric functions can be “defined” algebraically in terms of complex exponentials:
 
 $$
-\cosθ = \frac{e^{iθ} + e^{-iθ}}{2} \tag{1.68} \label{eq-1-68}
+\cosθ = \frac{e^{iθ} + e^{-iθ}}{2} \tag{1.62} \label{eq-1-62}
 $$
 
 $$
-\sinθ = \frac{e^{iθ} - e^{-iθ}}{2i} = -i \frac{e^{iθ} - e^{-iθ}}{2} \tag{1.69} \label{eq-1-69}
+\sinθ = \frac{e^{iθ} - e^{-iθ}}{2i} = -i \frac{e^{iθ} - e^{-iθ}}{2}
 $$
 
 Using [1.62](#eq-1-62), trigonometric identities can be derived very simply. For example:
 
 $$
-\cos 3θ = Re (e^{3iθ}) = Re ((e^{iθ})^3) = \cos^3 θ − 3 \cos θ \sin^2 θ . \tag{1.70} \label{eq-1-70}
+\cos 3θ = Re (e^{3iθ}) = Re ((e^{iθ})^3) = \cos^3 θ − 3 \cos θ \sin^2 θ . \tag{1.63} \label{eq-1-63}
 $$
 
 Another example that will be useful to us later is:
 
 $$
-\cos(θ + θ') + \cos(θ - θ') = (e^{i(θ+θ')} + e^{−i(θ+θ')} + e^{i(θ-θ')} + e^{−i(θ-θ')}) / 2 \tag{1.71} \label{eq-1-71}
+\cos(θ + θ') + \cos(θ - θ') = (e^{i(θ+θ')} + e^{−i(θ+θ')} + e^{i(θ-θ')} + e^{−i(θ-θ')}) / 2 \tag{1.64} \label{eq-1-64}
 $$
 
 $$
-= (e^{iθ} + e^{-iθ})(e^{iθ'} + e^{-iθ'}) / 2 = 2 \cosθ \cosθ'. \tag{1.72} \label{eq-1-72}
+= (e^{iθ} + e^{-iθ})(e^{iθ'} + e^{-iθ'}) / 2 = 2 \cosθ \cosθ'.
 $$
 
 Every nonzero complex number can be written as the product of a positive real number (its absolute value) and a complex number with absolute value 1. Thus
 
 $$
-z = x + iy = R e^{iθ} where R = |z| , and θ = arg(z). \tag{1.73} \label{eq-1-73}
+z = x + iy = R e^{iθ} where R = |z| , and θ = arg(z). \tag{1.65} \label{eq-1-65}
 $$
 
 In the complex plane, [1.65](#eq-1-65) expresses the fact that a two-dimensional vector can be written either in Cartesian coordinates, $(x, y)$, or in polar coordinates, $(R, θ)$. For example, $\sqrt{3}+i = 2e^{i\pi/6}$; $1 + i = \sqrt{2}e^{i\pi/4}$; $-8i = 8e^{3i\pi/2} = 8e^{-i\pi/2}$. [Figure 1.7](#fig-1-7) shows the complex number $1 + i = \sqrt{2}e^{i\pi/4}$.
@@ -618,13 +620,13 @@ The complex number $1 + i = \sqrt{2}e^{i\pi/4}$.
 The relation, [1.65](#eq-1-65), gives another useful way of thinking about multiplication of complex numbers. If
 
 $$
-z_1 = R_1e^{iθ_1} and z_2 = R_2e^{iθ_2} , \tag{1.74} \label{eq-1-74}
+z_1 = R_1e^{iθ_1} and z_2 = R_2e^{iθ_2} , \tag{1.66} \label{eq-1-66}
 $$
 
 then
 
 $$
-z_1z_2 = R_1R_2e^{i(θ_1+θ_2)} . \tag{1.75} \label{eq-1-75}
+z_1z_2 = R_1R_2e^{i(θ_1+θ_2)} . \tag{1.67} \label{eq-1-67}
 $$
 
 In words, to multiply two complex numbers, you multiply the absolute values and add the arguments. You should now go back and play with program 1-2 with this relation in mind.
@@ -633,7 +635,7 @@ Equation [1.57](#eq-1-57) yields a number of relations that may seem surprising 
 
 ## 1.5: Exponential Solutions
 
-We are now ready to translate the conditions of linearity and time translation invariance into mathematics. What we will see is that the two properties of linearity and time translation invariance lead automatically to irreducible solutions satisfying [1.37](#eq-1-37), and furthermore that these irreducible solutions are just exponential. We do not need to use any other details about the equation of motion to get this result. Therefore our arguments will apply to much more complicated situations, in which there is damping or more degrees of freedom or both. **So long as the system has time translation invariance and linearity, the solutions will be sums of irreducible exponential solutions.**
+We are now ready to translate the conditions of linearity and time translation invariance into mathematics. What we will see is that the two properties of linearity and time translation invariance lead automatically to irreducible solutions satisfying [1.38](#eq-1-38), and furthermore that these irreducible solutions are just exponential. We do not need to use any other details about the equation of motion to get this result. Therefore our arguments will apply to much more complicated situations, in which there is damping or more degrees of freedom or both. **So long as the system has time translation invariance and linearity, the solutions will be sums of irreducible exponential solutions.**
 
 :::{figure} ../images/book-fig-1-8.png
 :label: fig-1-8
@@ -646,13 +648,13 @@ Some special complex exponentials in the complex plane.
 We have seen that the solutions of homogeneous linear differential equations with constant coefficients, of the form,
 
 $$
-M\frac{d^2}{dt^2} x(t) + K x(t) = 0, \tag{1.76} \label{eq-1-76}
+M\frac{d^2}{dt^2} x(t) + K x(t) = 0, \tag{1.68} \label{eq-1-68}
 $$
 
 have the properties of linearity and time translation invariance. The equation of simple harmonic motion is of this form. The coordinates are real, and the constants $M$ and $K$ are real because they are physical things like masses and spring constants. However, we want to allow ourselves the luxury of considering complex solutions as well, so we consider the same equation with complex variables:
 
 $$
-M\frac{d^2}{dt^2} z(t) + K z(t) = 0. \tag{1.77} \label{eq-1-77}
+M\frac{d^2}{dt^2} z(t) + K z(t) = 0. \tag{1.69} \label{eq-1-69}
 $$
 
 Note the relation between the solutions to [1.68](#eq-1-68) and [1.69](#eq-1-69). Because the coefficients $M$ and $K$ are real, for every solution, $z(t)$, of [1.69](#eq-1-69), the complex conjugate, $z(t)^*$, is also a solution. The differential equation remains true when the signs of all the $i$’s are changed.
@@ -660,11 +662,11 @@ Note the relation between the solutions to [1.68](#eq-1-68) and [1.69](#eq-1-69)
 From these two solutions, we can construct two real solutions:
 
 $$
-x_1(t) = Re (z(t)) = (z(t) + z(t)^*) /2 ; \tag{1.78} \label{eq-1-78}
+x_1(t) = Re (z(t)) = (z(t) + z(t)^*) /2 ; \tag{1.70} \label{eq-1-70}
 $$
 
 $$
-x_2(t) = Im (z(t)) = (z(t) − z(t)^*) /2i. \tag{1.79} \label{eq-1-79}
+x_2(t) = Im (z(t)) = (z(t) − z(t)^*) /2i. \tag{1.71} \label{eq-1-71}
 $$
 
 All this is possible because of linearity, which allows us to go back and forth from real to complex solutions by forming linear combinations, as in [1.70](#eq-1-70). These are solutions of [1.68](#eq-1-68). Note that $x_1(t)$ and $x_2(t)$ are just the real and imaginary parts of $z(t)$. **The point is that you can always reconstruct the physical real solutions to the equation of motion from the complex solution. You can do all of the mathematics using complex variables, which makes it much easier. Then at the end you can get the physical solution of interest just by taking the real part of your complex solution.**
@@ -682,61 +684,61 @@ We will solve [1.68](#eq-1-68) using only these two elements. That will allow us
 One way of using linearity is to choose a “basis” set of solutions, $x_j (t)$ for $j = 1$ to $n$ which is “complete” and “linearly independent.” For the harmonic oscillator, two solutions are all we need, so $n = 2.$ But our analysis will be much more general and will apply, for example, to linear systems with more degrees of freedom, so we will leave $n$ free. What “complete” means is that any solution, $z(t)$, (which may be complex) can be expressed as a linear combination of the $x_j (t)$’s,
 
 $$
-z(t) = \displaystyle \sum_{j=1}^n c_jx_j(t). \tag{1.80} \label{eq-1-80}
+z(t) = \displaystyle \sum_{j=1}^n c_jx_j(t). \tag{1.72} \label{eq-1-72}
 $$
 
 What “linearly independent” means is that none of the $x_j (t)$’s can be expressed as a linear combination of the others, so that the only linear combination of the $x_j (t)$’s that vanishes is the trivial combination, with only zero coefficients,
 
 $$
-\displaystyle \sum_{j=1}^n c_jx_j(t) = 0 ⇒ c_j = 0. \tag{1.81} \label{eq-1-81}
+\displaystyle \sum_{j=1}^n c_jx_j(t) = 0 ⇒ c_j = 0. \tag{1.73} \label{eq-1-73}
 $$
 
 Now let us see whether we can find an irreducible solution that behaves simply under a change in the initial clock setting, as in [1.38](#eq-1-38),
 
 $$
-z(t + a) = h(a) z(t) \tag{1.82} \label{eq-1-82}
+z(t + a) = h(a) z(t) \tag{1.74} \label{eq-1-74}
 $$
 
 for some (possibly complex) function $h(a)$. In terms of the basis solutions, this is
 
 $$
-z(t + a) = h(a) \displaystyle \sum_{k=1}^n c_kx_k(t). \tag{1.83} \label{eq-1-83}
+z(t + a) = h(a) \displaystyle \sum_{k=1}^n c_kx_k(t). \tag{1.75} \label{eq-1-75}
 $$
 
 But each of the basis solutions also goes into a solution under a time translation, and each new solution can, in turn, be written as a linear combination of the basis solutions, as follows:
 
 $$
-x_j(t + a) = \displaystyle \sum_{k=1}^n R_{jk}(a)x_k(t). \tag{1.84} \label{eq-1-84}
+x_j(t + a) = \displaystyle \sum_{k=1}^n R_{jk}(a)x_k(t). \tag{1.76} \label{eq-1-76}
 $$
 
 Thus
 
 $$
-z(t + a) = \displaystyle \sum_{j=1}^n c_jx_j(t+a) = \displaystyle \sum_{j,k=1}^n c_jR_{jk}(a)x_k(t). \tag{1.85} \label{eq-1-85}
+z(t + a) = \displaystyle \sum_{j=1}^n c_jx_j(t+a) = \displaystyle \sum_{j,k=1}^n c_jR_{jk}(a)x_k(t). \tag{1.77} \label{eq-1-77}
 $$
 
 Comparing [1.75](#eq-1-75) and [1.77](#eq-1-77), and using [1.73](#eq-1-73), we see that we can find an irreducible solution if and only if
 
 $$
-\displaystyle \sum_{j=1}^n c_jR_{jk}(a) = h(a) c_k for all k. \tag{1.86} \label{eq-1-86}
+\displaystyle \sum_{j=1}^n c_jR_{jk}(a) = h(a) c_k for all k. \tag{1.78} \label{eq-1-78}
 $$
 
 This is called an “eigenvalue equation.” We will have much more to say about eigenvalue equations in chapter 3, when we discuss matrix notation. For now, note that [1.78](#eq-1-78) is a set of $n$ homogeneous simultaneous equations in the $n$ unknown coefficients, $c_j$. We can rewrite it as
 
 $$
-\displaystyle \sum_{j=1}^n c_jS_{jk}(a) = 0 for all k, \tag{1.87} \label{eq-1-87}
+\displaystyle \sum_{j=1}^n c_jS_{jk}(a) = 0 for all k, \tag{1.79} \label{eq-1-79}
 $$
 
 where
 
 $$
-S_{jk}(a) = \begin{cases} R_{jk}(a) for **j =/ k**, \\ R_{jk}(a) - h(a) for j = k. \end{cases} \tag{1.88} \label{eq-1-88}
+S_{jk}(a) = \begin{cases} R_{jk}(a) for **j =/ k**, \\ R_{jk}(a) - h(a) for j = k. \end{cases} \tag{1.80} \label{eq-1-80}
 $$
 
 We can find a solution to [1.78](#eq-1-78) if and only if there is a solution of the determinantal equation[^1-5-5]
 
 $$
-det S_{jk}(a) = 0. \tag{1.89} \label{eq-1-89}
+det S_{jk}(a) = 0. \tag{1.81} \label{eq-1-81}
 $$
 
 ___________________________
@@ -748,25 +750,25 @@ ___________________________
 Now for each such irreducible solution, we can see what the functions $h(a)$ and $z(a)$ must be. If we differentiate both sides of [1.74](#eq-1-74) with respect to $a$, we obtain
 
 $$
-z' (t + a) = h' (a) z(t). \tag{1.90} \label{eq-1-90}
+z' (t + a) = h' (a) z(t). \tag{1.82} \label{eq-1-82}
 $$
 
 Setting $a = 0$ gives
 
 $$
-z' (t) = H z(t) \tag{1.91} \label{eq-1-91}
+z' (t) = H z(t) \tag{1.83} \label{eq-1-83}
 $$
 
 where
 
 $$
-H ≡ h' (0). \tag{1.92} \label{eq-1-92}
+H ≡ h' (0). \tag{1.84} \label{eq-1-84}
 $$
 
 This implies
 
 $$
-z(t) ∝ e^{Ht} . \tag{1.93} \label{eq-1-93}
+z(t) ∝ e^{Ht} . \tag{1.85} \label{eq-1-85}
 $$
 
 Thus the irreducible solution is an exponential! **We have shown that [1.71](#eq-1-71) leads to irreducible, exponential solutions, without using any of the details of the dynamics!**
@@ -776,43 +778,43 @@ Thus the irreducible solution is an exponential! **We have shown that [1.71](#eq
 There is another way to see what [1.74](#eq-1-74) implies for the form of the irreducible solution that does not even involve solving the simple differential equation, [1.83](#eq-1-83). Begin by setting $t=0$ in [1.74](#eq-1-74). This gives
 
 $$
-h(a) = z(a)/z(0). \tag{1.94} \label{eq-1-94}
+h(a) = z(a)/z(0). \tag{1.86} \label{eq-1-86}
 $$
 
 $h(a)$ is proportional to $z(a)$. This is particularly simple if we choose to multiply our irreducible solution by a constant so that $z(0) = 1$. Then [1.86](#eq-1-86) gives
 
 $$
-h(a) = z(a) \tag{1.95} \label{eq-1-95}
+h(a) = z(a) \tag{1.87} \label{eq-1-87}
 $$
 
 and therefore
 
 $$
-z(t + a) = z(t) z(a). \tag{1.96} \label{eq-1-96}
+z(t + a) = z(t) z(a). \tag{1.88} \label{eq-1-88}
 $$
 
 Consider what happens for very small $t = \epsilon \ll 1$. Performing a Taylor expansion, we can write
 
 $$
-z(\epsilon) = 1 + H\epsilon + O(\epsilon^2) \tag{1.97} \label{eq-1-97}
+z(\epsilon) = 1 + H\epsilon + O(\epsilon^2) \tag{1.89} \label{eq-1-89}
 $$
 
 where $H = z'(0)$ from [1.84](#eq-1-84) and [1.87](#eq-1-87). Using [1.88](#eq-1-88), we can show that
 
 $$
-z(N\epsilon) = [z(\epsilon)]^N. \tag{1.98} \label{eq-1-98}
+z(N\epsilon) = [z(\epsilon)]^N. \tag{1.90} \label{eq-1-90}
 $$
 
 Then for any $t$ we can write (taking $t = N\epsilon$)
 
 $$
-z(t) = \displaystyle \lim_{N \to \infty}[z(t/N)]^N = \displaystyle \lim_{N\to \infty}[1+H(t/N)]^N = e^{(Ht)} \tag{1.99} \label{eq-1-99}
+z(t) = \displaystyle \lim_{N \to \infty}[z(t/N)]^N = \displaystyle \lim_{N\to \infty}[1+H(t/N)]^N = e^{(Ht)} \tag{1.91} \label{eq-1-91}
 $$
 
 Thus again, we see that the irreducible solution with respect to time translation invariance is just an exponential! 6
 
 $$
-z(t) = e^{Ht} \tag{1.100} \label{eq-1-100}
+z(t) = e^{Ht} \tag{1.92} \label{eq-1-92}
 $$
 .
 
@@ -821,57 +823,61 @@ $$
 When we put the irreducible solution, $e^{Ht}$, into [1.69](#eq-1-69), the derivatives just pull down powers of H so the equation becomes a purely algebraic equation (dropping an overall factor of $e^{Ht}$)
 
 $$
-MH^2 + K = 0 \tag{1.101} \label{eq-1-101}
+MH^2 + K = 0 \tag{1.93} \label{eq-1-93}
 $$
 
-Now, finally, we can see the relevance of complex numbers to the above discussion of time translation invariance. For positive M and K, the equation [1.101](#eq-1-101) has no solutions at all if we restrict H to be real. We cannot find any real irreducible solutions. But there are always two solutions for H in the complex numbers. In this case, the solution is
+Now, finally, we can see the relevance of complex numbers to the above discussion of time translation invariance. For positive M and K, the equation [1.93](#eq-1-93) has no solutions at all if we restrict H to be real. We cannot find any real irreducible solutions. But there are always two solutions for H in the complex numbers. In this case, the solution is
 
 $$
-H=\pm i\omega \tag{1.102} \label{eq-1-102}
+H=\pm i\omega \tag{1.94} \label{eq-1-94}
 $$
  where 
 $$
-\omega=\sqrt{\frac{K}{M}} \tag{1.103} \label{eq-1-103}
+\omega=\sqrt{\frac{K}{M}}
 $$
 
-It is only in this last step, where we actually compute H, that the details of [1.69](#eq-1-69) enter. Until [1.101](#eq-1-101), everything followed simply from the general principles, [1.71](#eq-1-71).
+It is only in this last step, where we actually compute H, that the details of [1.69](#eq-1-69) enter. Until [1.93](#eq-1-93), everything followed simply from the general principles, [1.71](#eq-1-71).
 
 Now, as above, from these two solutions, we can construct two real solutions by taking the real and imaginary parts of $z(t) = e^{±iωt}$
 
 $$
-x_1(t) = Re (z(t)) = \cos ωt \tag{1.104} \label{eq-1-104}
+x_1(t) = Re (z(t)) = \cos ωt \tag{1.95} \label{eq-1-95}
 $$
  , 
 $$
-x_2(t) = Im (z(t)) = ± \sin ωt \tag{1.105} \label{eq-1-105}
+x_2(t) = Im (z(t)) = ± \sin ωt
 $$
 
 Time translations mix up these two real solutions. That is why the irreducible complex exponential solutions are easier to work with. The quantity ω is the angular frequency that we saw in [1.5](#eq-1-5) in the solution of the equation of motion for the harmonic oscillator. Any linear combination of such solutions can be written in terms of an “amplitude” and a “phase” as follows: For real c and d
 
 $$
-c \cos(\omega t) + d\sin(\omega t) = \operatorname{Re}\bigl((c+id)e^{-i\omega t}\bigr) \tag{1.106} \label{eq-1-106}
+c \cos(\omega t) + d\sin(\omega t) = \operatorname{Re}\bigl((c+id)e^{-i\omega t}\bigr) \tag{1.96} \label{eq-1-96}
 $$
 
 $$
-=\operatorname{Re}\bigl(A e^{i\theta}e^{-i\omega t}\bigr) \tag{1.107} \label{eq-1-107}
+=\operatorname{Re}\bigl(A e^{i\theta}e^{-i\omega t}\bigr)
 $$
 
 $$
-=\operatorname{Re}\bigl(A e^{-i(\omega t-\theta)}\bigr) = A \cos(\omega t - \theta) \tag{1.108} \label{eq-1-108}
+=\operatorname{Re}\bigl(A e^{-i(\omega t-\theta)}\bigr) = A \cos(\omega t - \theta)
 $$
 
 where A is a positive real number called the amplitude,
 
 $$
-A=\sqrt{c^2+d^2} \tag{1.109} \label{eq-1-109}
+A=\sqrt{c^2+d^2} \tag{1.97} \label{eq-1-97}
 $$
 
 and θ is an angle called the phase,
 
-These relations are another example of the equivalence of Cartesian coordinates and polar coordinates, discussed after [1.65](#eq-1-65). The pair, c and d, are the Cartesian coordinates in the complex plane of the complex number, c + id. The amplitude, A, and phase, θ, are the polar coordinate representation of the same complex number. [1.96](#eq-1-96) shows that c and d are also the coefficients of cos ωt and sin ωt in the real part of the product of this complex number with −iωt e . This relation is illustrated in [figure 1.9](#fig-1-9) (note the relation to [figure 1.4](#fig-1-4)). As z moves clockwise with constant angular velocity, ω, around the circle, |z| = A, in the complex plane, the real part of z undergoes simple harmonic motion, A cos(ωt − θ). Now that you know about complex numbers and complex exponentials, you should go back to the relation between simple harmonic motion and uniform circular motion illustrated in [figure 1.4](#fig-1-4) and in supplementary program 1-1. The uniform circular motion can be interpreted as the motion in the complex plane of
+$$
+θ = \arg(c + id) . \tag{1.98} \label{eq-1-98}
+$$
+
+These relations are another example of the equivalence of Cartesian coordinates and polar coordinates, discussed after [1.65](#eq-1-65). The pair, c and d, are the Cartesian coordinates in the complex plane of the complex number, c + id. The amplitude, A, and phase, θ, are the polar coordinate representation of the same complex number. [1.96](#eq-1-96) shows that c and d are also the coefficients of cos ωt and sin ωt in the real part of the product of this complex number with $e^{-iωt}$. This relation is illustrated in [figure 1.9](#fig-1-9) (note the relation to [figure 1.4](#fig-1-4)). As z moves clockwise with constant angular velocity, ω, around the circle, |z| = A, in the complex plane, the real part of z undergoes simple harmonic motion, A cos(ωt − θ). Now that you know about complex numbers and complex exponentials, you should go back to the relation between simple harmonic motion and uniform circular motion illustrated in [figure 1.4](#fig-1-4) and in supplementary program 1-1. The uniform circular motion can be interpreted as the motion in the complex plane of
 
 $$
-z(t) = e^{-i\omega t} \tag{1.110} \label{eq-1-110}
+z(t) = e^{-i\omega t} \tag{1.99} \label{eq-1-99}
 $$
 
 As t changes, z(t) moves with constant clockwise velocity around the unit circle in the complex plane. This is the clockwise motion shown in program 1-1. The real part, cos ωt, executes simple harmonic motion.
@@ -890,28 +896,38 @@ Note that we could have just as easily taken our complex solution to be $e^{+i\o
 One of the most important examples of an oscillating system is an LC circuit. You probably studied these in your course on electricity and magnetism. Like a Hooke’s law spring, this system is linear, because the relations between charge, current, voltage, and the like for ideal inductors, capacitors and resistors are linear. Here we want to make explicit the analogy between a particular LC circuit and a system of a mass on a spring. The LC circuit with an inductor with no resistance with an inductance L and a capacitor of capacitance C is shown in [figure 1.10](#fig-1-10). We might not ordinarily think of this as a circuit at all, because there is no battery or other source of electrical power. However, we could imagine, for example, that the capacitor was charged initially when the circuit was put together. Then current would flow when the circuit was completed. In fact, in the absence of resistance, the current would continue to oscillate forever. We shall see that this circuit is analogous to the combination of springs and a mass shown in [figure 1.11](#fig-1-11). The oscillation frequency of the mechanical system is
 
 $$
-\omega=\sqrt{\frac{K}{M}} \tag{1.111} \label{eq-1-111}
+\omega=\sqrt{\frac{K}{M}} \tag{1.100} \label{eq-1-100}
 $$
 
-:::{figure} ../images/lt-24243-screen_shot_2021-04-27_at_11.55.19_pm.png
+:::{figure} ../images/book-fig-1-10.png
 :label: fig-1-10
 :enumerator: 1.10
-:alt: An inductor and capacitor form a closed loop. Below, a mass attached to a spring models the same oscillation.
+:alt: An inductor L and a capacitor C joined in a closed loop, with the lower wire grounded.
 
+An $LC$ circuit.
 :::
 
-:::{figure} ../images/lt-24244-screen_shot_2021-04-27_at_11.56.15_pm.png
+:::{figure} ../images/book-fig-1-11.png
 :label: fig-1-11
 :enumerator: 1.11
-:alt: Circuit diagrams mark the capacitor plates with opposite charges and show the current direction and voltage relative to ground.
+:alt: A block of mass m on a horizontal surface, joined on its right by a spring K to a fixed wall.
 
+A system analogous to [figure 1.10](#fig-1-10).
 :::
 
 We can describe the configuration of the mechanical system of [figure 1.11](#fig-1-11) in terms of x, the displacement of the block to the right. We can describe the configuration of the LC circuit of [figure 1.10](#fig-1-10) in terms of Q, the charge that has been “displaced” through the inductor from the equilibrium situation with the capacitor uncharged. In this case, the charge displaced through the inductor goes entirely onto the capacitor because there is nowhere else for it to go, as shown in [figure 1.12](#fig-1-12). The current through the inductor is the time derivative of the charge that has gone through,
 
 $$
-I=\frac{dQ}{dt} \tag{1.112} \label{eq-1-112}
+I=\frac{dQ}{dt} \tag{1.101} \label{eq-1-101}
 $$
+
+:::{figure} ../images/book-fig-1-12.png
+:label: fig-1-12
+:enumerator: 1.12
+:alt: The LC circuit with charge Q displaced to the right through the inductor. The upper capacitor plate holds charge Q and the lower plate holds charge minus Q.
+
+The charge moved through the inductor.
+:::
 
 :::{figure} ../images/book-fig-1-13.png
 :label: fig-1-13
@@ -923,34 +939,35 @@ Voltages at various points in the LC circuit.
 
 To see how the LC circuit works, we can examine the voltages at various points in the system, as shown in [figure 1.13](#fig-1-13). For an inductor, the voltage drop across it is the rate of change of current through it, or
 $$
--L\frac{dI}{dt}=V \tag{1.113} \label{eq-1-113}
+-L\frac{dI}{dt}=V \tag{1.102} \label{eq-1-102}
 $$
 
 For the capacitor, the stored charge is the voltage times the capacitance, or
 
 $$
-V=\frac{Q}{C} \tag{1.114} \label{eq-1-114}
+V=\frac{Q}{C} \tag{1.103} \label{eq-1-103}
 $$
 
-Putting [1.112](#eq-1-112), [1.113](#eq-1-113) and [1.114](#eq-1-114) together gives
+Putting [1.101](#eq-1-101), [1.102](#eq-1-102) and [1.103](#eq-1-103) together gives
 
 $$
-L\frac{dI}{dt}=L\frac{d^2Q}{dt^2} = -\frac{1}{C}Q \tag{1.115} \label{eq-1-115}
+L\frac{dI}{dt}=L\frac{d^2Q}{dt^2} = -\frac{1}{C}Q \tag{1.104} \label{eq-1-104}
 $$
 
 The correspondence between the two systems is the following:
 
-:::{figure} ../images/lt-24245-screen_shot_2021-04-27_at_11.58.17_pm.png
-:label: fig-1-12
-:enumerator: 1.12
-:alt: The mechanical and electrical variables correspond in pairs. Mass maps to inductance, spring stiffness to inverse capacitance, and displacement to charge.
+$$
+\begin{aligned}
+m &\leftrightarrow L \\
+K &\leftrightarrow 1/C \\
+x &\leftrightarrow Q
+\end{aligned} \tag{1.105} \label{eq-1-105}
+$$
 
-:::
-
-When we make the substitutions in [figure 1.12](#fig-1-12), the equation of motion, [1.3](#eq-1-3), of the mass on a spring goes into [1.115](#eq-1-115). Thus, knowing the solution, [1.6](#eq-1-6), for the mass on a spring, we can immediately conclude that the displaced charge in this LC circuit oscillates with frequency
+When we make the substitutions in [1.105](#eq-1-105), the equation of motion, [1.3](#eq-1-3), of the mass on a spring goes into [1.104](#eq-1-104). Thus, knowing the solution, [1.6](#eq-1-6), for the mass on a spring, we can immediately conclude that the displaced charge in this LC circuit oscillates with frequency
 
 $$
-\omega=\frac{1}{\sqrt{LC}} \tag{1.116} \label{eq-1-116}
+\omega=\frac{1}{\sqrt{LC}} \tag{1.106} \label{eq-1-106}
 $$
 
 ## 1.7: Units - Displacement and energy
@@ -958,67 +975,75 @@ $$
 We have now seen two very different kinds of physical systems that exhibit simple harmonic oscillation. Others are possible as well, and we will give another example below. This is a good time to discuss the units of the equations of motion. The “generic” equation of motion for simple harmonic motion without damping looks like this
 
 $$
-M\frac{d^2X}{dt^2} = −K X \tag{1.117} \label{eq-1-117}
+M\frac{d^2X}{dt^2} = −K X \tag{1.107} \label{eq-1-107}
 $$
 
-where X is the generalized coordinate, M is the generalized mass, K is the generalized spring constant
+where
+
+$$
+\begin{array}{l}
+X \text{ is the generalized coordinate,} \\
+M \text{ is the generalized mass,} \\
+K \text{ is the generalized spring constant.}
+\end{array} \tag{1.108} \label{eq-1-108}
+$$
 
 In the simple harmonic motion of a point mass, X is just the displacement from equilibrium, x, M is the mass, m, and K is the spring constant, K. The appropriate units for M and K depend on the units for X . They are conventionally determined by the requirement that
 
 $$
-\frac{1}{2}M({\frac{dX}{dt}})^2 \tag{1.118} \label{eq-1-118}
+\frac{1}{2}M({\frac{dX}{dt}})^2 \tag{1.109} \label{eq-1-109}
 $$
 
 is the “kinetic” energy of the system arising from the change of the coordinate with time, and
 
 $$
-\frac{1}{2}KX^2 \tag{1.119} \label{eq-1-119}
+\frac{1}{2}KX^2 \tag{1.110} \label{eq-1-110}
 $$
 
-is the “potential” energy of the system, stored in the generalized spring. It makes good physical sense to grant the energy a special status in these problems because in the absence of friction and external forces, the total energy, the sum of the kinetic energy in [1.118](#eq-1-118) and the potential energy in [1.119](#eq-1-119), is constant. In the oscillation, the energy is alternately stored in kinetic energy and potential energy. When the system is in its equilibrium configuration, but moving with its maximum velocity, the energy is all kinetic. When the system instantaneously comes to rest at its maximum displacement, all the energy is potential energy. In fact, it is sometimes easier to identify M and K by calculating the kinetic and potential energies than by finding the equation of motion directly. We will use this trick in chapter 11 to discuss water waves. For example, in an LC circuit in SI units, we took our generalized coordinate to be a charge, $Q$, in Coulombs. Energy is measured in Joules or Volts×Coulombs. The generalized spring constant has units of
+is the “potential” energy of the system, stored in the generalized spring. It makes good physical sense to grant the energy a special status in these problems because in the absence of friction and external forces, the total energy, the sum of the kinetic energy in [1.109](#eq-1-109) and the potential energy in [1.110](#eq-1-110), is constant. In the oscillation, the energy is alternately stored in kinetic energy and potential energy. When the system is in its equilibrium configuration, but moving with its maximum velocity, the energy is all kinetic. When the system instantaneously comes to rest at its maximum displacement, all the energy is potential energy. In fact, it is sometimes easier to identify M and K by calculating the kinetic and potential energies than by finding the equation of motion directly. We will use this trick in chapter 11 to discuss water waves. For example, in an LC circuit in SI units, we took our generalized coordinate to be a charge, $Q$, in Coulombs. Energy is measured in Joules or Volts×Coulombs. The generalized spring constant has units of
 
 $$
-\dfrac{\text{Joules}}{\text{Coulombs}^2} = \dfrac{\text{Volts}}{\text{Coulombs}} \tag{1.120} \label{eq-1-120}
+\dfrac{\text{Joules}}{\text{Coulombs}^2} = \dfrac{\text{Volts}}{\text{Coulombs}} \tag{1.111} \label{eq-1-111}
 $$
 
 which is one over the unit of capacitance, Coulombs per Volt, or farads. The generalized mass has units of
 
 $$
-\dfrac{\text{Joules} \times \text{seconds}^2}{\text{Coulombs}^2} = \dfrac{\text{Volts} \times \text{seconds}^2}{\text{Amperes}} \tag{1.121} \label{eq-1-121}
+\dfrac{\text{Joules} \times \text{seconds}^2}{\text{Coulombs}^2} = \dfrac{\text{Volts} \times \text{seconds}}{\text{Amperes}} \tag{1.112} \label{eq-1-112}
 $$
 
-which is a unit of inductance (henries). This is what we used in our correspondence between the LC circuit and the mechanical oscillator, [figure 1.12](#fig-1-12). We can also add a generalized force to the right-hand side of [1.117](#eq-1-117). The generalized force has units of energy over generalized displacement. This is right because when the equation of motion is multiplied by the displacement, [1.118](#eq-1-118) and [1.119](#eq-1-119) imply that each of the terms has units of energy. Thus for example, in the LC circuit example, the generalized force is a voltage.
+which is a unit of inductance (henries). This is what we used in our correspondence between the LC circuit and the mechanical oscillator, [1.105](#eq-1-105). We can also add a generalized force to the right-hand side of [1.107](#eq-1-107). The generalized force has units of energy over generalized displacement. This is right because when the equation of motion is multiplied by the displacement, [1.109](#eq-1-109) and [1.110](#eq-1-110) imply that each of the terms has units of energy. Thus for example, in the LC circuit example, the generalized force is a voltage.
 
 ### Constant Energy
 
-The total energy is the sum of kinetic plus potential energy from [1.118](#eq-1-118) and [1.119](#eq-1-119),
+The total energy is the sum of kinetic plus potential energy from [1.109](#eq-1-109) and [1.110](#eq-1-110),
 
 $$
-E=\frac{1}{2}M(\frac{dX}{dt})^2 +\frac{1}{2}KX^2 \tag{1.122} \label{eq-1-122}
+E=\frac{1}{2}M(\frac{dX}{dt})^2 +\frac{1}{2}KX^2 \tag{1.113} \label{eq-1-113}
 $$
 
-If there are no external forces acting on the system, the total energy must be constant. You can see from [1.122](#eq-1-122) that the energy can be constant for an oscillating solution only if the angular frequency, $\omega$, is $\sqrt{K/M}$. Suppose, for example, that the generalized displacement of the system has the form
+If there are no external forces acting on the system, the total energy must be constant. You can see from [1.113](#eq-1-113) that the energy can be constant for an oscillating solution only if the angular frequency, $\omega$, is $\sqrt{K/M}$. Suppose, for example, that the generalized displacement of the system has the form
 
 $$
-X(t) = A\sin(\omega t) \tag{1.123} \label{eq-1-123}
+X(t) = A\sin(\omega t) \tag{1.114} \label{eq-1-114}
 $$
 
 where A is an amplitude with the units of X . Then the generalized velocity is
 
 $$
-\frac{d}{dt}X(t) = A\omega\cos(\omega t) \tag{1.124} \label{eq-1-124}
+\frac{d}{dt}X(t) = A\omega\cos(\omega t) \tag{1.115} \label{eq-1-115}
 $$
 
 To make the energy constant, we must have
 
 $$
-K=\omega^2 M
+K=\omega^2 M \tag{1.116} \label{eq-1-116}
 $$
 
-Then, the total energy, from [1.118](#eq-1-118) and [1.119](#eq-1-119) is
+Then, the total energy, from [1.109](#eq-1-109) and [1.110](#eq-1-110) is
 
 $$
-\frac{1}{2}M\omega^2 A^2\cos^2(\omega t) + \frac{1}{2}KA^2\sin^2(\omega t) = \frac{1}{2}KA^2
+\frac{1}{2}M\omega^2 A^2\cos^2(\omega t) + \frac{1}{2}KA^2\sin^2(\omega t) = \frac{1}{2}KA^2 \tag{1.117} \label{eq-1-117}
 $$
 
 ### Torsion Pendulum
@@ -1035,13 +1060,13 @@ One more example may be useful. Let us consider the torsion pendulum, shown in [
 A torsion pendulum is a simple but very useful oscillator consisting of a dumbbell or rod supported at its center by a wire or fiber, hung from a support above. When the dumbbell is twisted by an angle θ, as shown in the top view in [figure 1.14](#fig-1-14), the wire twists and provides a restoring torque on the dumbbell. For a suitable wire or fiber, this restoring torque is nearly linear even for rather large displacement angles. In this system, the natural variable to use for the displacement is the angle θ. Then the equation of motion is
 
 $$
-I\frac{d^2θ}{dt^2} = −αθ
+I\frac{d^2θ}{dt^2} = −αθ \tag{1.118} \label{eq-1-118}
 $$
 
-where I is the moment of inertia of the dumbbell about its center and −αθ is the restoring force. Thus the generalized mass is the moment of inertia, I, with units of length squared times mass and the generalized spring constant is the constant α, with units of torque. As expected, from [1.118](#eq-1-118) and [1.119](#eq-1-119), the kinetic energy and potential energy are (respectively)
+where I is the moment of inertia of the dumbbell about its center and −αθ is the restoring force. Thus the generalized mass is the moment of inertia, I, with units of length squared times mass and the generalized spring constant is the constant α, with units of torque. As expected, from [1.109](#eq-1-109) and [1.110](#eq-1-110), the kinetic energy and potential energy are (respectively)
 
 $$
-\frac{1}{2} I \left(\frac{d\theta}{dt}\right)^2 \quad\text{and}\quad \frac{1}{2}\alpha\theta^2
+\frac{1}{2} I \left(\frac{d\theta}{dt}\right)^2 \quad\text{and}\quad \frac{1}{2}\alpha\theta^2 \tag{1.119} \label{eq-1-119}
 $$
 
 ## 1.8: A Simple Nonlinear Oscillator
@@ -1049,13 +1074,13 @@ $$
 To illustrate some of the differences between linear and nonlinear oscillators, we will give one very simple example of a nonlinear oscillator. Consider the following nonlinear equation of motion:
 
 $$
-m \frac{d^{2}}{d t^{2}} x=\left\{\begin{array}{l}-F_{0} \text { for } x>0 \\ F_{0} \text { for } x<0 \\ 0 \text { for } x=0\end{array}\right. \tag{1.125} \label{eq-1-125}
+m \frac{d^{2}}{d t^{2}} x=\left\{\begin{array}{l}-F_{0} \text { for } x>0 \\ F_{0} \text { for } x<0 \\ 0 \text { for } x=0\end{array}\right. \tag{1.120} \label{eq-1-120}
 $$
 
-This describes a particle with mass, $m$, that is subject to a force to the left, $−F_0$, when the particle is to the right of the origin ($x(t) > 0$), a force to the right, $F_0$, when the particle is to the left of the origin ($x(t) < 0$), and no force when the particle is sitting right on the origin. The potential energy for this system grows linearly on both sides of x = 0. It cannot be differentiated at $x = 0$, because the derivative is not continuous there. Thus, we cannot expand the potential energy (or the force) in a Taylor series around the point $x = 0$, and the arguments of [1.21](#eq-1-21)-[1.24](#eq-1-24) do not apply. It is easy to find a solution of [1.125](#eq-1-125). Suppose that at time, $t = 0$, the particle is at the origin but moving with positive velocity, $v$. The particle immediately moves to the right of the origin and decelerates with constant acceleration, $\frac{−F_0}{m}$, so that
+This describes a particle with mass, $m$, that is subject to a force to the left, $−F_0$, when the particle is to the right of the origin ($x(t) > 0$), a force to the right, $F_0$, when the particle is to the left of the origin ($x(t) < 0$), and no force when the particle is sitting right on the origin. The potential energy for this system grows linearly on both sides of x = 0. It cannot be differentiated at $x = 0$, because the derivative is not continuous there. Thus, we cannot expand the potential energy (or the force) in a Taylor series around the point $x = 0$, and the arguments of [1.21](#eq-1-21)-[1.24](#eq-1-24) do not apply. It is easy to find a solution of [1.120](#eq-1-120). Suppose that at time, $t = 0$, the particle is at the origin but moving with positive velocity, $v$. The particle immediately moves to the right of the origin and decelerates with constant acceleration, $\frac{−F_0}{m}$, so that
 
 $$
-x(t) = vt - \frac{F_0}{2m}t^2 \tag{1.126} \label{eq-1-126}
+x(t) = vt - \frac{F_0}{2m}t^2 \tag{1.121} \label{eq-1-121}
 $$
 
 for $t ≤ τ$,
@@ -1063,22 +1088,22 @@ for $t ≤ τ$,
 where
 
 $$
-\tau=\frac{2mv}{F_0} \tag{1.127} \label{eq-1-127}
+\tau=\frac{2mv}{F_0} \tag{1.122} \label{eq-1-122}
 $$
 
 is the time required for the particle to turn around and get back to the origin. At time, $t = τ$, the particle moves to the left of the origin. At this point it is moving with velocity $−v$; the process is repeated for negative $x$ and positive acceleration $\frac{F_0}{m}$. Then the solution continues in the form
 
 $$
-x(t) = -v(t - \tau) + \frac{F_0}{2m}(t - \tau)^2 \quad\text{for }\tau \leq t \leq 2\tau \tag{1.128} \label{eq-1-128}
+x(t) = -v(t - \tau) + \frac{F_0}{2m}(t - \tau)^2 \quad\text{for }\tau \leq t \leq 2\tau \tag{1.123} \label{eq-1-123}
 $$
 
-Then the whole process repeats. The motion of the particle, shown in [figure 1.15](#fig-1-15), looks superficially like harmonic oscillation, but the curve is a sequence of parabolas pasted together, instead of a sine wave. The equation of motion, [1.125](#eq-1-125), is time translation invariant. Clearly, we can start the particle at the origin with velocity, v, at any time, t0. The solution then looks like that shown in [figure 1.15](#fig-1-15) but translated in time by $t_0$. The solution has the form
+Then the whole process repeats. The motion of the particle, shown in [figure 1.15](#fig-1-15), looks superficially like harmonic oscillation, but the curve is a sequence of parabolas pasted together, instead of a sine wave. The equation of motion, [1.120](#eq-1-120), is time translation invariant. Clearly, we can start the particle at the origin with velocity, v, at any time, t0. The solution then looks like that shown in [figure 1.15](#fig-1-15) but translated in time by $t_0$. The solution has the form
 
 $$
-x_{t_0}(t) = x(t-t_0) \tag{1.129} \label{eq-1-129}
+x_{t_0}(t) = x(t-t_0) \tag{1.124} \label{eq-1-124}
 $$
 
-where $x(t)$ is the function described by [1.126](#eq-1-126), [1.128](#eq-1-128), etc. This is shown in [figure 1.16](#fig-1-16) for $t = t_0 = \frac{3τ}{4}$. The dotted curve corresponds to $t_0 = 0$
+where $x(t)$ is the function described by [1.121](#eq-1-121), [1.123](#eq-1-123), etc. This is shown in [figure 1.16](#fig-1-16) for $t = t_0 = \frac{3τ}{4}$. The dotted curve corresponds to $t_0 = 0$.
 
 :::{figure} ../images/lt-24248-screen_shot_2021-04-28_at_12.18.41_am.png
 :label: fig-1-15
@@ -1087,7 +1112,7 @@ where $x(t)$ is the function described by [1.126](#eq-1-126), [1.128](#eq-1-128)
 
 :::
 
-Like the harmonic oscillator, this system oscillates regularly and indefinitely. However, in this case, the period of the oscillation, the time it takes to repeat, 2τ , depends on the amplitude of the oscillation, or equivalently, on the initial velocity, v. The period is proportional to $v$, from [1.127](#eq-1-127). The motion of the particle started from the origin at $t = t_0$, for an initial velocity v/2 is shown in [figure 1.17](#fig-1-17). The dotted curve corresponds to an initial velocity, v. While the nonlinear equation of motion, [1.125](#eq-1-125), is time translation invariant, the symmetry is much less useful because the system lacks linearity. From our point of view, the important thing about linearity (apart from the fact that it is a good approximation in so many important physical systems), is that it allows us to choose a convenient basis for the solutions to the equation of motion. We choose them to behave simply under time translations.
+Like the harmonic oscillator, this system oscillates regularly and indefinitely. However, in this case, the period of the oscillation, the time it takes to repeat, 2τ , depends on the amplitude of the oscillation, or equivalently, on the initial velocity, v. The period is proportional to $v$, from [1.122](#eq-1-122). The motion of the particle started from the origin at $t = t_0$, for an initial velocity v/2 is shown in [figure 1.17](#fig-1-17). The dotted curve corresponds to an initial velocity, v. While the nonlinear equation of motion, [1.120](#eq-1-120), is time translation invariant, the symmetry is much less useful because the system lacks linearity. From our point of view, the important thing about linearity (apart from the fact that it is a good approximation in so many important physical systems), is that it allows us to choose a convenient basis for the solutions to the equation of motion. We choose them to behave simply under time translations.
 
 :::{figure} ../images/lt-24249-screen_shot_2021-04-28_at_12.19.36_am.png
 :label: fig-1-16
@@ -1104,7 +1129,7 @@ Like the harmonic oscillator, this system oscillates regularly and indefinitely.
 Motion of the nonlinear oscillator for initial velocity $v/2$, with the $v$ solution shown dotted.
 :::
 
-Then, because of linearity, we can build up any solution as a linear combination of the basis solutions. In a situation like [1.125](#eq-1-125), we do not have this option.
+Then, because of linearity, we can build up any solution as a linear combination of the basis solutions. In a situation like [1.120](#eq-1-120), we do not have this option.
 
 (review-01-checklist)=
 ## Review

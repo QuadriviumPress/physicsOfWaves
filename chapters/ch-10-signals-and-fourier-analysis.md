@@ -659,45 +659,45 @@ A mass on a string.
 
 For an incoming harmonic wave of amplitude $A$, the displacement looks like 
 $$
-\psi(x, t)=A e^{i k x} \cdot e^{-i \omega t}+R A e^{-i k x} \cdot e^{-i \omega t} \text { for } x \leq 0 \tag{10.87} \label{eq-10-87}
+\psi(x, t)=A e^{i k x} \cdot e^{-i \omega t}+R A e^{-i k x} \cdot e^{-i \omega t} \text { for } x \leq 0 \tag{10.88} \label{eq-10-88}
 $$
 
 $$
-\psi(x, t)=\tau A e^{i k x} \cdot e^{-i \omega t} \text { for } x \geq 0 \tag{10.88} \label{eq-10-88}
+\psi(x, t)=\tau A e^{i k x} \cdot e^{-i \omega t} \text { for } x \geq 0 \tag{10.89} \label{eq-10-89}
 $$
 
 The solution for $R$ and $\tau$ was worked out in the last chapter in [9.39](#eq-9-39)-[9.45](#eq-9-45). However, the parameter $\epsilon$ of [9.38](#eq-9-38) depends on $\omega$. In order to disentangle the frequency dependence of the scattered wave packets, we write $R$ and $\tau$ as 
 $$
-\tau=\frac{2 \Omega}{2 \Omega-i \omega}, \quad R=\frac{i \omega}{2 \Omega-i \omega} , \tag{10.89} \label{eq-10-89}
+\tau=\frac{2 \Omega}{2 \Omega-i \omega}, \quad R=\frac{i \omega}{2 \Omega-i \omega} , \tag{10.90} \label{eq-10-90}
 $$
 
 where 
 $$
-\Omega \equiv \frac{T}{m v}=\frac{\sqrt{\rho T}}{m} , \tag{10.90} \label{eq-10-90}
+\Omega \equiv \frac{T}{m v}=\frac{\sqrt{\rho T}}{m} , \tag{10.91} \label{eq-10-91}
 $$
 
 is independent of $\omega$ — it depends just on the fixed parameters of the string and the mass. Note that in the notation of [9.38](#eq-9-38), 
 $$
-\Omega=\frac{\omega}{\epsilon} . \tag{10.91} \label{eq-10-91}
+\Omega=\frac{\omega}{\epsilon} . \tag{10.92} \label{eq-10-92}
 $$
 
 Suppose that we have not a harmonic incoming wave, but an incoming pulse: 
 $$
-\psi_{\mathrm{in}}(x-v t)=A e^{-\Gamma|t-x / v|} . \tag{10.92} \label{eq-10-92}
+\psi_{\mathrm{in}}(x-v t)=A e^{-\Gamma|t-x / v|} . \tag{10.93} \label{eq-10-93}
 $$
 
 Now the situation is more interesting. We expect a solution of the form 
 $$
-\psi(x, t)=\psi_{\mathrm{in}}(x-v t)+\psi_{R}(x+v t) \text { for } x \leq 0 \tag{10.93} \label{eq-10-93}
+\psi(x, t)=\psi_{\mathrm{in}}(x-v t)+\psi_{R}(x+v t) \text { for } x \leq 0 \tag{10.94} \label{eq-10-94}
 $$
 
 $$
-\psi(x, t)=\psi_{\tau}(x-v t) \text { for } x \geq 0 \tag{10.94} \label{eq-10-94}
+\psi(x, t)=\psi_{\tau}(x-v t) \text { for } x \geq 0 \tag{10.95} \label{eq-10-95}
 $$
 
 where $\psi_{\tau}(x+v t)$ is the transmitted wave, traveling in the $+x$ direction, and $\psi_{R}(x+v t)$ is the reflected wave, traveling in the $-x$ direction. To get the reflected and transmitted waves, we will use superposition and take $\psi_{in}$ apart into harmonic components. We can then use the reflection and transmission coefficients to determine the scattering of each of the components, and then can put the pieces back together to get the solution. Thus we start by Fourier transforming $\psi_{in}$: 
 $$
-\psi_{\text {in }}(x, t)=\int d \omega e^{-i \omega(t-x / v)} C_{\text {in }}(\omega) . \tag{10.95} \label{eq-10-95}
+\psi_{\text {in }}(x, t)=\int d \omega e^{-i \omega(t-x / v)} C_{\text {in }}(\omega) . \tag{10.96} \label{eq-10-96}
 $$
 
 We know from our discussion of signals that 
@@ -705,17 +705,17 @@ $$
 \begin{gathered}
 C_{\text {in }}(\omega)=\frac{1}{2 \pi} \int d t e^{i \omega t} \psi_{\text {in }}(0, t) \\
 =\frac{1}{2 \pi} \int_{0}^{\infty} d t A e^{i \omega t} e^{-\Gamma t}+\text { h.c. }=\frac{1}{2 \pi}\left(\frac{1}{\Gamma-i \omega}+\frac{1}{\Gamma+i \omega}\right) .
- \tag{10.96} \label{eq-10-96}
+ \tag{10.97} \label{eq-10-97}
 \end{gathered}
 $$
 
 Now to get the reflected and transmitted pulses, we multiply the components of $\psi_{in}$ by the reflection and transmission amplitudes $R$ and $\tau$ for unit $\psi_{in}$ 
 $$
-C_{\tau}(\omega)=A \frac{1}{2 \pi}\left(\frac{1}{\Gamma-i \omega}+\frac{1}{\Gamma+i \omega}\right) \frac{2 \Omega}{2 \Omega-i \omega} \tag{10.97} \label{eq-10-97}
+C_{\tau}(\omega)=A \frac{1}{2 \pi}\left(\frac{1}{\Gamma-i \omega}+\frac{1}{\Gamma+i \omega}\right) \frac{2 \Omega}{2 \Omega-i \omega} \tag{10.98} \label{eq-10-98}
 $$
 
 $$
-C_{R}(\omega)=A \frac{1}{2 \pi}\left(\frac{1}{\Gamma-i \omega}+\frac{1}{\Gamma+i \omega}\right) \frac{i \omega}{2 \Omega-i \omega} \tag{10.98} \label{eq-10-98}
+C_{R}(\omega)=A \frac{1}{2 \pi}\left(\frac{1}{\Gamma-i \omega}+\frac{1}{\Gamma+i \omega}\right) \frac{i \omega}{2 \Omega-i \omega} \tag{10.99} \label{eq-10-99}
 $$
 
 Now we have to reverse the process and find the Fourier transforms of these to get the reflected and transmitted pulses. This is straightforward, because we can rewrite [10.98](#eq-10-98) and [10.99](#eq-10-99) in terms of single poles in $\omega$: 
@@ -723,7 +723,7 @@ $$
 \begin{aligned}
 C_{\tau}(\omega) &=A \frac{1}{2 \pi} \frac{2 \Omega}{2 \Omega-\Gamma} \cdot\left(\frac{1}{\Gamma-i \omega}-\frac{1}{2 \Omega-i \omega}\right) \\
 +& \frac{1}{2 \pi} \frac{2 \Omega}{2 \Omega+\Gamma} \cdot\left(\frac{1}{\Gamma+i \omega}+\frac{1}{2 \Omega-i \omega}\right)
- \tag{10.99} \label{eq-10-99}
+ \tag{10.100} \label{eq-10-100}
 \end{aligned}
 $$
 
@@ -731,7 +731,7 @@ $$
 \begin{aligned}
 &C_{R}(\omega)=A \frac{1}{2 \pi} \frac{1}{2 \Omega-\Gamma} \cdot\left(\frac{\Gamma}{\Gamma-i \omega}-\frac{2 \Omega}{2 \Omega-i \omega}\right) \\
 &+\frac{1}{2 \pi} \frac{1}{2 \Omega+\Gamma} \cdot\left(-\frac{\Gamma}{\Gamma+i \omega}+\frac{2 \Omega}{2 \Omega-i \omega}\right) .
- \tag{10.100} \label{eq-10-100}
+ \tag{10.101} \label{eq-10-101}
 \end{aligned}
 $$
 
@@ -740,7 +740,7 @@ $$
 \begin{gathered}
 \psi_{\tau}(x, t)=\frac{2 \Omega}{2 \Omega-\Gamma} \theta(t-x / v) A e^{-\Gamma(t-x / v)} \\
 -\frac{4 \Omega \Gamma}{4 \Omega^{2}-\Gamma^{2}} \theta(l-x / v) A e^{-2 \Omega(t-x / v)}+\frac{2 \Omega}{2 \Omega+\Gamma} \theta(-l+x / v) A e^{\Gamma(t-x / v)}
- \tag{10.101} \label{eq-10-101}
+ \tag{10.102} \label{eq-10-102}
 \end{gathered}
 $$
 
@@ -749,7 +749,7 @@ $$
 \begin{gathered}
 \psi_{r}(x, t)=\frac{2 \Gamma}{2 \Omega-\Gamma} \theta(t+x / v) A e^{-\Gamma(t+x / v)} \\
 -\frac{4 \Omega \Gamma}{4 \Omega^{2}-\Gamma^{2}} \theta(t+x / v) A e^{-2 \Omega(t+x / v)}-\frac{2 \Gamma}{2 \Omega+\Gamma} \theta(-t-x / v) A e^{\Gamma(t+x / v)}
- \tag{10.102} \label{eq-10-102}
+ \tag{10.103} \label{eq-10-103}
 \end{gathered}
 $$
 
@@ -758,10 +758,10 @@ $$
 \theta(t)=\left\{\begin{array}{l}
 1 \text { for } t \geq 0 , \\
 0 \text { for } t<0 .
-\end{array}\right. \tag{10.103} \label{eq-10-103}
+\end{array}\right. \tag{10.104} \label{eq-10-104}
 $$
 
-These formulas are not very transparent or informative, but we can put them into a computer and look at the result. We will plot the result in the limit $2 \Omega \rightarrow \Gamma$. The results, [10.102](#eq-10-102) and [10.103](#eq-10-103) look singular in this limit, but actually, the limit exists and is perfectly smooth.[^10-4-4] In $Figures \text { } 10.7 \text {-} 10.12$, we show $\psi(x, t)$ for $\Gamma=v=1$ in arbitrary units, for$t$ values from $-2$
+These formulas are not very transparent or informative, but we can put them into a computer and look at the result. We will plot the result in the limit $2 \Omega \rightarrow \Gamma$. The results, [10.102](#eq-10-102) and [10.103](#eq-10-103) look singular in this limit, but actually, the limit exists and is perfectly smooth.[^10-4-4] In $Figures \text { } 10.7 \text {-} 10.12$, we show $\psi(x, t)$ for $\Gamma=v=1$ in arbitrary units, for $t$ values from $-2$ to 3. At $t = -2$, you see the pulse approaching the mass for negative $t$. At $t = -1$, you can begin to see the effect of the mass on the string. By $t = 0$, the string to the left of $x = 0$ is moving rapidly downwards. At $t = 1$, downward motion of the string for $x < 0$ has continued, and has begun to form the reflected pulse. For $t = 2$, you can see the transmitted and reflected waves beginning to separate. For $t = 3$, you can see the reflected and transmitted pulses have separated almost completely and the mass has returned nearly to its equilibrium position. For large positive $t$, the pulse is split into a reflected and transmitted wave.
 
 :::{figure} ../images/lt-33401-clipboard_e1b3129408beb8f76186e848eff8e15a6.png
 :label: fig-10-7
@@ -770,6 +770,7 @@ These formulas are not very transparent or informative, but we can put them into
 
 A wave packet on a stretched string, at $t = -2$.
 :::
+
 :::{figure} ../images/lt-33402-clipboard_e475fad039cdfa60226eb7a9072bf010f.png
 :label: fig-10-8
 :enumerator: 10.8
@@ -777,6 +778,7 @@ A wave packet on a stretched string, at $t = -2$.
 
 $t = -1$.
 :::
+
 :::{figure} ../images/lt-33403-clipboard_e81752a51f7dbb5a25aea86a7b2ada462.png
 :label: fig-10-9
 :enumerator: 10.9
@@ -784,6 +786,7 @@ $t = -1$.
 
 $t = 0$.
 :::
+
 :::{figure} ../images/lt-33404-clipboard_eca2edb32376802569b2e80452e287aff.png
 :label: fig-10-10
 :enumerator: 10.10
@@ -791,6 +794,7 @@ $t = 0$.
 
 $t = 1$.
 :::
+
 :::{figure} ../images/lt-33405-clipboard_eaf2211c4c9e2db4ac317fe0f6597d243.png
 :label: fig-10-11
 :enumerator: 10.11
@@ -798,6 +802,7 @@ $t = 1$.
 
 $t = 2$.
 :::
+
 :::{figure} ../images/lt-33406-clipboard_ef7a7c48d274e76f800c2775ae361a12d.png
 :label: fig-10-12
 :enumerator: 10.12
@@ -805,7 +810,6 @@ $t = 2$.
 
 $t = 3$.
 :::
-to 3. At $t = -2$, you see the pulse approaching the mass for negative $t$. At $t = -1$, you can begin to see the effect of the mass on the string. By $t = 0$, the string to the left of $x = 0$ is moving rapidly downwards. At $t = 1$, downward motion of the string for $x < 0$ has continued, and has begun to form the reflected pulse. For $t = 2$, you can see the transmitted and reflected waves beginning to separate. For $t = 3$, you can see the reflected and transmitted pulses have separated almost completely and the mass has returned nearly to its equilibrium position. For large positive $t$, the pulse is split into a reflected and transmitted wave.
 
 The really interesting stuff is going on between $t = 0$ and $t = 1$, so we will look at this on a finer time scale in $Figures \text { } 10.13 \text {-} 10.16$. To really appreciate this, you should see it in motion. It is animated in program 10-4.
 
@@ -849,24 +853,24 @@ Light is a wave phenomenon, as we have seen. Indeed, the wave properties of ligh
 
 Quantum mechanics tells us that all particles have wave properties. A particle with momentum $p$ and energy $E$ has an associated angular frequency and angular wave number related by 
 $$
-E=\hbar \omega, \quad p=\hbar k , \tag{10.104} \label{eq-10-104}
+E=\hbar \omega, \quad p=\hbar k , \tag{10.105} \label{eq-10-105}
 $$
 
 where $\hbar$ is Planck’s constant divided by $2 \pi$. This combination appears so ubiquitously in quantum mechanics that it has its own symbol, and we physicists almost always use $\hbar$ rather than $h$. The reason is just that $h$ is related to the frequency $ν$ rather than the angular frequency, $\omega$, and we have seen that $\omega$ is the more convenient measure for most purposes. In addition, the energy and momentum of the particle are related as follows: 
 $$
-E^{2}=p^{2} c^{2}+m^{2} c^{4}, \quad v=c \frac{p c}{E} \tag{10.105} \label{eq-10-105}
+E^{2}=p^{2} c^{2}+m^{2} c^{4}, \quad v=c \frac{p c}{E} \tag{10.106} \label{eq-10-106}
 $$
 
 where $m$ is the rest mass and $v$ is the classical velocity.
 
 If we put [10.105](#eq-10-105) into [10.106](#eq-10-106), we get a dispersion relation for the quantum mechanical wave associated with the particle 
 $$
-\omega^{2}=c^{2} k^{2}+\omega_{0}^{2}, \quad \omega_{0}=\frac{m c^{2}}{\hbar} . \tag{10.106} \label{eq-10-106}
+\omega^{2}=c^{2} k^{2}+\omega_{0}^{2}, \quad \omega_{0}=\frac{m c^{2}}{\hbar} . \tag{10.107} \label{eq-10-107}
 $$
 
 The classical velocity is the **group velocity** of the quantum mechanical wave! 
 $$
-v=\frac{\partial \omega}{\partial k}=c^{2} \frac{k}{\omega}=c \frac{p c}{E} \tag{10.107} \label{eq-10-107}
+v=\frac{\partial \omega}{\partial k}=c^{2} \frac{k}{\omega}=c \frac{p c}{E} \tag{10.108} \label{eq-10-108}
 $$
 
 In fact, particles, in a quantum mechanical picture, correspond to wave packets that move with the group velocity.
@@ -877,54 +881,54 @@ It would seem that we ought to be able to test this idea by looking at two photo
 
 The problem with this measurement as a test of the dispersion relation is that there are electrons lying around out there — free electrons in interstellar space ($10^{-1}$ to $10^{-2} \mathrm{~cm}^{-3}$). These electrons in space will wiggle in the $E$ field — this will produce a current density that will affect Maxwell’s equations, and that, in turn, will affect the dispersion relation. Let us analyze the effect of this dilute plasma assuming that the electron density is constant. Then (at least for the long wavelength radio waves of interest in these experiments) we can still use translation invariance to understand what is happening. Consider a plane wave in the $z$ direction and suppose that the electric field of the plane wave is in the $x$ direction. Then it is still true that at a given $\omega$ 
 $$
-E_{x}(\vec{r}, t)=E_{0} e^{i(k z-\omega t)}, \quad B_{y}(\vec{r}, t)=B_{0} e^{i(k z-\omega t)} , \tag{10.108} \label{eq-10-108}
+E_{x}(\vec{r}, t)=E_{0} e^{i(k z-\omega t)}, \quad B_{y}(\vec{r}, t)=B_{0} e^{i(k z-\omega t)} , \tag{10.109} \label{eq-10-109}
 $$
 
 for some $k$. To find $k$, we must look at the effect of the electric fields on the electrons, and then go back to Maxwell’s equations. The fields are very small, and for small fields the induced electron velocities, $v$ are small. Thus we can neglect $B$. Then the force on an electron at the point$(\vec{r}, t)$ is 
 $$
-F_{x}(\vec{r}, t)=e E_{x}(\vec{r}, t)=e E_{0} e^{i(k z-\omega t)}=m a_{x}(\vec{r}, t) \tag{10.109} \label{eq-10-109}
+F_{x}(\vec{r}, t)=e E_{x}(\vec{r}, t)=e E_{0} e^{i(k z-\omega t)}=m a_{x}(\vec{r}, t) \tag{10.110} \label{eq-10-110}
 $$
 
 The displacement of the electron has the same form: 
 $$
-d_{x}(\vec{r}, t)=d_{0} e^{i(k z-\omega t)} \tag{10.110} \label{eq-10-110}
+d_{x}(\vec{r}, t)=d_{0} e^{i(k z-\omega t)} \tag{10.111} \label{eq-10-111}
 $$
 
 which implies 
 $$
-a_{x}(\vec{r}, t)=-\omega^{2} d_{0} e^{i(k z-\omega t)} \tag{10.111} \label{eq-10-111}
+a_{x}(\vec{r}, t)=-\omega^{2} d_{0} e^{i(k z-\omega t)} \tag{10.112} \label{eq-10-112}
 $$
 
 comparing [10.110](#eq-10-110) and [10.112](#eq-10-112) gives 
 $$
-d_{0}=-\frac{e E_{0}}{m \omega^{2}} . \tag{10.112} \label{eq-10-112}
+d_{0}=-\frac{e E_{0}}{m \omega^{2}} . \tag{10.113} \label{eq-10-113}
 $$
 
 Thus the electrons are displaced $180^{\circ}$ out of phase with the electric field and in the same direction. Then the electron velocity is 
 $$
-v_{x}=\frac{i e E_{0}}{m \omega} e^{i(k z-\omega t)} . \tag{10.113} \label{eq-10-113}
+v_{x}=\frac{i e E_{0}}{m \omega} e^{i(k z-\omega t)} . \tag{10.114} \label{eq-10-114}
 $$
 
 The movement of the electrons gives rise to a current density:<sup>7 </sup>
 $$
-\mathcal{J}_{x}=\frac{i e^{2} N E_{0}}{m \omega} e^{i(k z-\omega t)} \tag{10.114} \label{eq-10-114}
+\mathcal{J}_{x}=\frac{i e^{2} N E_{0}}{m \omega} e^{i(k z-\omega t)} \tag{10.115} \label{eq-10-115}
 $$
 
 where $N$ is the electron number density.
 
 Putting this into the relevant Maxwell’s equations, we find 
 $$
-k E_{0}=\omega B_{0}, \quad-k B_{0}=-\omega \mu_{0} \epsilon_{0} E_{0}+\mu_{0} \frac{e^{2} N E_{0}}{m \omega} , \tag{10.115} \label{eq-10-115}
+k E_{0}=\omega B_{0}, \quad-k B_{0}=-\omega \mu_{0} \epsilon_{0} E_{0}+\mu_{0} \frac{e^{2} N E_{0}}{m \omega} , \tag{10.116} \label{eq-10-116}
 $$
 
 or using $c=1 / \sqrt{\mu_{0} \epsilon_{0}}$, [8.47](#eq-8-47), 
 $$
-B_{0}=\frac{k}{\omega} E_{0}, \quad-\frac{k^{2}}{\omega}=-\frac{\omega}{c^{2}}+\frac{e^{2} N}{c^{2} m \epsilon_{0} \omega} , \tag{10.116} \label{eq-10-116}
+B_{0}=\frac{k}{\omega} E_{0}, \quad-\frac{k^{2}}{\omega}=-\frac{\omega}{c^{2}}+\frac{e^{2} N}{c^{2} m \epsilon_{0} \omega} , \tag{10.117} \label{eq-10-117}
 $$
 
 or solving for $\omega^{2}$ 
 $$
-\omega^{2}=c^{2} k^{2}+\omega_{0}^{2}, \quad \text { with } \quad \omega_{0}^{2}=\frac{e^{2} N}{\epsilon_{0} m} . \tag{10.117} \label{eq-10-117}
+\omega^{2}=c^{2} k^{2}+\omega_{0}^{2}, \quad \text { with } \quad \omega_{0}^{2}=\frac{e^{2} N}{\epsilon_{0} m} . \tag{10.118} \label{eq-10-118}
 $$
 
 The constant $\omega_{0}$ in (10.118) is called the **“plasma frequency.”** The amazing thing is that it looks just like a photon mass. For $N \approx 10^{-2} \mathrm{~cm}^{-3}$, this is consistent with the observation from the pulsar.

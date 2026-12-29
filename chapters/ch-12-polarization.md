@@ -116,7 +116,7 @@ $$
 \left(\begin{array}{c}
 1 \\
 -i
-\end{array}\right) . \tag{12.9} \label{eq-12-9}
+\end{array}\right) . \tag{12.8}
 $$
 
 represents clockwise rotation of the string. This is called “right-circular polarization.”
@@ -133,7 +133,7 @@ $$
 \left(\begin{array}{c}
 A \\
 i B
-\end{array}\right) \tag{12.10} \label{eq-12-10}
+\end{array}\right) \tag{12.9} \label{eq-12-9}
 $$
 
 with $A > B > 0$ represents elliptical polarization. A point on the string traces out an ellipse with semi-major axis $A$ along the 1 axis and semi-minor axis $B$ along the 2 axis, with counterclockwise rotation, as shown in [Figure 12.3](#fig-12-3).
@@ -160,7 +160,7 @@ $$
 \end{array}\right)=e^{i \phi}\left(\begin{array}{c}
 A \cos \theta-i B \sin \theta \\
 A \sin \theta+i B \cos \theta
-\end{array}\right) \tag{12.11} \label{eq-12-11}
+\end{array}\right) \tag{12.10} \label{eq-12-10}
 $$
 
 with $A \geq|B|$ and $0 \leq \theta<\pi$ and $\phi$ is a real phase (which is not very relevant to the physics but can be there to make the math look uglier). This represents elliptical polarization with semi-major axis $A$ at an angle $\theta$ with the 1 axis, as in 
@@ -168,7 +168,7 @@ $$
 u_{\theta}=\left(\begin{array}{c}
 \cos \theta \\
 \sin \theta
-\end{array}\right) . \tag{12.12} \label{eq-12-12}
+\end{array}\right) . \tag{12.6}
 $$
 
 and semi-minor axis $B$ as shown in [Figure 12.4](#fig-12-4). If $B$ is positive (negative), the rotation is counterclockwise (clockwise). The physically interesting parameters $A$, $B$ and $\theta$ can be found from $\psi_{1}$ and $\psi_{2}$ as follows: 
@@ -176,13 +176,13 @@ $$
 \begin{gathered}
 A^{2}+B^{2}=\left|\psi_{1}\right|^{2}+\left|\psi_{2}\right|^{2} , \\
 A B=-\operatorname{Im}\left(\psi_{1} \psi_{2}^{*}\right) .
- \tag{12.13} \label{eq-12-13}
+ \tag{12.11} \label{eq-12-11}
 \end{gathered}
 $$
 
 Thus, 
 $$
-A \pm B=\sqrt{\left|\psi_{1}\right|^{2}+\left|\psi_{2}\right|^{2} \mp 2 \operatorname{Im}\left(\psi_{1} \psi_{2}^{*}\right)} , \tag{12.14} \label{eq-12-14}
+A \pm B=\sqrt{\left|\psi_{1}\right|^{2}+\left|\psi_{2}\right|^{2} \mp 2 \operatorname{Im}\left(\psi_{1} \psi_{2}^{*}\right)} , \tag{12.12} \label{eq-12-12}
 $$
 
 gives $A$ and $B$. Then $\theta$ satisfies 
@@ -190,7 +190,7 @@ $$
 \begin{aligned}
 &\left(A^{2}-B^{2}\right) \cos 2 \theta=\left|\psi_{1}\right|^{2}-\left|\psi_{2}\right|^{2} , \\
 &\left(A^{2}-B^{2}\right) \sin 2 \theta=2 \operatorname{Re}\left(\psi_{1} \psi_{2}^{*}\right) .
- \tag{12.15} \label{eq-12-15}
+ \tag{12.13} \label{eq-12-13}
 \end{aligned}
 $$
 
@@ -204,20 +204,20 @@ Notice that the overall phase factor $e^{i \phi}$ cancels out in [12.11](#eq-12-
 
 We saw in chapters 8 and 9 that an electromagnetic plane wave traveling in the $+z$ direction looks like this, 
 $$
-E_{x}(z, t)=\varepsilon_{x} e^{i(k z-\omega t)}, \quad E_{y}(z, t)=\varepsilon_{y} e^{i(k z-\omega t)}, \tag{12.16} \label{eq-12-16}
+E_{x}(z, t)=\varepsilon_{x} e^{i(k z-\omega t)}, \quad E_{y}(z, t)=\varepsilon_{y} e^{i(k z-\omega t)}, \tag{12.14} \label{eq-12-14}
 $$
 
 $$
-B_{x}(z, t)=\beta_{x} e^{i(k z-\omega t)}, \quad B_{y}(z, t)=\beta_{y} e^{i(k z-\omega t)}, \tag{12.17} \label{eq-12-17}
+B_{x}(z, t)=\beta_{x} e^{i(k z-\omega t)}, \quad B_{y}(z, t)=\beta_{y} e^{i(k z-\omega t)}, \tag{12.15} \label{eq-12-15}
 $$
 
 $$
-E_{z}(z, t)=B_{z}(z, t)=0, \tag{12.18} \label{eq-12-18}
+E_{z}(z, t)=B_{z}(z, t)=0, \tag{12.16} \label{eq-12-16}
 $$
 
 where the $\beta$s are determined by Maxwell’s equations to be 
 $$
-\beta_{y}=\frac{n}{c} \varepsilon_{x}, \quad \beta_{x}=-\frac{n}{c} \varepsilon_{y} . \tag{12.19} \label{eq-12-19}
+\beta_{y}=\frac{n}{c} \varepsilon_{x}, \quad \beta_{x}=-\frac{n}{c} \varepsilon_{y} . \tag{12.17} \label{eq-12-17}
 $$
 
 As usual, we have written the wave with the irreducible time dependence, $e^{-i \omega t}$. To get the real electric and magnetic fields, we take the real part of [12.14](#eq-12-14)-[12.15](#eq-12-15). Note, in particular, that the constants $\varepsilon_{j}$ and $\beta_{j}$ for $j = x$ and $y$ may be complex.
@@ -226,12 +226,12 @@ The restriction to motion in the $z$ direction is not important. Because the phy
 
 1. $\vec{k}$, $\vec{E}$ and $\vec{B}$ are mutually orthogonal vectors, 
 $$
-\vec{k} \cdot \vec{E}=\vec{k} \cdot \vec{B}=\vec{E} \cdot \vec{B}=0 ; \tag{12.20} \label{eq-12-20}
+\vec{k} \cdot \vec{E}=\vec{k} \cdot \vec{B}=\vec{E} \cdot \vec{B}=0 ; \tag{12.18} \label{eq-12-18}
 $$
 
 2. $\vec{B}$ is determined by the cross product 
 $$
-\vec{B}=\frac{n}{c} \hat{k} \times \vec{E}=\frac{1}{\omega} \vec{k} \times \vec{E} , \tag{12.21} \label{eq-12-21}
+\vec{B}=\frac{n}{c} \hat{k} \times \vec{E}=\frac{1}{\omega} \vec{k} \times \vec{E} , \tag{12.19} \label{eq-12-19}
 $$
 
     where $\hat{k}$ is a unit vector in the direction of the $\vec{k}$ vector, the direction of propagation of the wave.
@@ -241,13 +241,13 @@ $$
 \begin{aligned}
 &\vec{E}=\operatorname{Re}\left(\vec{e}(\vec{k}) e^{i \vec{k} \cdot \vec{r}-i \omega t}\right) \\
 &\vec{B}=\operatorname{Re}\left(\vec{b}(\vec{k}) e^{i \vec{k} \cdot \vec{r}-i \omega t}\right)
- \tag{12.22} \label{eq-12-22}
+ \tag{12.20} \label{eq-12-20}
 \end{aligned}
 $$
 
 where the vectors, $\vec{e}$ and $\vec{b}$, are complex, in general, satisfying 
 $$
-\vec{b}(\vec{k})=\frac{1}{\omega} \vec{k} \times \vec{e}(\vec{k})=\frac{n}{c} \hat{k} \times \vec{e}(\vec{k}) \quad \text { and } \quad \hat{k} \cdot \vec{e}(\vec{k})=0 . \tag{12.23} \label{eq-12-23}
+\vec{b}(\vec{k})=\frac{1}{\omega} \vec{k} \times \vec{e}(\vec{k})=\frac{n}{c} \hat{k} \times \vec{e}(\vec{k}) \quad \text { and } \quad \hat{k} \cdot \vec{e}(\vec{k})=0 . \tag{12.21} \label{eq-12-21}
 $$
 
 There are two things to note about the relations, [12.21](#eq-12-21).
@@ -258,12 +258,12 @@ There are two things to note about the relations, [12.21](#eq-12-21).
 
 In the two-dimensional space perpendicular to $\vec{k}$, we can choose a basis of real vectors, $\hat{e}_{1}$ and $\hat{e}_{2}$, where 
 $$
-\hat{e}_{1} \cdot \hat{k}=\hat{e}_{2} \cdot \hat{k}=\hat{e}_{1} \cdot \hat{e}_{2}=0, \quad \hat{e}_{1} \times \hat{e}_{2}=\hat{k}. \tag{12.24} \label{eq-12-24}
+\hat{e}_{1} \cdot \hat{k}=\hat{e}_{2} \cdot \hat{k}=\hat{e}_{1} \cdot \hat{e}_{2}=0, \quad \hat{e}_{1} \times \hat{e}_{2}=\hat{k}. \tag{12.22} \label{eq-12-22}
 $$
 
 For example, for a plane wave traveling in the $z$ direction, $\hat{k}=\hat{z}$, we could take $e_{1}=\hat{x}$ and $e_{2}=\hat{y}$. Then we can write 
 $$
-\vec{e}(\vec{k})=\psi_{1} \hat{e}_{1}+\psi_{2} \hat{e}_{2}. \tag{12.25} \label{eq-12-25}
+\vec{e}(\vec{k})=\psi_{1} \hat{e}_{1}+\psi_{2} \hat{e}_{2}. \tag{12.23} \label{eq-12-23}
 $$
 
 The components, $\psi_{1}$ and $\psi_{2}$ go into the two-dimensional vector, [12.3](#eq-12-3), that describes the polarization state of the electromagnetic wave, just as it describes the polarization state of the string.[^12-2-1] We can always go back to the components of the electric field using [12.23](#eq-12-23) and [12.20](#eq-12-20) and then find the magnetic field using [12.21](#eq-12-21).
@@ -274,22 +274,22 @@ Now the entire discussion of transverse waves on a string from [12.4](#eq-12-4) 
 
 The energy density in an electromagnetic field is 
 $$
-\mathcal{E}=\frac{1}{2}\left(\epsilon \vec{E}^{2}+\frac{1}{\mu} \vec{B}^{2}\right) . \tag{12.26} \label{eq-12-26}
+\mathcal{E}=\frac{1}{2}\left(\epsilon \vec{E}^{2}+\frac{1}{\mu} \vec{B}^{2}\right) . \tag{12.24} \label{eq-12-24}
 $$
 
 Because the energy density is a nonlinear function of the field strengths, we must use **real** fields in [12.24](#eq-12-24). The momentum density is 
 $$
-\overrightarrow{\mathcal{P}}=\epsilon \vec{E} \times \vec{B} . \tag{12.27} \label{eq-12-27}
+\overrightarrow{\mathcal{P}}=\epsilon \vec{E} \times \vec{B} . \tag{12.25} \label{eq-12-25}
 $$
 
 The Poynting vector, a measure of energy flow, is 
 $$
-\vec{S}=c^{2} \overrightarrow{\mathcal{P}} . \tag{12.28} \label{eq-12-28}
+\vec{S}=c^{2} \overrightarrow{\mathcal{P}} . \tag{12.26} \label{eq-12-26}
 $$
 
 These quantities satisfy 
 $$
-\frac{\partial}{\partial t} \mathcal{E}+\vec{\nabla} \cdot \vec{S}=0 . \tag{12.29} \label{eq-12-29}
+\frac{\partial}{\partial t} \mathcal{E}+\vec{\nabla} \cdot \vec{S}=0 . \tag{12.27} \label{eq-12-27}
 $$
 
 The Poynting vector is useful because it measures the intensity of the wave, the energy per unit time per unit area carried by the electromagnetic wave. The relation, [12.27](#eq-12-27), then expresses conservation of energy. The sum of the change in the energy density at any point plus the energy flowing away from it is zero.
@@ -299,12 +299,12 @@ $$
 \begin{aligned}
 &\vec{E}=\operatorname{Re}\left(\vec{e}(\vec{k}) e^{i \vec{k} \cdot \vec{r}-i \omega t}\right) \\
 &\vec{B}=\operatorname{Re}\left(\vec{b}(\vec{k}) e^{i \vec{k} \cdot \vec{r}-i \omega t}\right)
- \tag{12.30} \label{eq-12-30}
+ \tag{12.20}
 \end{aligned}
 $$
 
 $$
-\vec{b}(\vec{k})=\frac{1}{\omega} \vec{k} \times \vec{e}(\vec{k})=\frac{n}{c} \hat{k} \times \vec{e}(\vec{k}) \quad \text { and } \quad \hat{k} \cdot \vec{e}(\vec{k})=0 . \tag{12.31} \label{eq-12-31}
+\vec{b}(\vec{k})=\frac{1}{\omega} \vec{k} \times \vec{e}(\vec{k})=\frac{n}{c} \hat{k} \times \vec{e}(\vec{k}) \quad \text { and } \quad \hat{k} \cdot \vec{e}(\vec{k})=0 . \tag{12.21}
 $$
 
 The result is 
@@ -312,31 +312,31 @@ $$
 \begin{gathered}
 \vec{E}=A_{1} \hat{e}_{1} \cos \left(\vec{k} \cdot \vec{r}-\omega t+\phi_{1}\right)+A_{2} \hat{e}_{2} \cos \left(\vec{k} \cdot \vec{r}-\omega t+\phi_{2}\right) , \\
 \vec{B}=\sqrt{\mu \epsilon}\left(A_{1} \hat{e}_{2} \cos \left(\vec{k} \cdot \vec{r}-\omega t+\phi_{1}\right)-A_{2} \hat{e}_{1} \cos \left(\vec{k} \cdot \vec{r}-\omega t+\phi_{2}\right)\right) .
- \tag{12.32} \label{eq-12-32}
+ \tag{12.28} \label{eq-12-28}
 \end{gathered}
 $$
 
 Putting this into [12.24](#eq-12-24) and [12.26](#eq-12-26) gives 
 $$
-\mathcal{E}=\frac{\epsilon}{4 \pi}\left(A_{1}^{2} \cos ^{2}\left(\vec{k} \cdot \vec{r}-\omega t+\phi_{1}\right)+A_{2}^{2} \cos ^{2}\left(\vec{k} \cdot \vec{r}-\omega t+\phi_{2}\right)\right), \tag{12.33} \label{eq-12-33}
+\mathcal{E}=\frac{\epsilon}{4 \pi}\left(A_{1}^{2} \cos ^{2}\left(\vec{k} \cdot \vec{r}-\omega t+\phi_{1}\right)+A_{2}^{2} \cos ^{2}\left(\vec{k} \cdot \vec{r}-\omega t+\phi_{2}\right)\right), \tag{12.29} \label{eq-12-29}
 $$
 
 $$
-\vec{S}=\hat{k} \sqrt{\frac{\epsilon}{\mu}} \frac{c}{4 \pi}\left(A_{1}^{2} \cos ^{2}\left(\vec{k} \cdot \vec{r}-\omega t+\phi_{1}\right)+A_{2}^{2} \cos ^{2}\left(\vec{k} \cdot \vec{r}-\omega t+\phi_{2}\right)\right) . \tag{12.34} \label{eq-12-34}
+\vec{S}=\hat{k} \sqrt{\frac{\epsilon}{\mu}} \frac{c}{4 \pi}\left(A_{1}^{2} \cos ^{2}\left(\vec{k} \cdot \vec{r}-\omega t+\phi_{1}\right)+A_{2}^{2} \cos ^{2}\left(\vec{k} \cdot \vec{r}-\omega t+\phi_{2}\right)\right) . \tag{12.30} \label{eq-12-30}
 $$
 
 You can check explicitly that [12.27](#eq-12-27) is satisfied. Because $\omega$ is very large for interesting electromagnetic waves, we are almost always interested in only the time averaged values of $\mathcal{E}$ and $\vec{S}$. These are 
 $$
-\langle\mathcal{E}\rangle=\frac{\epsilon}{8 \pi}\left(A_{1}^{2}+A_{2}^{2}\right), \tag{12.35} \label{eq-12-35}
+\langle\mathcal{E}\rangle=\frac{\epsilon}{8 \pi}\left(A_{1}^{2}+A_{2}^{2}\right), \tag{12.31} \label{eq-12-31}
 $$
 
 $$
-\langle\vec{S}\rangle=\hat{k} \sqrt{\frac{\epsilon}{\mu}} \frac{c}{8 \pi}\left(A_{1}^{2}+A_{2}^{2}\right) . \tag{12.36} \label{eq-12-36}
+\langle\vec{S}\rangle=\hat{k} \sqrt{\frac{\epsilon}{\mu}} \frac{c}{8 \pi}\left(A_{1}^{2}+A_{2}^{2}\right) . \tag{12.32} \label{eq-12-32}
 $$
 
 Note that the time averaged values depend only on the quantity 
 $$
-|Z|^{2} \equiv\left|\psi_{1}\right|^{2}+\left|\psi_{2}\right|^{2}=A_{1}^{2}+A_{2}^{2} . \tag{12.37} \label{eq-12-37}
+|Z|^{2} \equiv\left|\psi_{1}\right|^{2}+\left|\psi_{2}\right|^{2}=A_{1}^{2}+A_{2}^{2} . \tag{12.33} \label{eq-12-33}
 $$
 
 **The intensity of the light is proportional to** $|Z|^{2}$**.**
@@ -348,7 +348,7 @@ $$
 R_{\theta}=\left(\begin{array}{cc}
 \cos \theta & -\sin \theta \\
 \sin \theta & \cos \theta
-\end{array}\right) . \tag{12.38} \label{eq-12-38}
+\end{array}\right) . \tag{12.34} \label{eq-12-34}
 $$
 
 For example, $R_{\theta}$ acting on $u_{1}$, [12.4](#eq-12-4), gives $u_{\theta}$, [12.6](#eq-12-6): 
@@ -359,7 +359,7 @@ R_{\theta}\left(\begin{array}{l}
 \end{array}\right)=\left(\begin{array}{l}
 \cos \theta \\
 \sin \theta
-\end{array}\right) . \tag{12.39} \label{eq-12-39}
+\end{array}\right) . \tag{12.35} \label{eq-12-35}
 $$
 
 But on the left- and right-circularly polarized states, 
@@ -376,7 +376,7 @@ i
 \end{array}\right)=e^{i \theta}\left(\begin{array}{c}
 1 \\
 -i
-\end{array}\right) . \tag{12.40} \label{eq-12-40}
+\end{array}\right) . \tag{12.36} \label{eq-12-36}
 $$
 
 This is related to the fact that the circularly polarized states carry the maximum angular momentum possible, which in turn is related to the quantum mechanical property of the spin of the photon.
@@ -398,12 +398,12 @@ $$
 \begin{aligned}
 \vec{E} &=\operatorname{Re}\left(\vec{e}(\vec{k}) e^{i \vec{k} \cdot \vec{r}-i \omega t}\right) \\
 \vec{B} &=\operatorname{Re}\left(\vec{b}(\vec{k}) e^{i \vec{k} \cdot \vec{r}-i \omega t}\right)
- \tag{12.41} \label{eq-12-41}
+ \tag{12.20}
 \end{aligned}
 $$
 
 $$
-\vec{b}(\vec{k})=\frac{1}{\omega} \vec{k} \times \vec{e}(\vec{k})=\frac{n}{c} \hat{k} \times \vec{e}(\vec{k}) \quad \text { and } \quad \hat{k} \cdot \vec{e}(\vec{k})=0. \tag{12.42} \label{eq-12-42}
+\vec{b}(\vec{k})=\frac{1}{\omega} \vec{k} \times \vec{e}(\vec{k})=\frac{n}{c} \hat{k} \times \vec{e}(\vec{k}) \quad \text { and } \quad \hat{k} \cdot \vec{e}(\vec{k})=0. \tag{12.21}
 $$
 
 every plane wave is polarized. However, in an “unpolarized” beam, the light wave consists of a range of angular frequencies with different polarizations. As a result of the interference of the different harmonic components of the wave, the polarization wanders more or less randomly as a function of time and space, and on the average, no particular polarization is picked out. A simple example of what this looks like is animated in program 12-2, where we plot an electric field of the form 
@@ -411,7 +411,7 @@ $$
 \begin{aligned}
 &E_{x}(t)=\cos \left(\omega_{1} t+\phi_{1}\right)+\cos \left(\omega_{2} t+\phi_{2}\right), \\
 &E_{y}(t)=\cos \left(\omega_{3} t+\phi_{3}\right)+\cos \left(\omega_{4} t+\phi_{4}\right),
- \tag{12.43} \label{eq-12-43}
+ \tag{12.37} \label{eq-12-37}
 \end{aligned}
 $$
 
@@ -438,12 +438,12 @@ $$
 k=\left\{\begin{array}{l}
 \frac{n_{x}}{c} \omega \text { for polarization in the } x \text { direction } \\
 \frac{n_{y}}{c} \omega \text { for polarization in the } y \text { direction }
-\end{array}\right. \tag{12.44} \label{eq-12-44}
+\end{array}\right. \tag{12.38} \label{eq-12-38}
 $$
 
 In particular, the phase **difference**, between $x$ and $y$ polarized light in going through the plate is 
 $$
-\Delta \phi=\frac{n_{x}-n_{y}}{c} \omega \ell . \tag{12.45} \label{eq-12-45}
+\Delta \phi=\frac{n_{x}-n_{y}}{c} \omega \ell . \tag{12.39} \label{eq-12-39}
 $$
 
 Note that in general the phase difference, $\Delta \phi$, depends on the frequency of the light. Even if $n_{x}$ and $n_{y}$ depend on frequency, it would be a bizarre accident if that dependence canceled the $\omega$ dependence from the explicit factor of $\omega$ in [12.39](#eq-12-39).
@@ -460,7 +460,7 @@ $$
 Z=\left(\begin{array}{l}
 1 / \sqrt{2} \\
 1 / \sqrt{2}
-\end{array}\right) \tag{12.46} \label{eq-12-46}
+\end{array}\right) \tag{12.40} \label{eq-12-40}
 $$
 
 and the second polarizer absorbs it.
@@ -470,7 +470,7 @@ $$
 Z=\left(\begin{array}{c}
 1 / \sqrt{2} \\
 e^{-i \Delta \phi} / \sqrt{2}
-\end{array}\right) . \tag{12.47} \label{eq-12-47}
+\end{array}\right) . \tag{12.41} \label{eq-12-41}
 $$
 
 For frequencies such that $e^{-i \Delta \phi}$ is −1, the light is polarized in the −$45^{\circ}$ direction, and gets through the second polarizer without further attenuation. But for frequencies such that $e^{-i \Delta \phi}$ is 1, the light is still absorbed by the second polarizer. Intermediate frequencies are partially absorbed.
@@ -484,12 +484,12 @@ $$
 P_{\theta}=\left(\begin{array}{cc}
 \cos ^{2} \theta & \cos \theta \sin \theta \\
 \cos \theta \sin \theta & \sin ^{2} \theta
-\end{array}\right) . \tag{12.48} \label{eq-12-48}
+\end{array}\right) . \tag{12.42} \label{eq-12-42}
 $$
 
 The object $P_{\theta}$ is called a **“projection operator,”** because it projects the vector onto the direction parallel to $u_{\theta}$. It satisfies 
 $$
-P_{\theta} P_{\theta}=P_{\theta}, \tag{12.49} \label{eq-12-49}
+P_{\theta} P_{\theta}=P_{\theta}, \tag{12.43} \label{eq-12-43}
 $$
 
 as it must, since the first polarizer produces polarized light and the second one transmits it perfectly. $P_{\theta}$ acting on a vector transmits the component in the $\theta$ direction. This is easiest to visualize if $\theta = 0$ or $\pi / 2$. The matrices 
@@ -500,7 +500,7 @@ P_{0}=\left(\begin{array}{ll}
 \end{array}\right), \quad P_{\pi / 2}=\left(\begin{array}{ll}
 0 & 0 \\
 0 & 1
-\end{array}\right) , \tag{12.50} \label{eq-12-50}
+\end{array}\right) , \tag{12.44} \label{eq-12-44}
 $$
 
 represent polarizers along the 1 and 2 axes respectively.
@@ -510,29 +510,29 @@ $$
 Q_{0}=\left(\begin{array}{ll}
 1 & 0 \\
 0 & i
-\end{array}\right) . \tag{12.51} \label{eq-12-51}
+\end{array}\right) . \tag{12.45} \label{eq-12-45}
 $$
 
 Notice that we can write 
 $$
-Q_{0}=P_{0}+i P_{\pi / 2} . \tag{12.52} \label{eq-12-52}
+Q_{0}=P_{0}+i P_{\pi / 2} . \tag{12.46} \label{eq-12-46}
 $$
 
 This should convince you that in general if the fast axis is in the $\theta$ direction, the quarter wave plate looks like 
 $$
-Q_{\theta}=P_{\theta}+i P_{\theta+\pi / 2} . \tag{12.53} \label{eq-12-53}
+Q_{\theta}=P_{\theta}+i P_{\theta+\pi / 2} . \tag{12.47} \label{eq-12-47}
 $$
 
 The discussion of [12.39](#eq-12-39) shows that in general, a wave plate will only be a quarter wave plate for light of a definite frequency.
 
 A wave plate in which the phase difference is $\pi$ is called a “half wave plate.” A half wave plate is obtained by replacing the $i$ in [12.45](#eq-12-45)-[12.47](#eq-12-47) by -1. Thus, 
 $$
-H_{\theta}=P_{\theta}-P_{\theta+\pi / 2} . \tag{12.54} \label{eq-12-54}
+H_{\theta}=P_{\theta}-P_{\theta+\pi / 2} . \tag{12.48} \label{eq-12-48}
 $$
 
 Notice that 
 $$
-H_{\theta}=Q_{\theta} Q_{\theta}; \tag{12.55} \label{eq-12-55}
+H_{\theta}=Q_{\theta} Q_{\theta}; \tag{12.49} \label{eq-12-49}
 $$
 
 two quarter wave plates make a half wave plate.
@@ -555,7 +555,7 @@ Q_{0} P_{\pi / 4}=\left(\begin{array}{cc}
 \end{array}\right)=\left(\begin{array}{cc}
 1 / 2 & 1 / 2 \\
 i / 2 & i / 2
-\end{array}\right) . \tag{12.56} \label{eq-12-56}
+\end{array}\right) . \tag{12.50} \label{eq-12-50}
 $$
 
 When this acts on an arbitrary vector you get circular polarization unless the vector is annihilated by $P_{\pi / 4}$. 
@@ -566,7 +566,7 @@ Q_{0} P_{\pi / 4}\left(\begin{array}{l}
 \end{array}\right)=\frac{\psi_{1}+\psi_{2}}{2}\left(\begin{array}{l}
 1 \\
 i
-\end{array}\right) . \tag{12.57} \label{eq-12-57}
+\end{array}\right) . \tag{12.51} \label{eq-12-51}
 $$
 
 In the opposite order, $P_{\pi / 4} Q_{0}$ is an analyzer for circularly polarized light. It annihilates counterclockwise light and converts clockwise polarized light to light linearly polarized in the $\pi / 4$ direction.
@@ -590,7 +590,7 @@ Because of the handedness of the sugar molecules, the index of refraction of the
 
 We can now use our matrix language to see how this leads to optical activity. Up to an irrelevant overall phase, we can choose the phase produced on the left-circularly polarized light to be −$\theta$ and that on the right-circularly polarized light to be $\theta$. Then we can represent the action of the syrup on an arbitrary wave by the matrix 
 $$
-e^{-i \theta} P_{+}+e^{i \theta} P_{-} , \tag{12.58} \label{eq-12-58}
+e^{-i \theta} P_{+}+e^{i \theta} P_{-} , \tag{12.52} \label{eq-12-52}
 $$
 
 where $P_{\pm}$ are matrices that pick out the left- and right-circularly polarized components, respectively. They satisfy 
@@ -604,7 +604,7 @@ P_{\pm}\left(\begin{array}{c}
 \end{array}\right), \quad P_{\pm}\left(\begin{array}{c}
 1 \\
 \mp i
-\end{array}\right)=0 . \tag{12.59} \label{eq-12-59}
+\end{array}\right)=0 . \tag{12.53} \label{eq-12-53}
 $$
 
 You can check that the matrices are 
@@ -612,7 +612,7 @@ $$
 P_{\pm}=\frac{1}{2}\left(\begin{array}{cc}
 1 & \mp i \\
 \pm i & 1
-\end{array}\right) . \tag{12.60} \label{eq-12-60}
+\end{array}\right) . \tag{12.54} \label{eq-12-54}
 $$
 
 Then [12.52](#eq-12-52) becomes 
@@ -626,7 +626,7 @@ i & 1
 \end{array}\right)=\left(\begin{array}{cc}
 \cos \theta & -\sin \theta \\
 \sin \theta & \cos \theta
-\end{array}\right) . \tag{12.61} \label{eq-12-61}
+\end{array}\right) . \tag{12.55} \label{eq-12-55}
 $$
 
 This is just the rotation matrix $R_{\theta}$, of [12.34](#eq-12-34)! $R_{\theta}$ rotates both components of any light by an angle $\theta$.
@@ -669,12 +669,12 @@ $$
 \begin{array}{cl}
 \psi(r, t) \propto e^{i \vec{k} \cdot \vec{r}}+R e^{i \vec{k} \cdot \vec{r}} & \text { for } z \leq 0 \\
 \psi(r, t) \propto \tau e^{i \vec{k}^{\prime} \cdot \vec{r}} & \text { for } z \geq 0
-\end{array} \tag{12.62} \label{eq-12-62}
+\end{array} \tag{12.56} \label{eq-12-56}
 $$
 
 where 
 $$
-\tilde{k}_{x}=k_{x}, \quad k_{x}^{\prime}=k_{x} , \tag{12.63} \label{eq-12-63}
+\tilde{k}_{x}=k_{x}, \quad k_{x}^{\prime}=k_{x} , \tag{12.57} \label{eq-12-57}
 $$
 
 and 
@@ -682,7 +682,7 @@ $$
 \begin{gathered}
 \tilde{k}_{z}=-\sqrt{\omega^{2} / v^{2}-k_{x}^{2}}=-k_{z} \\
 k_{z}^{\prime}=\sqrt{\omega^{2} / v^{\prime 2}-k_{x}^{2}}
- \tag{12.64} \label{eq-12-64}
+ \tag{12.58} \label{eq-12-58}
 \end{gathered} .
 $$
 
@@ -692,7 +692,7 @@ $$
 &k \cdot \sin \theta=k^{\prime} \sin \theta^{\prime} . \\
 &|\vec{k}|=\sqrt{\mu \epsilon} \frac{\omega}{c}=n \frac{\omega}{c} \\
 &n \sin \theta=n^{\prime} \sin \theta^{\prime} .
- \tag{12.65} \label{eq-12-65}
+ \tag{12.59} \label{eq-12-59}
 \end{aligned}
 $$
 
@@ -713,13 +713,13 @@ $$
 E_{y}(r, t)=A e^{i(\vec{k} \vec{r}-\omega t)}+R_{\perp} A e^{i(\tilde{k} \cdot \vec{r}-\omega t)} \quad \text { for } z \leq 0 \\
 E_{y}(r, t)=\tau_{\perp} A e^{i\left(\vec{k}^{\prime} \cdot \vec{r}-\omega t\right)} \quad \text { for } z \geq 0 \\
 E_{z}=E_{x}=0
- \tag{12.66} \label{eq-12-66}
+ \tag{12.60} \label{eq-12-60}
 \end{gathered}
 $$
 
 Using [12.19](#eq-12-19)) 
 $$
-\vec{B}=\frac{n}{c} \hat{k} \times \vec{E}=\frac{1}{\omega} \vec{k} \times \vec{E} , \tag{12.67} \label{eq-12-67}
+\vec{B}=\frac{n}{c} \hat{k} \times \vec{E}=\frac{1}{\omega} \vec{k} \times \vec{E} , \tag{12.19}
 $$
 
 we can write 
@@ -730,17 +730,36 @@ B_{x}(r, t)--\frac{n^{\prime}}{c} \cos \theta^{\prime} \tau_{\perp} A e^{i\left(
 B_{z}(r, t)=\frac{n}{c} \sin \theta A e^{i(\vec{k} \cdot \vec{r}-\omega t)}+\frac{n}{c} \sin \theta R_{\perp} A e^{i(\vec{k} \cdot \vec{r}-\omega t)} & & \text { for } z \leq 0 \\
 B_{z}(r, t)=\frac{n^{\prime}}{c} \sin \theta^{\prime} \tau_{\perp} A e^{i\left(\vec{k}^{\prime} \cdot \vec{r}-\omega t\right)} & & \text { for } z \geq 0 \\
 B_{y}=0 &
-\end{array} \tag{12.68} \label{eq-12-68}
+\end{array} \tag{12.61} \label{eq-12-61}
 $$
 
 The system is shown in [Figure 12.11](#fig-12-11). This figure shows the directions of the magnetic fields of the incoming ($\vec{B}_{i}$), reflected ($\vec{B}_{r}$), and transmitted ($\vec{B}_{t}$) component waves in scattering of an electromagnetic plane wave polarized parallel to a plane dielectric boundary. The $\vec{k}$ vectors are shown directly beneath the magnetic fields. The nontrivial boundary conditions are that $E_{y}$ and $B_{x}$ are continuous (the latter because we have assumed $\mu=1$ so there is no sheet of bound current on the boundary). $B_{z}$ is also continuous, but that provides no new information. Thus 
 $$
-1+R_{\perp}=\tau_{\perp} \tag{12.69} \label{eq-12-69}
+1+R_{\perp}=\tau_{\perp} \tag{12.62} \label{eq-12-62}
+$$
+
+and
+$$
+n \cos \theta\left(1-R_{\perp}\right)=n^{\prime} \cos \theta^{\prime} \tau_{\perp} \tag{12.63} \label{eq-12-63}
+$$
+
+or because $n \propto|\vec{k}|$
+$$
+k_{z}\left(1-R_{\perp}\right)=k_{z}^{\prime} \tau_{\perp} . \tag{12.64} \label{eq-12-64}
+$$
+
+Thus
+$$
+\tau_{\perp}=\frac{2}{1+\xi_{\perp}} \tag{12.65} \label{eq-12-65}
+$$
+
+$$
+R_{\perp}=\frac{1-\xi_{\perp}}{1+\xi_{\perp}} \tag{12.66} \label{eq-12-66}
 $$
 
 where 
 $$
-\xi_{\perp}=\frac{k_{z}^{\prime}}{k_{z}} . \tag{12.70} \label{eq-12-70}
+\xi_{\perp}=\frac{k_{z}^{\prime}}{k_{z}} . \tag{12.67} \label{eq-12-67}
 $$
 
 ### Polarization in the Scattering Plane
@@ -751,7 +770,7 @@ $$
 B_{y}(r, t)=A e^{i(\vec{k} \cdot \vec{r}-\omega t)}+R_{\|} A e^{i(\vec{k} \cdot \vec{r}-\omega t)} & \text { for } z \leq 0 \\
 B_{y}(r, t)=\tau_{\|} A e^{i\left(\vec{k}^{\prime} \cdot \vec{r}-\omega t\right)} & \text { for } z \geq 0 \\
 B_{z}=B_{x}=0, &
-\end{array} \tag{12.71} \label{eq-12-71}
+\end{array} \tag{12.68} \label{eq-12-68}
 $$
 
 where, for convenience, we have defined the reflection and transmission coefficients in terms of the magnetic fields, and 
@@ -762,53 +781,53 @@ E_{x}(r, t)=\frac{c}{n^{\prime}} \cos \theta^{\prime} \tau_{\|} A e^{i\left(\vec
 E_{z}(r, t)=-\frac{c}{n} \sin \theta A e^{i(\vec{k} \cdot \vec{r}-\omega t)}-\frac{c}{n} \sin \theta R_{\|} A e^{i(-\tilde{\vec{k}} \cdot \vec{r}-\omega t)} & & \text { for } z \leq 0 \\
 E_{z}(r, t)=-\frac{c}{n^{\prime}} \sin \theta^{\prime} \tau_{\|} A e^{i\left(\vec{k}^{\prime} \cdot \vec{r}-\omega t\right)} & & \text { for } z \geq 0 \\
 E_{z}=0 . &
-\end{array} \tag{12.72} \label{eq-12-72}
+\end{array} \tag{12.69} \label{eq-12-69}
 $$
 
 Now the nontrivial boundary conditions are the continuity of $B_{y}$ and $E_{x}$. $E_{z}$ is not continuous because a surface bound charge density builds up on the dielectric boundary. The boundary conditions yield 
 $$
-1+R_{\|}=\tau_{\|} \tag{12.73} \label{eq-12-73}
+1+R_{\|}=\tau_{\|} \tag{12.70} \label{eq-12-70}
 $$
 
 $$
-\frac{\cos \theta}{n}\left(1-R_{\|}\right)=\frac{\cos \theta^{\prime}}{n^{\prime}} \tau_{\|} \tag{12.74} \label{eq-12-74}
+\frac{\cos \theta}{n}\left(1-R_{\|}\right)=\frac{\cos \theta^{\prime}}{n^{\prime}} \tau_{\|} \tag{12.71} \label{eq-12-71}
 $$
 
 or 
 $$
-\tau_{\|}=\frac{2}{1+\xi_{\|}} \tag{12.75} \label{eq-12-75}
+\tau_{\|}=\frac{2}{1+\xi_{\|}} \tag{12.72} \label{eq-12-72}
 $$
 
 $$
-R_{\|}=\frac{1-\xi \|}{1+\xi_{\|}} \tag{12.76} \label{eq-12-76}
+R_{\|}=\frac{1-\xi \|}{1+\xi_{\|}} \tag{12.73} \label{eq-12-73}
 $$
 
 where 
 $$
-\xi_{\|}=\frac{\cos \theta^{\prime} / n^{\prime}}{\cos \theta / n}=\frac{n^{2} k_{z}^{\prime}}{n^{\prime 2} k_{z}} . \tag{12.77} \label{eq-12-77}
+\xi_{\|}=\frac{\cos \theta^{\prime} / n^{\prime}}{\cos \theta / n}=\frac{n^{2} k_{z}^{\prime}}{n^{\prime 2} k_{z}} . \tag{12.74} \label{eq-12-74}
 $$
 
 One of the interesting things about [12.74](#eq-12-74) is that when 
 $$
-\frac{n^{2} k_{z}^{\prime}}{n^{\prime 2} k_{z}}-1 \tag{12.78} \label{eq-12-78}
+\frac{n^{2} k_{z}^{\prime}}{n^{\prime 2} k_{z}}-1 \tag{12.75} \label{eq-12-75}
 $$
 
 there is no reflection. This condition is satisfied for a special angle of incidence called Brewster’s angle. We can understand the significance of Brewster’s angle as follows: 
 $$
-\text { from Snell's law, } \frac{n^{2}}{n^{\prime 2}}-\frac{\sin ^{2} \theta^{\prime}}{\sin ^{2} \theta} \tag{12.79} \label{eq-12-79}
+\text { from Snell's law, } \frac{n^{2}}{n^{\prime 2}}-\frac{\sin ^{2} \theta^{\prime}}{\sin ^{2} \theta} \tag{12.76} \label{eq-12-76}
 $$
 
 $$
-\frac{k_{z}^{\prime}}{k_{z}}=\frac{k_{x} / k_{z}}{k_{x}^{\prime} / k_{z}^{\prime}}=\frac{\tan \theta}{\tan \theta^{\prime}} \tag{12.80} \label{eq-12-80}
+\frac{k_{z}^{\prime}}{k_{z}}=\frac{k_{x} / k_{z}}{k_{x}^{\prime} / k_{z}^{\prime}}=\frac{\tan \theta}{\tan \theta^{\prime}} \tag{12.77} \label{eq-12-77}
 $$
 
 $$
-\frac{n^{2} k_{z}^{\prime}}{n^{\prime 2} k_{z}}=\frac{\sin \theta^{\prime} \cos \theta^{\prime}}{\sin \theta \cos \theta}=1 . \tag{12.81} \label{eq-12-81}
+\frac{n^{2} k_{z}^{\prime}}{n^{\prime 2} k_{z}}=\frac{\sin \theta^{\prime} \cos \theta^{\prime}}{\sin \theta \cos \theta}=1 . \tag{12.78} \label{eq-12-78}
 $$
 
 Thus $\sin 2 \theta=\sin 2 \theta^{\prime}$. Because $\theta \neq \theta^{\prime}$ (that would be the trivial situation with no boundary), this means that 
 $$
-\theta=\pi / 2-\theta^{\prime} . \tag{12.82} \label{eq-12-82}
+\theta=\pi / 2-\theta^{\prime} . \tag{12.79} \label{eq-12-79}
 $$
 
 In other words, Brewster’s angle is defined by the condition that the reflected and transmitted plane waves are perpendicular, as shown in the diagram in [Figure 12.12](#fig-12-12). The relevance of this condition is that the reflected wave can be thought of as being produced by the motion of the charges on the boundary. But if these are moving in a direction perpendicular to the electric field in the would-be reflected wave, then the wave cannot be produced.
@@ -832,65 +851,65 @@ In this section, we write down the electric and magnetic fields associated with 
 
 Because Maxwell’s equations are partial differential equations, lots of initial conditions or boundary conditions must be specified to determine the solutions. For example, a constant electric field everywhere is a solution to the free-space Maxwell’s equations, and therefore you can add a constant field to any solution and it will still be a solution. Such things must be determined by physical initial conditions or boundary conditions. One set of conditions that is frequently interesting is an analog of the boundary condition at infinity that we discussed for one-dimensional waves. Suppose that you have a universe which is initially stationary, with no electric currents, no magnetic fields, and only electric fields due to stationary charges (which you know how to compute from Physics 15b). At some time, you begin to move charges around in some finite region of space. What are the electric and magnetic fields produced in this way? This question has a relatively simple answer that is a nice intuitive generalization of the relations you learned in 15b for the electric and vector potentials from stationary charge and current distributions. These relations were 
 $$
-\phi(\vec{r})=\int d^{3} r^{\prime} \frac{\rho\left(\vec{r}^{\prime}\right)}{\left|\vec{r}-\overrightarrow{r^{\prime}}\right|} \tag{12.83} \label{eq-12-83}
+\phi(\vec{r})=\int d^{3} r^{\prime} \frac{\rho\left(\vec{r}^{\prime}\right)}{\left|\vec{r}-\overrightarrow{r^{\prime}}\right|} \tag{12.80} \label{eq-12-80}
 $$
 
 $$
-\vec{A}(\vec{r})=\frac{1}{c} \int d^{3} r^{\prime} \frac{\overrightarrow{\mathcal{J}}\left(\vec{r}^{\prime}\right)}{\left|\vec{r}-\overrightarrow{r^{\prime}}\right|} \tag{12.84} \label{eq-12-84}
+\vec{A}(\vec{r})=\frac{1}{c} \int d^{3} r^{\prime} \frac{\overrightarrow{\mathcal{J}}\left(\vec{r}^{\prime}\right)}{\left|\vec{r}-\overrightarrow{r^{\prime}}\right|} \tag{12.81} \label{eq-12-81}
 $$
 
 The generalizations are 
 $$
-\phi(\vec{r}, t)=\int d^{3} r^{\prime} \frac{\rho\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right)}{\left|\vec{r}-\vec{r}^{\prime}\right|} \tag{12.85} \label{eq-12-85}
+\phi(\vec{r}, t)=\int d^{3} r^{\prime} \frac{\rho\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right)}{\left|\vec{r}-\vec{r}^{\prime}\right|} \tag{12.82} \label{eq-12-82}
 $$
 
 $$
-\vec{A}(\vec{r}, t)=\frac{1}{c} \int d^{3} r^{\prime} \frac{\overrightarrow{\mathcal{J}}\left(\overrightarrow{r^{\prime}}, t-|\vec{r}-\vec{r}| / c\right)}{\left|\vec{r}-\overrightarrow{r^{\prime}}\right|} \tag{12.86} \label{eq-12-86}
+\vec{A}(\vec{r}, t)=\frac{1}{c} \int d^{3} r^{\prime} \frac{\overrightarrow{\mathcal{J}}\left(\overrightarrow{r^{\prime}}, t-|\vec{r}-\vec{r}| / c\right)}{\left|\vec{r}-\overrightarrow{r^{\prime}}\right|} \tag{12.83} \label{eq-12-83}
 $$
 
 It is a straightforward, but tedious, exercise in vector calculus to show these satisfy Maxwell’s equations. I am not going to talk about this (I’ll write down the derivation in an appendix for those of you who are interested), but it is worth trying to understand what these relations mean physically. The important physical point that these relations imply is that if the charge and current distributions depend on time, and if they are producing the fields, then what determines what the field is at some point $\vec{r}$ is the values of the charge and current distributions at earlier times. The farther away the charge is, the earlier the time has to be. That is what the factor of $t-\left|\vec{r}-\vec{r}^{\prime}\right| / c$ is telling us. The appearance of this factor is a kind of boundary condition at infinity. It is consistent with the relativistic version of the principle of causality. Because information cannot be transferred faster than light, a charge distribution at a space-time point $\left(\vec{r}^{\prime}, t^{\prime}\right)$ can affect the fields at the space-time point $(\vec{r}, t)$, only if $t \geq t^{\prime}$ and 
 $$
-\frac{\left|\vec{r}-\vec{r}^{\prime}\right|}{t-t^{\prime}} \leq c \tag{12.87} \label{eq-12-87}
+\frac{\left|\vec{r}-\vec{r}^{\prime}\right|}{t-t^{\prime}} \leq c \tag{12.84} \label{eq-12-84}
 $$
 
 In these relations, [12.82](#eq-12-82) and [12.83](#eq-12-83), however, the condition is even stronger — a charge distribution at a space time point $\left(\vec{r}^{\prime}, t^{\prime}\right)$ can affect the fields at the space time point $(\vec{r}, t)$ only if light can travel directly from $\left(\vec{r}^{\prime}, t^{\prime}\right)$ to $(\vec{r}, t)$ — that is if$t \geq t^{\prime}$ and 
 $$
-\text { ck } \tag{12.88} \label{eq-12-88}
+\text { ck } \tag{12.85} \label{eq-12-85}
 $$
 
 or 
 $$
-t-t^{\prime}=\left|\vec{r}-\overrightarrow{r^{\prime}}\right| / c \tag{12.89} \label{eq-12-89}
+t-t^{\prime}=\left|\vec{r}-\overrightarrow{r^{\prime}}\right| / c \tag{12.86} \label{eq-12-86}
 $$
 
 or 
 $$
-t^{\prime}=t-\left|\vec{r}-\vec{r}^{\prime}\right| / c \tag{12.90} \label{eq-12-90}
+t^{\prime}=t-\left|\vec{r}-\vec{r}^{\prime}\right| / c \tag{12.87} \label{eq-12-87}
 $$
 
 These are just words. We have not derived this! The real justification of this discussion comes when you check that the relations actually satisfy Maxwell’s equations. That can wait for Physics 153 or 232 (or the appendix if you are in a hurry). However, I hope that this discussion at least makes the result reasonable. In fact you have already seen the result in action in 15b in Purcell’s discussion of the electric field from a charge that starts and stops. Look at the ANIMATIONS - PURCELL - the field from a charge that suddenly accelerates. This is an animation of a famous figure in Purcell’s book. The interesting thing about the animation is the kink in the electric field that propagates out from the acceleration event at the velocity of light — because it is light. Inside the kink, the fields are those of the moving charge. Outside the kink, the fields are those of the stationary charge. The kink — the electromagnetic wave — is what connects the two asymptotic regions together. It is also fun to compare with PURCELL2 which illustrates what happens if an initially moving charge stops suddenly.
 
 Now let’s see what the electric and magnetic fields look like in an important limit. The connection between the potentials and the fields is the following: 
 $$
-\vec{E}=-\vec{\nabla} \phi-\frac{1}{c} \frac{\partial}{\partial t} \vec{A} \tag{12.91} \label{eq-12-91}
+\vec{E}=-\vec{\nabla} \phi-\frac{1}{c} \frac{\partial}{\partial t} \vec{A} \tag{12.88} \label{eq-12-88}
 $$
 
 $$
-\vec{B}=\vec{\nabla} \times \vec{A} \tag{12.92} \label{eq-12-92}
+\vec{B}=\vec{\nabla} \times \vec{A} \tag{12.89} \label{eq-12-89}
 $$
 
 These relations are completely general. The special limit that I want to consider is one in which the charges and currents are confined to a small region around $\vec{r} = 0$. Then we will look at the electric and magnetic fields produced by the moving charges far away, for large $|\vec{r}|$. It is actually easiest to look at the magnetic field: 
 $$
-\vec{B}=\vec{\nabla} \times \vec{A}=\vec{\nabla} \times \frac{1}{c} \int d^{3} r^{\prime} \frac{\overrightarrow{\mathcal{J}}\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right)}{\left|\vec{r}-\vec{r}^{\prime}\right|} \tag{12.93} \label{eq-12-93}
+\vec{B}=\vec{\nabla} \times \vec{A}=\vec{\nabla} \times \frac{1}{c} \int d^{3} r^{\prime} \frac{\overrightarrow{\mathcal{J}}\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right)}{\left|\vec{r}-\vec{r}^{\prime}\right|} \tag{12.90} \label{eq-12-90}
 $$
 
 The point is that the curl $(\vec{\nabla} \times)$ can operate in two different places, either on the $1 /\left|\vec{r}-\overrightarrow{r^{\prime}}\right|$ or on the $-\left|\vec{r}-\overrightarrow{r^{\prime}}\right| / c$ in the time dependence of $\mathcal{J}$. The first gives a contribution that drops off like $1 / r^{2}$ for large $r$, just like the magnetic field from a time-independent distribution of currents. But the second gives a contribution that only falls off like $1/r$. Thus this contribution dominates for large $r$. Explicitly (using the chain rule), it is 
 $$
-\vec{B}=-\frac{1}{c^{2}} \int d^{3} r^{\prime} \frac{\vec{r}-\vec{r}^{\prime}}{\left|\vec{r}-\vec{r}^{\prime}\right|^{2}} \times \frac{d}{d t} \overrightarrow{\mathcal{J}}\left(\vec{r}^{\prime}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right) \tag{12.94} \label{eq-12-94}
+\vec{B}=-\frac{1}{c^{2}} \int d^{3} r^{\prime} \frac{\vec{r}-\vec{r}^{\prime}}{\left|\vec{r}-\vec{r}^{\prime}\right|^{2}} \times \frac{d}{d t} \overrightarrow{\mathcal{J}}\left(\vec{r}^{\prime}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right) \tag{12.91} \label{eq-12-91}
 $$
 
 $$
-\rightarrow-\frac{1}{c^{2}} \frac{1}{r} \int d^{3} r^{\prime} \hat{r} \times \frac{d}{d t} \overrightarrow{\mathcal{J}}\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right) \tag{12.95} \label{eq-12-95}
+\rightarrow-\frac{1}{c^{2}} \frac{1}{r} \int d^{3} r^{\prime} \hat{r} \times \frac{d}{d t} \overrightarrow{\mathcal{J}}\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right) \tag{12.92} \label{eq-12-92}
 $$
 
 where in [12.92](#eq-12-92) we have dropped a $\overrightarrow{r^{\prime}}$ in the numerator because this term falls like $1 / r^{2}$ for large $r$.
@@ -899,53 +918,53 @@ This is the magnetic field of an electromagnetic wave. Notice that it is perpend
 
 The electric field can be computed in a similar way, although you also need to use the conservation of electric charge. 
 $$
-\frac{\partial}{\partial t} \rho+\vec{\nabla} \cdot \overrightarrow{\mathcal{J}}=0 \tag{12.96} \label{eq-12-96}
+\frac{\partial}{\partial t} \rho+\vec{\nabla} \cdot \overrightarrow{\mathcal{J}}=0 \tag{12.93} \label{eq-12-93}
 $$
 
 As you would expect, the result is that the electric field has the same magnitude as the magnetic field and is perpendicular to both the direction of motion and the magnetic field. The piece that corresponds to a traveling electromagnetic wave can be written as 
 $$
-\vec{E} \rightarrow-\frac{1}{c^{2}} \int d^{3} r^{\prime} \frac{\vec{r}-\overrightarrow{r^{\prime}}}{\left|\vec{r}-\overrightarrow{r^{\prime}}\right|} \times\left(\frac{\vec{r}-\overrightarrow{r^{\prime}}}{\left|\vec{r}-\overrightarrow{r^{\prime}}\right|^{2}} \times \frac{d}{d t} \overrightarrow{\mathcal{J}}\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right)\right) \tag{12.97} \label{eq-12-97}
+\vec{E} \rightarrow-\frac{1}{c^{2}} \int d^{3} r^{\prime} \frac{\vec{r}-\overrightarrow{r^{\prime}}}{\left|\vec{r}-\overrightarrow{r^{\prime}}\right|} \times\left(\frac{\vec{r}-\overrightarrow{r^{\prime}}}{\left|\vec{r}-\overrightarrow{r^{\prime}}\right|^{2}} \times \frac{d}{d t} \overrightarrow{\mathcal{J}}\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right)\right) \tag{12.94} \label{eq-12-94}
 $$
 
 $$
-\rightarrow \frac{1}{c^{2}} \frac{1}{r} \int d^{3} r^{\prime} \hat{r} \times\left(\hat{r} \times \frac{d}{d t} \overrightarrow{\mathcal{J}}\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right)\right) \tag{12.98} \label{eq-12-98}
+\rightarrow \frac{1}{c^{2}} \frac{1}{r} \int d^{3} r^{\prime} \hat{r} \times\left(\hat{r} \times \frac{d}{d t} \overrightarrow{\mathcal{J}}\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right)\right) \tag{12.95} \label{eq-12-95}
 $$
 
 To lowest order in $1/r$ for charges moving with velocities much smaller than $c$, we can simplify the electric field in [12.95](#eq-12-95) by substituting 
 $$
-|\vec{r}-\vec{r}| \rightarrow r \tag{12.99} \label{eq-12-99}
+|\vec{r}-\vec{r}| \rightarrow r \tag{12.96} \label{eq-12-96}
 $$
 
 and write the result as 
 $$
-\vec{E}(\vec{r}, t) \approx \frac{1}{c^{2}} \frac{1}{r} \int d^{3} r^{\prime} \hat{r} \times\left(\hat{r} \times \frac{d}{d t} \overrightarrow{\mathcal{J}}\left(\overrightarrow{r^{\prime}}, t-r / c\right)\right) \tag{12.100} \label{eq-12-100}
+\vec{E}(\vec{r}, t) \approx \frac{1}{c^{2}} \frac{1}{r} \int d^{3} r^{\prime} \hat{r} \times\left(\hat{r} \times \frac{d}{d t} \overrightarrow{\mathcal{J}}\left(\overrightarrow{r^{\prime}}, t-r / c\right)\right) \tag{12.97} \label{eq-12-97}
 $$
 
 The reason for the restriction to nonrelativistic motion of charges is that if a charged particle is moving at a speed close to the velocity of light, then we cannot neglect its position, $\overrightarrow{r^{\prime}}$, when it is moving towards $\vec{r}$. To see this, consider the impossible limit in which the charge is moving towards the point $\vec{r}$ at the speed of light. Then if the charge contributes to the electric field at $\vec{r}$ at one time, then it also contributes at later times because the particle keeps up with the moving light wave. While $v = c$ is impossible, for $v \approx c$, the $\overrightarrow{r^{\prime}}$ dependence cannot be ignored because it leads to very rapid time dependence of the potentials, and hence to large fields. What happens is that the contribution of charges moving relativistically to the electric fields in front of them get enhanced by factors of $\frac{c}{c-v}$. This effect is widely used today to produce intense “light” from particle accelerators — so called synchrotron radiation. You can see this effect in the ANIMATIONS if you make $v$ close to 1.
 
 A particularly important and instructive case of [12.97](#eq-12-97) is the nonrelativistic motion of a single charge, $Q$, moving along a trajectory $\vec{R}(t)$. For this system,<sup>5 </sup>
 $$
-\overrightarrow{\mathcal{J}}(\vec{r}, t)=Q \vec{v}(t) \delta^{3}(\vec{r}-\vec{R}(t))=Q \frac{d \vec{R}(t)}{d t} \delta^{3}(\vec{r}-\vec{R}(t)) \tag{12.101} \label{eq-12-101}
+\overrightarrow{\mathcal{J}}(\vec{r}, t)=Q \vec{v}(t) \delta^{3}(\vec{r}-\vec{R}(t))=Q \frac{d \vec{R}(t)}{d t} \delta^{3}(\vec{r}-\vec{R}(t)) \tag{12.98} \label{eq-12-98}
 $$
 
 Then the integration over $d^{3} r^{\prime}$ in $(a)$ eliminates the $\delta$-function, and the electric field of the outgoing electromagnetic wave is proportional to the acceleration, 
 $$
-\vec{E}(\vec{r}, t) \approx \frac{1}{c^{2}} \frac{1}{r} Q \hat{r} \times(\hat{r} \times \vec{a}(t-r / c)) \tag{12.102} \label{eq-12-102}
+\vec{E}(\vec{r}, t) \approx \frac{1}{c^{2}} \frac{1}{r} Q \hat{r} \times(\hat{r} \times \vec{a}(t-r / c)) \tag{12.99} \label{eq-12-99}
 $$
 
 where 
 $$
-\vec{a}(t)=\frac{d^{2} \vec{R}(l)}{d t^{2}} \tag{12.103} \label{eq-12-103}
+\vec{a}(t)=\frac{d^{2} \vec{R}(l)}{d t^{2}} \tag{12.100} \label{eq-12-100}
 $$
 
 All that the cross products with $\hat{r}$ do is to pick out minus the component of $\vec{a}(l-r / c)$ that is perpendicular to $\vec{r}$. It follows from the famous “bac-cab” identity, 
 $$
-\vec{a} \times(\vec{b} \times \vec{c})=\vec{b}(\vec{a} \cdot \vec{c})-\vec{c}(\vec{a} \cdot \vec{b}), \tag{12.104} \label{eq-12-104}
+\vec{a} \times(\vec{b} \times \vec{c})=\vec{b}(\vec{a} \cdot \vec{c})-\vec{c}(\vec{a} \cdot \vec{b}), \tag{12.101} \label{eq-12-101}
 $$
 
 that 
 $$
-\vec{E}(\vec{r}, t) \approx-\frac{1}{c^{2}} \frac{1}{r} Q(\vec{a}(t-r / c)-\hat{r}(\hat{r} \cdot \vec{a}(t-r / c))) . \tag{12.105} \label{eq-12-105}
+\vec{E}(\vec{r}, t) \approx-\frac{1}{c^{2}} \frac{1}{r} Q(\vec{a}(t-r / c)-\hat{r}(\hat{r} \cdot \vec{a}(t-r / c))) . \tag{12.102} \label{eq-12-102}
 $$
 
 This had to happen because the electric field of an electromagnetic wave is perpendicular to its direction of motion. In this case, for large $r$, the wave is nearly a plane wave moving in direction $\vec{r}$.
@@ -954,16 +973,16 @@ This had to happen because the electric field of an electromagnetic wave is perp
 
 Let us do an even more explicit example by considering a charge that oscillates harmonically along the $z$ axis, 
 $$
-\vec{R}(t)=\ell \hat{z} \cos \omega t . \tag{12.106} \label{eq-12-106}
+\vec{R}(t)=\ell \hat{z} \cos \omega t . \tag{12.103} \label{eq-12-103}
 $$
 
 so that 
 $$
-\vec{a}(t)=-\ell \omega^{2} \hat{z} \cos \omega t . \tag{12.107} \label{eq-12-107}
+\vec{a}(t)=-\ell \omega^{2} \hat{z} \cos \omega t . \tag{12.104} \label{eq-12-104}
 $$
 
 $$
-\vec{E}(\vec{r}, t) \approx \frac{\ell \omega^{2}}{c^{2}} \frac{1}{r} Q(\hat{z}-\hat{r}(\hat{r} \cdot \hat{z})) \cos [\omega(t-r / c)] . \tag{12.108} \label{eq-12-108}
+\vec{E}(\vec{r}, t) \approx \frac{\ell \omega^{2}}{c^{2}} \frac{1}{r} Q(\hat{z}-\hat{r}(\hat{r} \cdot \hat{z})) \cos [\omega(t-r / c)] . \tag{12.105} \label{eq-12-105}
 $$
 
 The vector $\hat{z}-\hat{r}(\hat{r} \cdot \hat{z})$ is the component of $\hat{z}$ perpendicular to $\vec{r}$, as illustrated in [Figure 12.13](#fig-12-13).
@@ -988,96 +1007,96 @@ These things are called retarded potentials. This is a confusing name, since the
 
 Some mathematical things to notice about the solution: 
 $$
-\frac{\partial}{\partial t} \rho+\vec{\nabla} \cdot \overrightarrow{\mathcal{J}}=0 \tag{12.109} \label{eq-12-109}
+\frac{\partial}{\partial t} \rho+\vec{\nabla} \cdot \overrightarrow{\mathcal{J}}=0 \tag{12.106} \label{eq-12-106}
 $$
 
 implies 
 $$
-\frac{\partial}{\partial t} \rho+\vec{\nabla} \cdot \overrightarrow{\mathcal{J}}=0 \tag{12.110} \label{eq-12-110}
+\frac{\partial}{\partial t} \rho+\vec{\nabla} \cdot \overrightarrow{\mathcal{J}}=0 \tag{12.107} \label{eq-12-107}
 $$
 
 This is called the Lorentz gauge condition. 
 $$
-\vec{\nabla} \cdot \vec{E}=-\nabla^{2} \phi-\frac{1}{c} \frac{\partial}{\partial t} \vec{\nabla} \cdot \vec{A} \tag{12.111} \label{eq-12-111}
+\vec{\nabla} \cdot \vec{E}=-\nabla^{2} \phi-\frac{1}{c} \frac{\partial}{\partial t} \vec{\nabla} \cdot \vec{A} \tag{12.108} \label{eq-12-108}
 $$
 
 $$
-=\left(-\nabla^{2}+\frac{1}{c^{2}} \frac{\partial^{2}}{\partial t^{2}}\right) \phi \tag{12.112} \label{eq-12-112}
+=\left(-\nabla^{2}+\frac{1}{c^{2}} \frac{\partial^{2}}{\partial t^{2}}\right) \phi \tag{12.109} \label{eq-12-109}
 $$
 
 $$
-=\int d^{3} r^{\prime}\left(\rho\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right)\left(-\nabla^{2}\right) \frac{1}{\left|\vec{r}-\overrightarrow{r^{\prime}}\right|}\right. \tag{12.113} \label{eq-12-113}
+=\int d^{3} r^{\prime}\left(\rho\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right)\left(-\nabla^{2}\right) \frac{1}{\left|\vec{r}-\overrightarrow{r^{\prime}}\right|}\right. \tag{12.110} \label{eq-12-110}
 $$
 
 $$
-+\frac{1}{\left|\vec{r}-\vec{r}^{\prime}\right|}\left(-\nabla^{2}+\frac{1}{c^{2}} \frac{\partial^{2}}{\partial t^{2}}\right) \rho\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right) \tag{12.114} \label{eq-12-114}
++\frac{1}{\left|\vec{r}-\vec{r}^{\prime}\right|}\left(-\nabla^{2}+\frac{1}{c^{2}} \frac{\partial^{2}}{\partial t^{2}}\right) \rho\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right) \tag{12.111} \label{eq-12-111}
 $$
 
 $$
-\left.-2\left(\vec{\nabla} \rho\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right)\right) \cdot\left(\vec{\nabla} \frac{1}{\left|\vec{r}-\overrightarrow{r^{\prime}}\right|}\right)\right) \tag{12.115} \label{eq-12-115}
+\left.-2\left(\vec{\nabla} \rho\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right)\right) \cdot\left(\vec{\nabla} \frac{1}{\left|\vec{r}-\overrightarrow{r^{\prime}}\right|}\right)\right) \tag{12.112} \label{eq-12-112}
 $$
 
 The first term is the one we want. It is 
 $$
-=\int d^{3} r^{\prime} \rho\left(\vec{r}^{\prime}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right) 4 \pi \delta^{3}\left(\vec{r}-\vec{r}^{\prime}\right) \tag{12.116} \label{eq-12-116}
+=\int d^{3} r^{\prime} \rho\left(\vec{r}^{\prime}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right) 4 \pi \delta^{3}\left(\vec{r}-\vec{r}^{\prime}\right) \tag{12.113} \label{eq-12-113}
 $$
 
 $$
-=4 \pi \rho(\vec{r}, t) \tag{12.117} \label{eq-12-117}
+=4 \pi \rho(\vec{r}, t) \tag{12.114} \label{eq-12-114}
 $$
 
 The other two terms cancel because of the special form of the variable $t-\left|\vec{r}-\overrightarrow{r^{\prime}}\right| / c$. 
 $$
-\frac{1}{\left|\vec{r}-\overrightarrow{r^{\prime}}\right|}\left(-\nabla^{2}+\frac{1}{c^{2}} \frac{\partial^{2}}{\partial t^{2}}\right) \rho\left(\vec{r}^{\prime}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right) \tag{12.118} \label{eq-12-118}
+\frac{1}{\left|\vec{r}-\overrightarrow{r^{\prime}}\right|}\left(-\nabla^{2}+\frac{1}{c^{2}} \frac{\partial^{2}}{\partial t^{2}}\right) \rho\left(\vec{r}^{\prime}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right) \tag{12.115} \label{eq-12-115}
 $$
 
 $$
--2\left(\vec{\nabla} \rho\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right)\right) \cdot\left(\vec{\nabla} \frac{1}{\left|\vec{r}-\vec{r}^{\prime}\right|}\right) \tag{12.119} \label{eq-12-119}
+-2\left(\vec{\nabla} \rho\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right)\right) \cdot\left(\vec{\nabla} \frac{1}{\left|\vec{r}-\vec{r}^{\prime}\right|}\right) \tag{12.116} \label{eq-12-116}
 $$
 
 $$
-=\frac{1}{\left|\vec{r}-\vec{r}^{\prime}\right|} \frac{1}{c^{2}} \ddot{\rho}\left(\vec{r}^{\prime}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right) \tag{12.120} \label{eq-12-120}
+=\frac{1}{\left|\vec{r}-\vec{r}^{\prime}\right|} \frac{1}{c^{2}} \ddot{\rho}\left(\vec{r}^{\prime}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right) \tag{12.117} \label{eq-12-117}
 $$
 
 $$
-+\frac{1}{\left|\vec{r}-\vec{r}^{\prime}\right|} \frac{1}{c} \vec{\nabla} \cdot \frac{\vec{r}-\vec{r}^{\prime}}{\left|\vec{r}-\vec{r}^{\prime}\right|} \dot{\rho}\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right) \tag{12.121} \label{eq-12-121}
++\frac{1}{\left|\vec{r}-\vec{r}^{\prime}\right|} \frac{1}{c} \vec{\nabla} \cdot \frac{\vec{r}-\vec{r}^{\prime}}{\left|\vec{r}-\vec{r}^{\prime}\right|} \dot{\rho}\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right) \tag{12.118} \label{eq-12-118}
 $$
 
 $$
--2 \frac{1}{c} \frac{1}{\left|\vec{r}-\vec{r}^{\prime}\right|} \dot{\rho}\left(\vec{r}^{\prime}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right) \tag{12.122} \label{eq-12-122}
+-2 \frac{1}{c} \frac{1}{\left|\vec{r}-\vec{r}^{\prime}\right|} \dot{\rho}\left(\vec{r}^{\prime}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right) \tag{12.119} \label{eq-12-119}
 $$
 
 where $*$ means differentiation with respect to the time variable: 
 $$
-\left.\dot{\rho}\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right) \equiv \frac{\partial}{\partial t^{\prime}} \rho\left(\overrightarrow{r^{\prime}}, t^{\prime}\right)\right|_{t^{\prime}=t-\left|\vec{r}-\vec{r}^{\prime}\right| / c} \tag{12.123} \label{eq-12-123}
+\left.\dot{\rho}\left(\overrightarrow{r^{\prime}}, t-\left|\vec{r}-\vec{r}^{\prime}\right| / c\right) \equiv \frac{\partial}{\partial t^{\prime}} \rho\left(\overrightarrow{r^{\prime}}, t^{\prime}\right)\right|_{t^{\prime}=t-\left|\vec{r}-\vec{r}^{\prime}\right| / c} \tag{12.120} \label{eq-12-120}
 $$
 
 $i$ and $ii$ come from $a$ (from the $\frac{\partial^{2}}{\partial t^{2}}$ and $−\nabla^{2}$ terms respectively) and $iii$ comes from $b$. Now the $\vec{\nabla}$ in $ii$ gives two terms — acting on $\dot{\rho}$ cancels $i$ and acting on the unit vector cancels $iii$. Thus 
 $$
-\vec{\nabla} \cdot \vec{E}=4 \pi \rho . \tag{12.124} \label{eq-12-124}
+\vec{\nabla} \cdot \vec{E}=4 \pi \rho . \tag{12.121} \label{eq-12-121}
 $$
 
 Likewise, 
 $$
-\vec{\nabla} \times \vec{B}-\frac{1}{c} \frac{\partial}{\partial t} \vec{E} \tag{12.125} \label{eq-12-125}
+\vec{\nabla} \times \vec{B}-\frac{1}{c} \frac{\partial}{\partial t} \vec{E} \tag{12.122} \label{eq-12-122}
 $$
 
 $$
-=\vec{\nabla} \times(\vec{\nabla} \times \vec{A})-\frac{1}{c} \frac{\partial}{\partial t}\left(-\vec{\nabla} \phi-\frac{1}{c} \frac{\partial}{\partial t} \vec{A}\right) \tag{12.126} \label{eq-12-126}
+=\vec{\nabla} \times(\vec{\nabla} \times \vec{A})-\frac{1}{c} \frac{\partial}{\partial t}\left(-\vec{\nabla} \phi-\frac{1}{c} \frac{\partial}{\partial t} \vec{A}\right) \tag{12.123} \label{eq-12-123}
 $$
 
 $$
-=\vec{\nabla}(\vec{\nabla} \cdot \vec{A})-\nabla^{2} \vec{A}-\vec{\nabla}\left(\frac{1}{c} \frac{\partial}{\partial t} \phi\right)+\frac{1}{c^{2}} \frac{\partial^{2}}{\partial t^{2}} \vec{A}
+=\vec{\nabla}(\vec{\nabla} \cdot \vec{A})-\nabla^{2} \vec{A}-\vec{\nabla}\left(\frac{1}{c} \frac{\partial}{\partial t} \phi\right)+\frac{1}{c^{2}} \frac{\partial^{2}}{\partial t^{2}} \vec{A} \tag{12.124} \label{eq-12-124}
 $$
 
 or using the Lorentz gauge condition, 
 $$
-=\left(-\nabla^{2}+\frac{1}{c^{2}} \frac{\partial^{2}}{\partial t^{2}}\right) \vec{A}
+=\left(-\nabla^{2}+\frac{1}{c^{2}} \frac{\partial^{2}}{\partial t^{2}}\right) \vec{A} \tag{12.125} \label{eq-12-125}
 $$
 
 From here on, the derivation is the same as for $\vec{\nabla} \cdot \vec{E}$, and we find 
 $$
-\vec{\nabla} \times \vec{B}-\frac{1}{c} \frac{\partial}{\partial t} \vec{E}=\frac{4 \pi}{c} \overrightarrow{\mathcal{J}}
+\vec{\nabla} \times \vec{B}-\frac{1}{c} \frac{\partial}{\partial t} \vec{E}=\frac{4 \pi}{c} \overrightarrow{\mathcal{J}} \tag{12.126} \label{eq-12-126}
 $$
 
 QED.

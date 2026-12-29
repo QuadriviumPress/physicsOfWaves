@@ -18,15 +18,16 @@ Combining our analysis of the dispersion relation of water and the discussion of
 
 ### Wakes
 
-The general subject of wakes is very complicated. However, in the simplest case of motion with constant velocity, the symmetry of the system makes it possible to do a linear analysis rather simply. This will allow us to understand some of the most obvious features of the wake in a straightforward way, including the angle and the regular waves that appear along the wake, showing up at sunset like pearls on a string, as in [Figure 14.2](#fig-14-2).<sup>2</sup> While I do not think that there is much that is original in the treatment here, the approach is a little unusual (
+The general subject of wakes is very complicated. However, in the simplest case of motion with constant velocity, the symmetry of the system makes it possible to do a linear analysis rather simply. This will allow us to understand some of the most obvious features of the wake in a straightforward way, including the angle and the regular waves that appear along the wake, showing up at sunset like pearls on a string, as in [Figure 14.2](#fig-14-2).<sup>2</sup> While I do not think that there is much that is original in the treatment here, the approach is a little unusual (like the approach to diffraction in chapter 13), and I think it gives a useful slant not just on the wake, but also on the crucial concept of group velocity.
 
 :::{figure} ../images/lt-32814-clipboard_e8c94cccdbfb53fd74e485eab8640d13b.png
 :label: fig-14-1
 :enumerator: 14.1
-:alt: Wakes at sea.<sup>1 </sup>(Public Domain; Christian Eskelund US Navy)
+:alt: Aerial view of an aircraft carrier and four escort ships sailing side by side, each trailing a V-shaped wake.
 
 Wakes at sea.<sup>1 </sup>(Public Domain; Christian Eskelund US Navy)
 :::
+
 :::{figure} ../images/lt-32815-clipboard_eaae3208db2c1521bd56f4338731023b4.png
 :label: fig-14-2
 :enumerator: 14.2
@@ -36,8 +37,6 @@ A wake at sunset.
 :::
 
 © Source unknown. All rights reserved. This content is excluded from our Creative Commons license. For more information, see [https://ocw.mit.edu/help/faq-fair-use](https://ocw.mit.edu/help/faq-fair-use).
-
-like the approach to diffraction in chapter 13), and I think it gives a useful slant not just on the wake, but also on the crucial concept of group velocity.
 
 ### Linear analysis of the Kelvin wake
 
@@ -96,23 +95,23 @@ $$
 
 Thus 
 $$
-\begin{gathered}
-\omega^{4}=g^{2}\left(\omega^{2} / v^{2}+k_{y}^{2}\right) \\
-k_{y}=\left(\omega^{4} / g^{2}-\omega^{2} / v^{2}\right)^{1 / 2}
- \tag{14.10} \label{eq-14-10}
-\end{gathered}
+\omega^{4}=g^{2}\left(\omega^{2} / v^{2}+k_{y}^{2}\right) \tag{14.10} \label{eq-14-10}
+$$
+
+$$
+k_{y}=\left(\omega^{4} / g^{2}-\omega^{2} / v^{2}\right)^{1 / 2} \tag{14.11} \label{eq-14-11}
 $$
 
 where the sign of the square-root is determined by the boundary condition at $y = +\infty$. If $k_{y}$ is real, $k_{y} / \omega$ is a positive number so that the phase waves in [14.3](#eq-14-3) propagate out from the $y = 0$ line. If $k_{y}$ is imaginary, it is i times a positive number, so that the amplitude vanishes as $y \rightarrow+\infty$ for $y > 0$. These signs are opposite for $y < 0$, but nothing else in the analysis changes, so the solution is symmetrical about $y = 0$, as it must be.
 
 Thus for $y > 0$, we have 
 $$
-\vec{k}=\left(k_{x}, k_{y}\right)=\left(\omega / v,\left(\omega^{4} / g^{2}-\omega^{2} / v^{2}\right)^{1 / 2}\right) \tag{14.11} \label{eq-14-11}
+\vec{k}=\left(k_{x}, k_{y}\right)=\left(\omega / v,\left(\omega^{4} / g^{2}-\omega^{2} / v^{2}\right)^{1 / 2}\right) \tag{14.12} \label{eq-14-12}
 $$
 
 and 
 $$
-\vec{k}=\left(k_{x}, k_{y}\right)=\left(\omega / v,\left(\omega^{4} / g^{2}-\omega^{2} / v^{2}\right)^{1 / 2}\right) \tag{14.12} \label{eq-14-12}
+\vec{k}=\left(k_{x}, k_{y}\right)=\left(\omega / v,\left(\omega^{4} / g^{2}-\omega^{2} / v^{2}\right)^{1 / 2}\right) \tag{14.13} \label{eq-14-13}
 $$
 
 This is the key to the Kelvin wake. The different frequency components of the wave packet at $y = 0$ travel in different directions as they move away from the boat for $y > 0$.
@@ -133,43 +132,43 @@ Another view of the wake in [Figure 14.3](#fig-14-3).
 :::
 We note in passing that the vector quantity $\vec{k} / \omega$ is a very important one, and it should probably have some important sounding name. It is sometimes called the “slowness vector” in the literature. This is the object that most naturally appears in the description of a plane wave with frequency $\omega$: 
 $$
-e^{-i \omega(t-\vec{r} \cdot \vec{k} / \omega)} \tag{14.13} \label{eq-14-13}
+e^{-i \omega(t-\vec{r} \cdot \vec{k} / \omega)} \tag{14.14} \label{eq-14-14}
 $$
 
 “Slowness vector” does not seem to me to capture adequately the relation of this with the phase velocity, so I plan to start a campaign to call $\vec{k} / \omega$ the “phase segnocity” 
 $$
-\vec{s}_{\phi}=\frac{\vec{k}}{\omega} \tag{14.14} \label{eq-14-14}
+\vec{s}_{\phi}=\frac{\vec{k}}{\omega} \tag{14.15} \label{eq-14-15}
 $$
 
 from the Latin *segnis* meaning slow, because the segnocity increases in magnitude as the points of constant phase on the wave move more slowly.<sup>4</sup> The phase velocity itself can be easily constructed from the phase segnocity, [14.13](#eq-14-13), but it is really [14.13](#eq-14-13) that appears naturally in the equations.
 
 We can calculate $f(\omega)$ given a boundary condition at $t = y = 0$, and then construct the wake numerically using [14.3](#eq-14-3). For illustration, consider a Gaussian $f(\omega)$, 
 $$
-f(\omega)=e^{-\omega^{2} v / g} \tag{14.15} \label{eq-14-15}
+f(\omega)=e^{-\omega^{2} v / g} \tag{14.16} \label{eq-14-16}
 $$
 
 which corresponds to a gaussian disturbance along $y = 0$. The resulting wake pattern is shown in $Figures \text { } 14.3$ and $14.4$. This looks like a wake! Thus we seem to have captured some of the essential physics of the wake in [14.3](#eq-14-3).
 
 But what we are really interested in are the more general properties that will allow us to understand the key features of the wake without any numerical integration. We will look at how the various plane-wave components propagate. [14.11](#eq-14-11) implies that the wake waves propagate away from $y = 0$ only for 
 $$
-\omega^{2}>g^{2} / v^{2} \tag{14.16} \label{eq-14-16}
+\omega^{2}>g^{2} / v^{2} \tag{14.17} \label{eq-14-17}
 $$
 
 We now need to think carefully about the physics of [14.3](#eq-14-3) and [14.12](#eq-14-12)-[14.13](#eq-14-13). In any small range of $\omega$, the integration over $\omega$ will produce some kind of wave packet that moves along with the boat. Different $\omega$ ranges are associated with wave packets moving out at different angles from the $x$ axis. **The envelope of a wave packet in a narrow range of frequency centered on $\omega$ will move at the effective group velocity, $v_{g}$, constructed as follows**
 $$
-\vec{s}_{g}=\frac{\partial \vec{k}}{\partial \omega}=\frac{\hat{v}_{g}}{\left|\vec{v}_{g}\right|}=\left(\frac{1}{v}, \frac{2 \omega^{3} / g^{2}-\omega / v^{2}}{\left(\omega^{4} / g^{2}-\omega^{2} / v^{2}\right)^{1 / 2}}\right) \tag{14.17} \label{eq-14-17}
+\vec{s}_{g}=\frac{\partial \vec{k}}{\partial \omega}=\frac{\hat{v}_{g}}{\left|\vec{v}_{g}\right|}=\left(\frac{1}{v}, \frac{2 \omega^{3} / g^{2}-\omega / v^{2}}{\left(\omega^{4} / g^{2}-\omega^{2} / v^{2}\right)^{1 / 2}}\right) \tag{14.18} \label{eq-14-18}
 $$
 
 **and this determines the angle of the wave packet as a function of $\omega$**. Again, as with [14.13](#eq-14-13), the object in [14.18](#eq-14-18) is **very important** and deserves a fancy name. I am going to call it the “group segnocity,” $\vec{s}_{g}$, because the envelope of the wave group moves more slowly as $\vec{s}_{g}$ increases. Suggestions for better names for $\vec{s}_{\phi}$ and $\vec{s}_{g}$ are welcome.
 
 At this point, the reader may (justifiably) wonder why the group velocity is not the conventional group velocity for water waves, 
 $$
-V_{g}=\frac{\partial \omega}{\partial k} \tag{14.18} \label{eq-14-18}
+V_{g}=\frac{\partial \omega}{\partial k} \tag{14.19} \label{eq-14-19}
 $$
 
 where the relation between $\omega$ and $k$ is given by [14.6](#eq-14-6) so that 
 $$
-V_{g}=\frac{g}{2 \omega}=\frac{v_{\phi}}{2} \tag{14.19} \label{eq-14-19}
+V_{g}=\frac{g}{2 \omega}=\frac{v_{\phi}}{2} \tag{14.20} \label{eq-14-20}
 $$
 
 This gives a group velocity in the same direction as the phase velocity and just half the magnitude. To understand the difference, we must generalize the formula for group velocity in section 10.2.1. There we saw that the simplest way to understand group velocity is to think about the superposition of two plane waves that are close together in both $\omega$ and $\vec{k}$ 
@@ -177,35 +176,35 @@ $$
 \begin{gathered}
 \cos \left(\omega_{1} t-\vec{k}_{1} \cdot \vec{r}\right)+\cos \left(\omega_{2} t-\vec{k}_{2} \cdot \vec{r}\right) \\
 =2 \cos \left(\frac{\omega_{1}-\omega_{2}}{2} t-\frac{\vec{k}_{1}-\vec{k}_{2}}{2} \cdot \vec{r}\right) \cos \left(\frac{\omega_{1}+\omega_{2}}{2} t-\frac{\vec{k}_{1}+\vec{k}_{2}}{2} \cdot \vec{r}\right)
- \tag{14.20} \label{eq-14-20}
+ \tag{14.21} \label{eq-14-21}
 \end{gathered}
 $$
 
 If the $\omega s$ and $\vec{k} s$ are close together, the first factor is a slowly oscillating envelope, like the envelope of the wave packet, with segnocity vector 
 $$
-\vec{s}_{-}=\frac{\vec{k}_{1}-\vec{k}_{2}}{\omega_{1}-\omega_{2}} \tag{14.21} \label{eq-14-21}
+\vec{s}_{-}=\frac{\vec{k}_{1}-\vec{k}_{2}}{\omega_{1}-\omega_{2}} \tag{14.22} \label{eq-14-22}
 $$
 
 The second factor describes the more rapidly oscillating carrier wave, with segnocity vector 
 $$
-\vec{s}_{+}=\frac{\vec{k}_{1}+\vec{k}_{2}}{\omega_{1}+\omega_{2}} \tag{14.22} \label{eq-14-22}
+\vec{s}_{+}=\frac{\vec{k}_{1}+\vec{k}_{2}}{\omega_{1}+\omega_{2}} \tag{14.23} \label{eq-14-23}
 $$
 
 If $\vec{k}_{1}$ and $\vec{k}_{2}$ arise from a well defined smooth function $\vec{k}(\omega)$, 
 $$
-\vec{k}_{1}=\vec{k}\left(\omega_{1}\right) \quad \text { and } \quad \vec{k}_{2}=\vec{k}\left(\omega_{2}\right) \tag{14.23} \label{eq-14-23}
+\vec{k}_{1}=\vec{k}\left(\omega_{1}\right) \quad \text { and } \quad \vec{k}_{2}=\vec{k}\left(\omega_{2}\right) \tag{14.24} \label{eq-14-24}
 $$
 
 then 
 $$
-\lim _{\omega_{1}, \omega_{2} \rightarrow \omega} \vec{s}_{-}=\vec{s}_{g} \quad \text { and } \quad \lim _{\omega_{1}, \omega_{2} \rightarrow \omega} \vec{s}_{+}=\vec{s}_{\phi} \tag{14.24} \label{eq-14-24}
+\lim _{\omega_{1}, \omega_{2} \rightarrow \omega} \vec{s}_{-}=\vec{s}_{g} \quad \text { and } \quad \lim _{\omega_{1}, \omega_{2} \rightarrow \omega} \vec{s}_{+}=\vec{s}_{\phi} \tag{14.25} \label{eq-14-25}
 $$
 
 as expected from [14.18](#eq-14-18). But this depends on what is being held fixed between $\vec{k}_{1}$ and $\vec{k}_{2}$ as $\omega$ changes. The point is the usual one that in one dimension, the dispersion relation determines $k(\omega)$ up to a sign. But in more than one dimension, infinitely many $\vec{k} s$ satisfy the dispersion relation for a given $\omega$. We must specify exactly how the function $k(\omega)$ is determined before the limit in [14.25](#eq-14-25) is well defined. Thus [14.18](#eq-14-18) is the general formula for the group velocity. But what the derivative means (in more than one dimension) depends on the situation. The conventional physics assumes that all the frequency components of the wave are in the same direction. Then the direction of the $\vec{k}$ vector does not change with $\omega$, and [14.18](#eq-14-18) reduces to [14.19](#eq-14-19).<sup>5</sup> But for a wave driven by the moving boat, what is held fixed is not the direction of the waves, but rather the $x$ component of the segnocity vector, $k_{x} / \omega$, because all the components of the wave packet move along with the boat that produces them. Then the condition [14.9](#eq-14-9) and the dispersion relation [14.6](#eq-14-6) taken together force the direction of the $\vec{k}$ vector to change as a function of $\omega$. Thus we must use the general form, [14.18](#eq-14-18). As we will see, this implies that the effective group velocity not only has a very different magnitude from the conventional [14.20](#eq-14-20), but also that the effective group velocity and the phase velocity are not even in the same direction.
 
 The red lines in [Figure 14.5](#fig-14-5) show the position of the wave packet corresponding to $\omega = 1.05 g / v$. The cyan vectors show the group velocities for $y > 0$ and $y < 0$. These are perpendicular to the lines of the wave packets. If we take the origin to be the position of the boat (either instantaneously or by going to a moving coordinate system in which the boat is stationary at the origin), the points $\vec{r}$ on the wave packet satisfy 
 $$
-\vec{r} \cdot \hat{v}_{g}=0 \tag{14.25} \label{eq-14-25}
+\vec{r} \cdot \hat{v}_{g}=0 \tag{14.26} \label{eq-14-26}
 $$
 
 :::{figure} ../images/lt-32818-clipboard_e915307f3ded1b19c3b386dfd3d86cb35.png
@@ -217,12 +216,12 @@ Wave packets (red) and phase waves (blue) for $\omega \approx 1.05 \mathrm{~g} /
 :::
 Note also that because of [14.18](#eq-14-18), 
 $$
-\vec{r} \cdot \frac{\partial \vec{k}}{\partial \omega}=0 \tag{14.26} \label{eq-14-26}
+\vec{r} \cdot \frac{\partial \vec{k}}{\partial \omega}=0 \tag{14.27} \label{eq-14-27}
 $$
 
 But there is additional structure within the wave packet because of the phase waves. The phase velocities are shown by the green vectors, and are not in the same direction as the group velocity. Thus there are oscillations along the wave packet corresponding to maxima and minima of the phase waves. Assuming that the maximum occurs at the position of the boat (that we are taking to be the origin), the other maxima occur at 
 $$
-\vec{r}_{j} \cdot \vec{k}=-2 \pi j \quad \text { for } j=1 \text { to } \infty \tag{14.27} \label{eq-14-27}
+\vec{r}_{j} \cdot \vec{k}=-2 \pi j \quad \text { for } j=1 \text { to } \infty \tag{14.28} \label{eq-14-28}
 $$
 
 These maxima represent the interaction of the plane wave with frequency $omega$ (and moving along with the boat) and the group wave packet, so we indicate them in the figure by blue lines of constant phase perpendicular to $\vec{k}$.
@@ -247,37 +246,37 @@ Wave packets (red) and phase waves (blue) for $\omega \approx 1.001 \mathrm{~g} 
 
 To determine the maximum angle explicitly, we differentiate $\partial k_{y} / \partial \omega$ again, which gives 
 $$
-\frac{\partial^{2} k_{y}}{\partial \omega^{2}}=\frac{\left(\omega^{2} / g^{2}\right)\left(2 \omega^{4} / g^{2}-3 \omega^{2} / v^{2}\right)}{\left(\omega^{4} / g^{2}-\omega^{2} / v^{2}\right)^{3 / 2}} \tag{14.28} \label{eq-14-28}
+\frac{\partial^{2} k_{y}}{\partial \omega^{2}}=\frac{\left(\omega^{2} / g^{2}\right)\left(2 \omega^{4} / g^{2}-3 \omega^{2} / v^{2}\right)}{\left(\omega^{4} / g^{2}-\omega^{2} / v^{2}\right)^{3 / 2}} \tag{14.29} \label{eq-14-29}
 $$
 
 so the minimum occurs at 
 $$
-\omega^{2}=\frac{3 g^{2}}{2 v^{2}} \tag{14.29} \label{eq-14-29}
+\omega^{2}=\frac{3 g^{2}}{2 v^{2}} \tag{14.30} \label{eq-14-30}
 $$
 
 corresponding to wave number 
 $$
-k=\frac{3 g}{2 v^{2}} \tag{14.30} \label{eq-14-30}
+k=\frac{3 g}{2 v^{2}} \tag{14.31} \label{eq-14-31}
 $$
 
 and magnitude of phase velocity 
 $$
-v_{\phi}=\sqrt{\frac{2}{3}} v \tag{14.31} \label{eq-14-31}
+v_{\phi}=\sqrt{\frac{2}{3}} v \tag{14.32} \label{eq-14-32}
 $$
 
 The direction of the phase velocity is 
 $$
-\hat{v}_{\phi}=\left(\sqrt{\frac{2}{3}}, \sqrt{\frac{1}{3}}\right) \tag{14.32} \label{eq-14-32}
+\hat{v}_{\phi}=\left(\sqrt{\frac{2}{3}}, \sqrt{\frac{1}{3}}\right) \tag{14.33} \label{eq-14-33}
 $$
 
 at an angle from the $x$ axis of 
 $$
-\theta_{\max }=\arcsin (1 / \sqrt{3})=35.26^{\circ} \tag{14.33} \label{eq-14-33}
+\theta_{\max }=\arcsin (1 / \sqrt{3})=35.26^{\circ} \tag{14.34} \label{eq-14-34}
 $$
 
 The wavelength is 
 $$
-\lambda=\frac{4 \pi v^{2}}{3 g} \tag{14.34} \label{eq-14-34}
+\lambda=\frac{4 \pi v^{2}}{3 g} \tag{14.35} \label{eq-14-35}
 $$
 
 Even at low speeds like a meter per second (about 2 knots), this wavelength is large compared to the scale (a few centimeters) at which surface tension becomes important in the dispersion relation, so [14.6](#eq-14-6) is usually a good approximation.
@@ -310,7 +309,10 @@ Wave packets (red) and phase waves (blue) for $\omega \approx 2 g / v .$
 Combined wave packets and phase waves for a range of frequencies.
 :::
 
-It is worth making one more comment about [Figure 14.11](#fig-14-11). You have probably already noticed that the phase waves fit together into continuous curves. This is not an accident. Physically, of course, the position at which the oscillation is maximum must certainly vary
+It is worth making one more comment about [Figure 14.11](#fig-14-11). You have probably already noticed that the phase waves fit together into continuous curves. This is not an accident. Physically, of course, the position at which the oscillation is maximum must certainly vary continuously as a function of $\omega$. But also, we can see that the tangent to the curve that describes the maxima is perpendicular to $\vec{k}$, and thus our phase waves in the figures are just these tangents. To see this, note that from [14.27](#eq-14-27) and [14.28](#eq-14-28), $\vec{r}_{j}$ satisfies 
+$$
+\vec{r}_{j} \cdot \vec{k}=-2 \pi j \quad \text { and } \quad \vec{r}_{j} \cdot \frac{\partial \vec{k}}{\partial \omega}=0 \tag{14.36} \label{eq-14-36}
+$$
 
 :::{figure} ../images/lt-32825-clipboard_edbd3e4058ce7c53db30dc4c84a788865.png
 :label: fig-14-11
@@ -319,6 +321,7 @@ It is worth making one more comment about [Figure 14.11](#fig-14-11). You have p
 
 Combined phase waves for a range of frequencies.
 :::
+
 :::{figure} ../images/lt-32826-clipboard_ee96c75916e7875dae301b34da9d15458.png
 :label: fig-14-12
 :enumerator: 14.12
@@ -326,15 +329,13 @@ Combined phase waves for a range of frequencies.
 
 Parametric plot of the phase maxima.
 :::
-continuously as a function of $\omega$. But also, we can see that the tangent to the curve that describes the maxima is perpendicular to $\vec{k}$, and thus our phase waves in the figures are just these tangents. To see this, note that from [14.27](#eq-14-27) and [14.28](#eq-14-28), $\vec{r}_{j}$ satisfies 
-$$
-\vec{r}_{j} \cdot \vec{k}=-2 \pi j \quad \text { and } \quad \vec{r}_{j} \cdot \frac{\partial \vec{k}}{\partial \omega} \tag{14.35} \label{eq-14-35}
-$$
 
 Differentiating the first with respect to $\omega$ and using the second gives 
 $$
-\frac{\partial \vec{r}_{j}}{\partial \omega} \cdot \vec{k}=0 \tag{14.36} \label{eq-14-36}
+\frac{\partial \vec{r}_{j}}{\partial \omega} \cdot \vec{k}=0 \tag{14.37} \label{eq-14-37}
 $$
+
+which says that the tangent to the curve described parametrically by $\vec{r}_{j}(\omega)$ is perpendicular to $\vec{k}$ and thus parallel to the phase waves.<sup>7</sup>
 
 :::{figure} ../images/lt-32824-clipboard_e158f6c5859e1d20dec936a9f17b823cf.png
 :label: fig-14-13
@@ -343,6 +344,7 @@ $$
 
 Compare $Figures \text { } 14.3 \text {, } 14.11 \text {, } 14.12$ and $14.14$ with a real wake.
 :::
+
 © Source unknown. All rights reserved. This content is excluded from our Creative Commons license. For more information, see [https://ocw.mit.edu/help/faq-fair-use](https://ocw.mit.edu/help/faq-fair-use).
 
 :::{figure} ../images/lt-32827-clipboard_e9351f088164f7c3e1842ce63bb8b1be9.png
@@ -352,7 +354,6 @@ Compare $Figures \text { } 14.3 \text {, } 14.11 \text {, } 14.12$ and $14.14$ w
 
 3D Parametric plot of the phase maxima.
 :::
-which says that the tangent to the curve described parametrically by $\vec{r}_{j}(\omega)$ is perpendicular to $\vec{k}$ and thus parallel to the phase waves.<sup>7</sup>
 
 2 This is one of many beautiful photographs by Ian Alexander. His wake-pattern page is no longer online; an [archived copy](https://web.archive.org/web/20101124233623/http://easyweb.easynet.co.uk/~iany/patterns/wake.htm) is preserved at the Internet Archive.
 

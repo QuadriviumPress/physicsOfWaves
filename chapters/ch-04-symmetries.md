@@ -216,7 +216,7 @@ What we have seen here, in a simple example, is how to use the symmetry of an os
 
 The beginnings of wave phenomena can already be seen in this simple example. Suppose that we start the system oscillating by displacing block 1 an amount $d$ with block 2 held fixed in its equilibrium position, and then releasing both blocks from rest at time $t = 0$. The general solution has the form 
 $$
-X(t)=A^{1}\left(b_{1} \cos \omega_{1} t+c_{1} \sin \omega_{1} t\right)+A^{2}\left(b_{2} \cos \omega_{2} t+c_{2} \sin \omega_{2} t\right) . \tag{4.28} \label{eq-4-28}
+X(t)=A^{1}\left(b_{1} \cos \omega_{1} t+c_{1} \sin \omega_{1} t\right)+A^{2}\left(b_{2} \cos \omega_{2} t+c_{2} \sin \omega_{2} t\right) . \tag{4.29} \label{eq-4-29}
 $$
 
 The positions of the blocks at $t = 0$ give the matrix equation: 
@@ -224,7 +224,7 @@ $$
 X(0)=\left(\begin{array}{l}
 d \\
 0
-\end{array}\right)=A^{1} b_{1}+A^{2} b_{2} , \tag{4.29} \label{eq-4-29}
+\end{array}\right)=A^{1} b_{1}+A^{2} b_{2} , \tag{4.30} \label{eq-4-30}
 $$
 
 or 
@@ -232,7 +232,7 @@ $$
 \begin{gathered}
 d=b_{1}+b_{2} \\
 0=-b_{1}+b_{2}
- \tag{4.30} \label{eq-4-30}
+ \tag{4.31} \label{eq-4-31}
 \end{gathered} \Rightarrow b_{1}=b_{2}=\frac{d}{2} .
 $$
 
@@ -241,7 +241,7 @@ $$
 \dot{X}(0)=\left(\begin{array}{l}
 0 \\
 0
-\end{array}\right)=\omega_{1} A^{1} c_{1}+\omega_{2} A^{2} c_{2} , \tag{4.31} \label{eq-4-31}
+\end{array}\right)=\omega_{1} A^{1} c_{1}+\omega_{2} A^{2} c_{2} , \tag{4.32} \label{eq-4-32}
 $$
 
 or 
@@ -249,7 +249,7 @@ $$
 \begin{gathered}
 0=c_{1}+c_{2} \\
 0=-c_{1}+c_{2}
- \tag{4.32} \label{eq-4-32}
+ \tag{4.33} \label{eq-4-33}
 \end{gathered} \Rightarrow c_{1}=c_{2}=0 .
 $$
 
@@ -258,7 +258,7 @@ $$
 \begin{aligned}
 &x_{1}(t)=\frac{d}{2}\left(\cos \omega_{1} t+\cos \omega_{2} t\right) \\
 &x_{2}(t)=\frac{d}{2}\left(\cos \omega_{1} t-\cos \omega_{2} t\right) .
- \tag{4.33} \label{eq-4-33}
+ \tag{4.34} \label{eq-4-34}
 \end{aligned}
 $$
 
@@ -267,13 +267,13 @@ $$
 \begin{aligned}
 &x_{1}(t)=d \cos \Omega t \cos \delta \omega t \\
 &x_{2}(t)=d \sin \Omega t \sin \delta \omega t
- \tag{4.34} \label{eq-4-34}
+ \tag{4.35} \label{eq-4-35}
 \end{aligned}
 $$
 
 where 
 $$
-\Omega=\frac{\omega_{1}+\omega_{2}}{2}, \quad \delta \omega=\frac{\omega_{2}-\omega_{1}}{2} . \tag{4.35} \label{eq-4-35}
+\Omega=\frac{\omega_{1}+\omega_{2}}{2}, \quad \delta \omega=\frac{\omega_{2}-\omega_{1}}{2} . \tag{4.36} \label{eq-4-36}
 $$
 
 Each of the blocks exhibits “beats.” They oscillate with the average angular frequency, $\Omega$, but the amplitude of the oscillation changes with angular frequency $\delta \omega$. After a time $\frac{\pi}{2 \delta \omega}$, the energy has been almost entirely transferred from block 1 to block 2. This behavior is shown in program 4-1 on your program disk. Note how the beats are produced by the interplay between the two normal modes. When the two modes are in phase for one of the blocks so that the block is moving with maximum amplitude, the modes are $180^{\circ}$ out of phase for the other block, so the other block is almost still.
@@ -303,17 +303,17 @@ x_{3} \\
 x_{4} \\
 x_{5} \\
 x_{6}
-\end{array}\right) . \tag{4.36} \label{eq-4-36}
+\end{array}\right) . \tag{4.37} \label{eq-4-37}
 $$
 
 The symmetry operation of rotation is implemented by the cyclic substitution 
 $$
-x_{1} \rightarrow x_{2} \rightarrow x_{3} \rightarrow x_{4} \rightarrow x_{5} \rightarrow x_{6} \rightarrow x_{1} . \tag{4.37} \label{eq-4-37}
+x_{1} \rightarrow x_{2} \rightarrow x_{3} \rightarrow x_{4} \rightarrow x_{5} \rightarrow x_{6} \rightarrow x_{1} . \tag{4.38} \label{eq-4-38}
 $$
 
 This can be represented in a matrix notation as 
 $$
-X \rightarrow S X , \tag{4.38} \label{eq-4-38}
+X \rightarrow S X , \tag{4.39} \label{eq-4-39}
 $$
 
 where the symmetry matrix, $S$, is 
@@ -325,17 +325,17 @@ S=\left(\begin{array}{llllll}
 0 & 0 & 0 & 0 & 1 & 0 \\
 0 & 0 & 0 & 0 & 0 & 1 \\
 1 & 0 & 0 & 0 & 0 & 0
-\end{array}\right) . \tag{4.39} \label{eq-4-39}
+\end{array}\right) . \tag{4.40} \label{eq-4-40}
 $$
 
 Note that the 1s along the next-to-diagonal of the matrix, $S$, in [4.40](#eq-4-40) implement the substitutions 
 $$
-x_{1} \rightarrow x_{2} \rightarrow x_{3} \rightarrow x_{4} \rightarrow x_{5} \rightarrow x_{6} , \tag{4.40} \label{eq-4-40}
+x_{1} \rightarrow x_{2} \rightarrow x_{3} \rightarrow x_{4} \rightarrow x_{5} \rightarrow x_{6} , \tag{4.41} \label{eq-4-41}
 $$
 
 while the 1 in the lower left-hand corner closes the circle with the substitution 
 $$
-x_{6} \rightarrow x_{1} . \tag{4.41} \label{eq-4-41}
+x_{6} \rightarrow x_{1} . \tag{4.42} \label{eq-4-42}
 $$
 
 The symmetry requires that the K matrix for this system has the following form: 
@@ -347,34 +347,34 @@ E & -B & -C & -D & -C & -B \\
 -D & -C & -B & E & -B & -C \\
 -C & -D & -C & -B & E & -B \\
 -B & -C & -D & -C & -B & E
-\end{array}\right) . \tag{4.42} \label{eq-4-42}
+\end{array}\right) . \tag{4.43} \label{eq-4-43}
 $$
 
 Notice that all the diagonal elements are the same $(E)$, as they must be because of the symmetry. The $j$th diagonal element of the $K$ matrix is minus the force per unit displacement on the $j$th mass due to its displacement. Because of the symmetry, each of the masses behaves in exactly the same way when it is displaced with all the other masses held fixed. Thus all the diagonal matrix elements of the $K$ matrix, $K_{jj}$, are equal. Likewise, the symmetry ensures that the effect of the displacement of each block, $j$, on its neighbor, $j \pm 1$ ($j+1 \rightarrow 1$ if $j = 6$, $j - 1 \rightarrow 6$ if $j = 1$ — see [4.42](#eq-4-42)), is exactly the same. Thus the matrix elements along the next-to-diagonal ($B$) are all the same, along with the $B$s in the corners. And so on! The $K$ matrix then satisfies [4.7](#eq-4-7), 
 $$
-S K=K S \tag{4.43} \label{eq-4-43}
+S K=K S \tag{4.44} \label{eq-4-44}
 $$
 
 which, as we saw in [4.13](#eq-4-13)-[4.12](#eq-4-12), is the mathematical statement of the symmetry. Indeed, we can go backwards and work out the most general symmetric matrix consistent with [4.44](#eq-4-44) and check that it must have the form, [4.43](#eq-4-43). You will do this in [problem 4.4](#prb-4-4).
 
 Because of the symmetry, we know that if a vector $A$ is a normal mode, then the vector $SA$ is also a normal mode with the same frequency. This is physically obvious. If the system oscillates with all its parts in step in a certain way, it can also oscillate with the parts rotated by $60^{\circ}$, but otherwise moving in the same way, and the frequency will be the same. This suggests that we look for normal modes that behave simply under the symmetry transformation $S$. In particular, if we find the eigenvectors of $S$ and discover that the eigenvalues of $S$ are all different, then we know that all the eigenvectors are normal modes, from [4.22](#eq-4-22). In the previous example, we found modes that went into themselves multiplied by $\pm 1$ under the symmetry. In general, however, we should not expect the eigenvalues to be real because the modes can involve complex exponentials. In this case, we must look for modes that correspond to complex eigenvalues of $S$,<sup>4 </sup>
 $$
-S A=\beta A . \tag{4.44} \label{eq-4-44}
+S A=\beta A . \tag{4.45} \label{eq-4-45}
 $$
 
 As above in [4.25](#eq-4-25)-[4.27](#eq-4-27), we can find the possible eigenvalues by using the symmetry. Note that because six $60^{\circ}$ rotations get us back to the starting point, the matrix, $S$, satisfies 
 $$
-S^{6}=I . \tag{4.45} \label{eq-4-45}
+S^{6}=I . \tag{4.46} \label{eq-4-46}
 $$
 
 Because of [4.46](#eq-4-46), it follows that $\beta^{6} = 1$. Thus $\beta$ is a sixth root of one, 
 $$
-\beta=\beta_{k}=e^{2 i k \pi / 6} \text { for } k=0 \text { to } 5 \text { . } \tag{4.46} \label{eq-4-46}
+\beta=\beta_{k}=e^{2 i k \pi / 6} \text { for } k=0 \text { to } 5 \text { . } \tag{4.47} \label{eq-4-47}
 $$
 
 Then for each $k$, there is a normal mode 
 $$
-S A^{k}=\beta_{k} A^{k} . \tag{4.47} \label{eq-4-47}
+S A^{k}=\beta_{k} A^{k} . \tag{4.48} \label{eq-4-48}
 $$
 
 Explicitly, 
@@ -393,12 +393,12 @@ A_{3}^{k} \\
 A_{4}^{k} \\
 A_{5}^{k} \\
 A_{6}^{k}
-\end{array}\right) . \tag{4.48} \label{eq-4-48}
+\end{array}\right) . \tag{4.49} \label{eq-4-49}
 $$
 
 If we take $A_{1}^{k}=1$ we can solve for all the other components, 
 $$
-A_{j}^{k}=\left(\beta_{k}\right)^{j-1} . \tag{4.49} \label{eq-4-49}
+A_{j}^{k}=\left(\beta_{k}\right)^{j-1} . \tag{4.50} \label{eq-4-50}
 $$
 
 Thus 
@@ -417,12 +417,12 @@ e^{4 i k \pi / 6} \\
 e^{6 i k \pi / 6} \\
 e^{8 i k \pi / 6} \\
 e^{10 i k \pi / 6}
-\end{array}\right) . \tag{4.50} \label{eq-4-50}
+\end{array}\right) . \tag{4.51} \label{eq-4-51}
 $$
 
 Now to determine the angular frequencies corresponding to the normal modes, we have to evaluate 
 $$
-M^{-1} K A^{k}=\omega_{k}^{2} A^{k} . \tag{4.51} \label{eq-4-51}
+M^{-1} K A^{k}=\omega_{k}^{2} A^{k} . \tag{4.52} \label{eq-4-52}
 $$
 
 Since we already know the form of the normal modes, this is straightforward. For example, we can compare the first components of these two vectors: 
@@ -430,18 +430,18 @@ $$
 \begin{gathered}
 \omega_{k}^{2}=\left(E-B e^{2 i k \pi / 6}-C e^{4 i k \pi / 6}-D e^{6 i k \pi / 6}-C e^{8 i k \pi / 6}-B e^{10 i k \pi / 6}\right) / m \\
 =\frac{E}{m}-2 \frac{B}{m} \cos \frac{k \pi}{3}-2 \frac{C}{m} \cos \frac{2 k \pi}{3}-(-1)^{k} \frac{D}{m} .
- \tag{4.52} \label{eq-4-52}
+ \tag{4.53} \label{eq-4-53}
 \end{gathered}
 $$
 
 Notice that $\omega_{1}^{2}=\omega_{5}^{2}$ and $\omega_{2}^{2}=\omega_{4}^{2}$. This had to be the case, because the corresponding normal modes are complex conjugate pairs, 
 $$
-A^{5}=A^{1^{*}}, \quad A^{4}=A^{2^{*}} . \tag{4.53} \label{eq-4-53}
+A^{5}=A^{1^{*}}, \quad A^{4}=A^{2^{*}} . \tag{4.54} \label{eq-4-54}
 $$
 
 Any complex normal mode must be part of a pair with its complex conjugate normal mode at the same frequency, so that we can make real normal modes out of them. This must be the case because the normal modes describe a real physical system whose displacements are real. The real modes are linear combinations (see [1.19](#eq-1-19)) of the complex modes, 
 $$
-A^{k}+A^{k^{*}} \text { and }\left(A^{k}-A^{k^{*}}\right) / i \text { for } k=1 \text { or } 2 \text { . } \tag{4.54} \label{eq-4-54}
+A^{k}+A^{k^{*}} \text { and }\left(A^{k}-A^{k^{*}}\right) / i \text { for } k=1 \text { or } 2 \text { . } \tag{4.55} \label{eq-4-55}
 $$
 
 These modes can be seen in program 4-2 on the program disk. See appendix A and your program instruction manual for details.

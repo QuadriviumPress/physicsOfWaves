@@ -469,13 +469,6 @@ $$
 \psi(x, t)=A e^{i k x} e^{-i \omega t}+R A e^{-i k x} e^{-i \omega t} \text { for } x \leq 0 , \tag{9.61} \label{eq-9-61}
 $$
 
-:::{figure} ../images/lt-33455-clipboard_ede1f215c2b6e609305fb1bd31b69a2e2.png
-:label: fig-9-5
-:enumerator: 9.5
-:alt: Two masses on a string.
-
-Two masses on a string.
-:::
 $$
 \psi(x, t)=T_{I} A e^{i k x} e^{-i \omega t}+R_{I} A e^{-i k x} e^{-i \omega t} \text { for } 0 \leq x \leq L , \tag{9.62} \label{eq-9-62}
 $$
@@ -483,6 +476,14 @@ $$
 $$
 \psi(x, t)=\tau A e^{i k x} e^{-i \omega t} \text { for } x \geq L . \tag{9.63} \label{eq-9-63}
 $$
+
+:::{figure} ../images/lt-33455-clipboard_ede1f215c2b6e609305fb1bd31b69a2e2.png
+:label: fig-9-5
+:enumerator: 9.5
+:alt: Two masses on a string.
+
+Two masses on a string.
+:::
 
 :::{figure} ../images/lt-33454-clipboard_e6c5d87aa9ce964181b3b28f5ec3d4a20.png
 :label: fig-9-6
@@ -759,7 +760,7 @@ R
 \end{array}\right) . \\
 d\left(k_{1}, k_{2}, 0\right) d\left(k_{2}, k_{3}, L\right) \\
 =b\left(k_{1}, 0\right)^{-1} \tau\left(k_{1}, k_{2}\right) b\left(k_{2}, 0\right) b\left(k_{2}, L\right)^{-1} \tau\left(k_{2}, k_{3}\right) b\left(k_{3}, L\right)
- \tag{9.92} \label{eq-9-92}
+ \tag{9.93} \label{eq-9-93}
 \end{gathered}
 $$
 
@@ -780,28 +781,28 @@ e^{-i k_{2} L} & 0 \\
 e^{i k_{1} L} & 0 \\
 0 & e^{-i k_{1} L}
 \end{array}\right)
- \tag{9.93} \label{eq-9-93}
+ \tag{9.94} \label{eq-9-94}
 \end{gathered}
 $$
 
 Thus 
 $$
-1=\left(\cos k_{2} L-i \frac{k_{1}^{2}+k_{2}^{2}}{2 k_{1} k_{2}} \sin k_{2} L\right) e^{i k_{1} L} \tau \tag{9.94} \label{eq-9-94}
+1=\left(\cos k_{2} L-i \frac{k_{1}^{2}+k_{2}^{2}}{2 k_{1} k_{2}} \sin k_{2} L\right) e^{i k_{1} L} \tau \tag{9.95} \label{eq-9-95}
 $$
 
 and 
 $$
-R=-\left(i \frac{k_{1}^{2}-k_{2}^{2}}{2 k_{1} k_{2}} \sin k_{2} L\right) e^{i k_{1} L} \tau \tag{9.95} \label{eq-9-95}
+R=-\left(i \frac{k_{1}^{2}-k_{2}^{2}}{2 k_{1} k_{2}} \sin k_{2} L\right) e^{i k_{1} L} \tau \tag{9.96} \label{eq-9-96}
 $$
 
 or 
 $$
-\tau=\left(\cos k_{2} L-i \frac{k_{1}^{2}+k_{2}^{2}}{2 k_{1} k_{2}} \sin k_{2} L\right)^{-1} e^{-i k_{1} L} \tag{9.96} \label{eq-9-96}
+\tau=\left(\cos k_{2} L-i \frac{k_{1}^{2}+k_{2}^{2}}{2 k_{1} k_{2}} \sin k_{2} L\right)^{-1} e^{-i k_{1} L} \tag{9.97} \label{eq-9-97}
 $$
 
 and 
 $$
-R=-\left(i \frac{k_{1}^{2}-k_{2}^{2}}{2 k_{1} k_{2}} \sin k_{2} L\right)\left(\cos k_{2} L-i \frac{k_{1}^{2}+k_{2}^{2}}{2 k_{1} k_{2}} \sin k_{2} L\right)^{-1} . \tag{9.97} \label{eq-9-97}
+R=-\left(i \frac{k_{1}^{2}-k_{2}^{2}}{2 k_{1} k_{2}} \sin k_{2} L\right)\left(\cos k_{2} L-i \frac{k_{1}^{2}+k_{2}^{2}}{2 k_{1} k_{2}} \sin k_{2} L\right)^{-1} . \tag{9.98} \label{eq-9-98}
 $$
 
 Here we see the phenomenon of **resonant transmission**. The wave does not get reflected at all if the thickness of the film is an integral or half-integral number of wavelengths. Note, also, that when $k_{2} \rightarrow k_{1}$, $\tau \rightarrow 1$ and $R \rightarrow 0$ as they should, because in this limit there is no boundary.
@@ -820,7 +821,7 @@ Graph of $|R|^{2}$ versus $k_{2}$ for $k_{1} / k_{2} = 3$.
 
 We will not work out the general case of $k_{1} \neq k_{3}$, simply because the algebra is a mess. However, one important special case is worth noting. Suppose that you have a boundary between media in which the wave numbers of your traveling wave are $k_{1}$ and $k_{3}$. Normally, you find reflection at the boundary. The question is, can you add an intermediate film layer with wave number $k_{2}$, that eliminates all reflection? The answer is yes. First you must adjust the wave number in the film to be the geometric mean of $k_{1}$ and $k_{3}$, so that 
 $$
-\frac{k_{2}}{k_{1}}=\frac{k_{3}}{k_{2}} . \tag{9.98} \label{eq-9-98}
+\frac{k_{2}}{k_{1}}=\frac{k_{3}}{k_{2}} . \tag{9.99} \label{eq-9-99}
 $$
 
 Then the transfer matrix becomes 
@@ -840,13 +841,13 @@ e^{-i k_{2} L} & 0 \\
 e^{i k_{3} L} & 0 \\
 0 & e^{-i k_{3} L}
 \end{array}\right) .
- \tag{9.99} \label{eq-9-99}
+ \tag{9.100} \label{eq-9-100}
 \end{aligned}
 $$
 
 It is easy to check that the reflection vanishes when there are a half-odd-integral number of wavelengths in the intermediate region, 
 $$
-k_{2} L=(2 n+1) \frac{\pi}{2} . \tag{9.100} \label{eq-9-100}
+k_{2} L=(2 n+1) \frac{\pi}{2} . \tag{9.101} \label{eq-9-101}
 $$
 
 In qualitative terms, the reflection vanishes because of a destructive interference between the reflected waves from the two boundaries. This has practical applications to nonreflective coatings for optical components.

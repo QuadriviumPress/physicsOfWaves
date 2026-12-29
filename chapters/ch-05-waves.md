@@ -161,24 +161,31 @@ $$
 A_{j}=(\beta)^{j} \tag{5.12} \label{eq-5-12}
 $$
 
+for all $j$. Note that this solution works for any nonzero value of $\beta$, unlike the examples that we discussed in the previous chapter. The reason is that a translation by $a$, unlike the symmetries of reflection and rotation by 60° discussed in chapter 4, never gets you back to where you started no matter how many times you repeat it. Also, the infinite system, with an infinite number of degrees of freedom, has an infinite number of different normal modes corresponding to different values of $\beta$.
+
+For each value of $\beta$, there is a unique (up to multiplication by an overall constant) eigenvector, $A$. We know that it is unique because we have explicitly constructed it in [5.12](#eq-5-12). Therefore, all of the eigenvalues of $S$ are distinct. Thus from [4.22](#eq-4-22), we know that each of the eigenvectors is a normal mode of the infinite system. Because there is a one-to-one correspondence between nonzero numbers, $\beta$, and normal modes, we can (at least for now — we will find a better notation later), label the normal modes by the eigenvalue, $\beta$, of the symmetry matrix, $S$. We will call the corresponding eigenvector $A^{\beta}$, so that [5.12](#eq-5-12) can be written
+$$
+A_{j}^{\beta}=\beta^{j} . \tag{5.13} \label{eq-5-13}
+$$
+
 Now that we know the form of the normal modes, it is easy to get the corresponding frequencies by acting on [5.12](#eq-5-12) with the $M^{-1}K$ matrix, [5.8](#eq-5-8). This gives 
 $$
-\omega^{2} A_{j}^{\beta}=2 B A_{j}^{\beta}-C A_{j+1}^{\beta}-C A_{j-1}^{\beta} , \tag{5.13} \label{eq-5-13}
+\omega^{2} A_{j}^{\beta}=2 B A_{j}^{\beta}-C A_{j+1}^{\beta}-C A_{j-1}^{\beta} , \tag{5.14} \label{eq-5-14}
 $$
 
 or inserting [5.13](#eq-5-13), 
 $$
-\omega^{2} \beta^{j}=2 B \beta^{j}-C \beta^{j+1}-C \beta^{j-1}=\left(2 B-C \beta-C \beta^{-1}\right) \beta^{j} . \tag{5.14} \label{eq-5-14}
+\omega^{2} \beta^{j}=2 B \beta^{j}-C \beta^{j+1}-C \beta^{j-1}=\left(2 B-C \beta-C \beta^{-1}\right) \beta^{j} . \tag{5.15} \label{eq-5-15}
 $$
 
 This is true for all $j$, which shows that [5.13](#eq-5-13) is indeed an eigenvector (we already knew this from the symmetry argument, [4.22](#eq-4-22), but it is nice to check when possible), and the eigenvalue is 
 $$
-\omega^{2}=2 B-C \beta-C \beta^{-1} . \tag{5.15} \label{eq-5-15}
+\omega^{2}=2 B-C \beta-C \beta^{-1} . \tag{5.16} \label{eq-5-16}
 $$
 
 Notice that for almost every value of $\omega^{2}$, there are two normal modes, because we can interchange $\beta$ and $\beta^{-1}$ without changing [5.16](#eq-5-16). The only exceptions are 
 $$
-\omega^{2}=2 B \mp 2 C , \tag{5.16} \label{eq-5-16}
+\omega^{2}=2 B \mp 2 C , \tag{5.17} \label{eq-5-17}
 $$
 
 corresponding to $\beta=\pm 1$. The fact that there are at most two normal modes for each value of $\omega^{2}$ will have a dramatic consequence. It means that we only have to deal with two normal modes at a time to implement the physics of the boundary. This is a special feature of the one-dimensional system that is not shared by two- and three-dimensional systems. As we will see, it makes the one-dimensional system very easy to handle.
@@ -191,37 +198,37 @@ We have now solved the problem of the oscillation of the infinite system. Armed 
 
 Let us begin by trying to satisfy the boundary condition at $j = 0$. For each possible value of $\omega^{2}$, we have to worry about only two normal modes, the two solutions of [5.16](#eq-5-16) for $\beta$. So long as $\beta \neq \pm 1$, we can find a combination that vanishes at $j = 0$; just subtract the two modes $A^{\beta}$ and $A^{\beta^{-1}}$ to get a vector 
 $$
-A=A^{\beta}-A^{\beta^{-1}} , \tag{5.17} \label{eq-5-17}
+A=A^{\beta}-A^{\beta^{-1}} , \tag{5.18} \label{eq-5-18}
 $$
 
 or in components 
 $$
-A_{j} \propto A_{j}^{\beta}-A_{j}^{\beta^{-1}}=\beta^{j}-\beta^{-j} . \tag{5.18} \label{eq-5-18}
+A_{j} \propto A_{j}^{\beta}-A_{j}^{\beta^{-1}}=\beta^{j}-\beta^{-j} . \tag{5.19} \label{eq-5-19}
 $$
 
 The first thing to notice about [5.19](#eq-5-19) is that $A^{j}$ cannot vanish for any $j \neq 0$ unless $|\beta|=1$. Thus if we are to have any chance of satisfying the boundary condition at $j = N + 1$, we must assume that 
 $$
-\beta=e^{i \theta} . \tag{5.19} \label{eq-5-19}
+\beta=e^{i \theta} . \tag{5.20} \label{eq-5-20}
 $$
 
 Then from [5.19](#eq-5-19), 
 $$
-A_{j} \propto \sin j \theta . \tag{5.20} \label{eq-5-20}
+A_{j} \propto \sin j \theta . \tag{5.21} \label{eq-5-21}
 $$
 
 Now we can satisfy the boundary condition at $j = N + 1$ by setting $A_{N + 1} = 0$. This implies $\sin [(N+1) \theta]=0$, or 
 $$
-\theta=n \pi /(N+1), \text { for integer } n . \tag{5.21} \label{eq-5-21}
+\theta=n \pi /(N+1), \text { for integer } n . \tag{5.22} \label{eq-5-22}
 $$
 
 Thus the normal modes of the system shown in [Figure 5.1](#fig-5-1) are 
 $$
-A_{j}^{n}=\sin \left(\frac{j n \pi}{N+1}\right), \text { for } n=1,2, \cdots N . \tag{5.22} \label{eq-5-22}
+A_{j}^{n}=\sin \left(\frac{j n \pi}{N+1}\right), \text { for } n=1,2, \cdots N . \tag{5.23} \label{eq-5-23}
 $$
 
 Other values of $n$ do not lead to new modes, they just repeat the $N$ modes already shown in [5.23](#eq-5-23). The corresponding frequencies are obtained by putting [5.20](#eq-5-20)-[5.21](#eq-5-21) into [5.16](#eq-5-16), to get 
 $$
-\omega^{2}=2 B-2 C \cos \theta=2 B-2 C \cos \left(\frac{n \pi}{N+1}\right) . \tag{5.23} \label{eq-5-23}
+\omega^{2}=2 B-2 C \cos \theta=2 B-2 C \cos \left(\frac{n \pi}{N+1}\right) . \tag{5.24} \label{eq-5-24}
 $$
 
 From here on, the analysis of the motion of the system is the same as for any other system of coupled oscillators. As discussed in chapter 3, we can take a general motion apart and express it as a sum of the normal modes. This is illustrated for the system of coupled pendulums in program 5-1 on the program disk. The new thing about this system is the way in which we obtained the normal modes, and their peculiarly simple form, in terms of trigonometric functions. We will get more insight into the meaning of these modes in the next section. Meanwhile, note the way in which the simple modes can be combined into the very complicated motion of the full system.
@@ -243,54 +250,54 @@ The coupled pendulums with blocks labeled by their equilibrium positions.
 :::
 In the same way, we can describe a normal mode of the system shown in [Figure 5.1](#fig-5-1) (or the infinite system of [Figure 5.2](#fig-5-2)) as a function $A(x)$ where 
 $$
-A(j a)=A_{j} . \tag{5.24} \label{eq-5-24}
+A(j a)=A_{j} . \tag{5.25} \label{eq-5-25}
 $$
 
 In this language, space translation invariance, [5.11](#eq-5-11), becomes 
 $$
-A(x+a)=\beta A(x) . \tag{5.25} \label{eq-5-25}
+A(x+a)=\beta A(x) . \tag{5.26} \label{eq-5-26}
 $$
 
 It is conventional to write the constant $\beta$ as an exponential 
 $$
-\beta=e^{i k a} . \tag{5.26} \label{eq-5-26}
+\beta=e^{i k a} . \tag{5.27} \label{eq-5-27}
 $$
 
 Any nonzero complex number can be written as an exponential in this way. In fact, we can change $k$ by a multiple of $2 \pi / a$ without changing $\beta$, thus we can choose the real part of $k$ to be between $- \pi / a$ and $\pi / a$ 
 $$
--\frac{\pi}{a}<\operatorname{Re} k \leq \frac{\pi}{a} . \tag{5.27} \label{eq-5-27}
+-\frac{\pi}{a}<\operatorname{Re} k \leq \frac{\pi}{a} . \tag{5.28} \label{eq-5-28}
 $$
 
 If we put [5.13](#eq-5-13) and [5.27](#eq-5-27) into [5.25](#eq-5-25), we get 
 $$
-A^{\beta}(j a)=e^{i k j a} . \tag{5.28} \label{eq-5-28}
+A^{\beta}(j a)=e^{i k j a} . \tag{5.29} \label{eq-5-29}
 $$
 
 This suggests that we take the function describing the normal mode corresponding to [5.27](#eq-5-27) to be 
 $$
-A(x)=e^{i k x} . \tag{5.29} \label{eq-5-29}
+A(x)=e^{i k x} . \tag{5.30} \label{eq-5-30}
 $$
 
 The mode is determined by the number $k$ satisfying [5.28](#eq-5-28).
 
 The parameter $k$ (when it is real) is called the angular wave number of the mode. It measures the waviness of the normal mode, in radians per unit distance. The “wavelength” of the mode is the smallest length, $\lambda$ (the Greek letter lambda), such that a change of $x$ by $\lambda$ leaves the mode unchanged, 
 $$
-A(x+\lambda)=A(x) . \tag{5.30} \label{eq-5-30}
+A(x+\lambda)=A(x) . \tag{5.31} \label{eq-5-31}
 $$
 
 In other words, the wavelength is the length of a complete cycle of the wave, $2 \pi$ radians. Thus the wavelength, $\lambda$, and the angular wave number, $k$, are inversely related, with a factor of $2 \pi$, 
 $$
-\lambda=\frac{2 \pi}{k} \text { . } \tag{5.31} \label{eq-5-31}
+\lambda=\frac{2 \pi}{k} \text { . } \tag{5.32} \label{eq-5-32}
 $$
 
 In this language, the normal modes of the system shown in [Figure 5.1](#fig-5-1) are described by the functions 
 $$
-A^{n}(x)=\sin k x , \tag{5.32} \label{eq-5-32}
+A^{n}(x)=\sin k x , \tag{5.33} \label{eq-5-33}
 $$
 
 with 
 $$
-k=\frac{n \pi}{L} , \tag{5.33} \label{eq-5-33}
+k=\frac{n \pi}{L} , \tag{5.34} \label{eq-5-34}
 $$
 
 where $L = (N +1)a$ is the total length of the system. **The important thing about [5.33](#eq-5-33) and [5.34](#eq-5-34) is that they do not depend on the details of the system. They do not even depend on** $N$**.** The normal modes always have the same shape, when the system has length $L$. Of course, as $N$ increases, the number of modes increases. For fixed L, this happens because $a = L/(N + 1)$ decreases as $N$ increases and thus the allowed range of $k$ (remember [5.28](#eq-5-28)) increases.
@@ -301,7 +308,7 @@ The forms [5.33](#eq-5-33) for the normal modes of the space translation invaria
 
 In terms of the angular wave number $k$, the frequency of the mode is (from [5.16](#eq-5-16) and [5.27](#eq-5-27)) 
 $$
-\omega^{2}=2 B-2 C \cos k a . \tag{5.34} \label{eq-5-34}
+\omega^{2}=2 B-2 C \cos k a . \tag{5.35} \label{eq-5-35}
 $$
 
 **Such a relation between** $k$ (actually $k^{2}$ because $\cos k a$ is an even function of $k$) **and** $\omega^{2}$ **is called a “dispersion relation”** (we will learn later why the name is appropriate). The specific form [5.35](#eq-5-35) is a characteristic of the particular infinite system of [Figure 5.2](#fig-5-2). It depends on the masses and spring constants and pendulum lengths and separations.
@@ -316,7 +323,7 @@ Indeed, it is only through the dispersion relation that the details of the physi
 
 The limit $B = C$ is especially interesting. This happens when there is no gravity (or $\ell \rightarrow \infty$). The dispersion relation is then 
 $$
-\omega^{2}=2 B(1-\cos k a)=4 B \sin ^{2} \frac{k a}{2} . \tag{5.35} \label{eq-5-35}
+\omega^{2}=2 B(1-\cos k a)=4 B \sin ^{2} \frac{k a}{2} . \tag{5.37} \label{eq-5-37}
 $$
 
 Note that the mode with $k = 0$ now has zero frequency, because all the masses can be displaced at once with no restoring force.[^5-2-2]
@@ -347,24 +354,24 @@ Two neighboring beads on a beaded string.
 :::
 **Thus [5.37](#eq-5-37) is also the dispersion relation for the small transverse oscillations of the beaded string with** 
 $$
-B=\frac{T}{m a}, \tag{5.36} \label{eq-5-36}
+B=\frac{T}{m a}, \tag{5.38} \label{eq-5-38}
 $$
 
 **where** $T$ **is the string tension,** $m$ **is the bead mass and** $a$ **is the separation between beads.** The dispersion relation for the beaded string can thus be written as 
 $$
-\omega^{2}=\frac{4 T}{m a} \sin ^{2} \frac{k a}{2} \tag{5.37} \label{eq-5-37}
+\omega^{2}=\frac{4 T}{m a} \sin ^{2} \frac{k a}{2} \tag{5.39} \label{eq-5-39}
 $$
 
 This dispersion relation, [5.39](#eq-5-39), has the interesting property that $\omega \rightarrow 0$ as $k \rightarrow 0$. This is discussed from the point of view of symmetry in appendix C, where we discuss the connection of this dispersion relation with what are called “Goldstone bosons.” Here we should discuss the special properties of the $k = 0$ mode with exactly zero angular frequency, $\omega = 0$. This is different from all other angular frequencies because we do not get a different time dependence by complex conjugating the irreducible complex exponential, $e^{-i \omega t}$. But we need two solutions in order to describe the possible initial conditions of the system, because we can specify both a displacement and a velocity for each bead. The resolution of this dilemma is similar to that discussed for critical damping in chapter 2 (see [2.12](#eq-2-12)). If we approach $\omega = 0$ from nonzero $\omega$, we can form two independent solutions as follows:<sup>4 </sup>
 $$
-\lim _{\omega \rightarrow 0} \frac{e^{-i \omega t}+e^{i \omega t}}{2}=1, \quad \lim _{\omega \rightarrow 0} \frac{e^{-i \omega t}-e^{i \omega t}}{-2 i \omega}=t \tag{5.38} \label{eq-5-38}
+\lim _{\omega \rightarrow 0} \frac{e^{-i \omega t}+e^{i \omega t}}{2}=1, \quad \lim _{\omega \rightarrow 0} \frac{e^{-i \omega t}-e^{i \omega t}}{-2 i \omega}=t \tag{5.40} \label{eq-5-40}
 $$
 
 The first, for $k = 0$, describes a situation in which all the beads are sitting at some fixed position. The second describes a situation in which all of the beads are moving together at constant velocity in the transverse direction.
 
 Precisely analogous things can be said about the $x$ dependence of the $k = 0$ mode. Again, approaching $k = 0$ from nonzero $k$, we can form two modes, 
 $$
-\lim _{k \rightarrow 0} \frac{e^{i k x}+e^{-i k x}}{2}=1, \quad \lim _{k \rightarrow 0} \frac{e^{i k x}-e^{-i k x}}{2 i k}=x \tag{5.39} \label{eq-5-39}
+\lim _{k \rightarrow 0} \frac{e^{i k x}+e^{-i k x}}{2}=1, \quad \lim _{k \rightarrow 0} \frac{e^{i k x}-e^{-i k x}}{2 i k}=x \tag{5.41} \label{eq-5-41}
 $$
 
 The second mode here describes a situation in which each subsequent bead is more displaced. The transverse force on each bead from the string on the left is canceled by the force from the string on the right.
@@ -447,11 +454,11 @@ A beaded string with free ends.
 
 As before, we imagine that this is part of an infinite system of beads with space translation invariance. This is shown in [Figure 5.12](#fig-5-12). Here, the massless rings sliding on frictionless rods have been replaced by the imaginary (dashed) beads, 0 and 5. The dispersion relation is just the same as for any other infinite beaded string, [5.39](#eq-5-39). The question is, then, what kind of boundary condition on the infinite system corresponds to the physical boundary condition, that the end beads are free on one side? The answer is that we must have the first imaginary bead on either side move up and down with the last real bead, so that the coupling string from bead 0 is horizontal and exerts no transverse restoring force on bead 1 and the coupling string from bead 5 is horizontal and exerts no transverse restoring force on bead 4: 
 $$
-A_{0}=A_{1} , \tag{5.40} \label{eq-5-40}
+A_{0}=A_{1} , \tag{5.42} \label{eq-5-42}
 $$
 
 $$
-A_{4}=A_{5} ; \tag{5.41} \label{eq-5-41}
+A_{4}=A_{5} ; \tag{5.43} \label{eq-5-43}
 $$
 
 :::{figure} ../images/lt-33677-clipboard_e9b3e26c9073c386079f0008d163959b9.png
@@ -463,12 +470,12 @@ Satisfying the boundary conditions in the finite system.
 :::
 We will work in the notation in which the beads are labeled by their equilibrium positions. The normal modes of the infinite system are then $e^{\pm i k x}$. **But we haven’t yet had to decide where we will put the origin.** How do we form a linear combination of the complex exponential modes, $e^{\pm i k x}$, and choose $k$ to be consistent with this boundary condition? Let us begin with [5.42](#eq-5-42). We can write the linear combination, whatever it is, in the form 
 $$
-\cos (k x-\theta) . \tag{5.42} \label{eq-5-42}
+\cos (k x-\theta) . \tag{5.44} \label{eq-5-44}
 $$
 
 Any real linear combination of $e^{\pm i k x}$ can be written in this way up to an overall multiplicative constant (see [1.96](#eq-1-96)). Now if 
 $$
-\cos \left(k x_{0}-\theta\right)=\cos \left(k x_{1}-\theta\right) , \tag{5.43} \label{eq-5-43}
+\cos \left(k x_{0}-\theta\right)=\cos \left(k x_{1}-\theta\right) , \tag{5.45} \label{eq-5-45}
 $$
 
 where $x_{j}$ is the position of the $j$th block, then either
@@ -479,7 +486,7 @@ where $x_{j}$ is the position of the $j$th block, then either
 
 Let us consider case 1. We will see that case 2 does not give any additional modes. We will choose our coordinates so that the point $\frac{x_{0}+x_{1}}{2}$, midway between $x_{0}$ and $x_{1}$, is $x = 0$. We don’t care about the overall normalization, so if the function has a minimum there, we will multiply it by −1, to make it a maximum. Thus in case 1, the function $\cos (k x-\theta)$ has a maximum at $x = 0$, which implies that we can take $\theta = 0$. Thus the function is simply $\cos kx$. The system with this labeling is shown in [Figure 5.13](#fig-5-13). The displacement of the $j$th bead is then 
 $$
-A_{j}=\cos [k a(j-1 / 2)] . \tag{5.44} \label{eq-5-44}
+A_{j}=\cos [k a(j-1 / 2)] . \tag{5.46} \label{eq-5-46}
 $$
 
 :::{figure} ../images/lt-33678-clipboard_e3732c2425a226e09145aca31b93f5e35.png
@@ -491,12 +498,12 @@ The same system of oscillators labeled more cleverly.
 :::
 It should now be clear how to impose the boundary condition, [5.43](#eq-5-43), on the other end. We want to have a maximum or minimum midway between bead 4 and bead 5, at $x = 4a$. We get a maximum or minimum every time the argument of the cosine is an integral multiple of $\pi$. The argument of the cosine at $x = 4a$ is $4ka$, where $k$ is the angular wave number. Thus the boundary condition will be satisfied if the mode has $4ka = n \pi$ for integer $n$. Then 
 $$
-\cos [k a(4-1 / 2)]=\cos [k a(5-1 / 2)] \Rightarrow k a=\frac{n \pi}{4} . \tag{5.45} \label{eq-5-45}
+\cos [k a(4-1 / 2)]=\cos [k a(5-1 / 2)] \Rightarrow k a=\frac{n \pi}{4} . \tag{5.47} \label{eq-5-47}
 $$
 
 Thus the modes are 
 $$
-A_{j}=\cos [k a(j-1 / 2)] \text { with } k=\frac{n \pi}{4 a} \text { for } n=0 \text { to } 3 . \tag{5.46} \label{eq-5-46}
+A_{j}=\cos [k a(j-1 / 2)] \text { with } k=\frac{n \pi}{4 a} \text { for } n=0 \text { to } 3 . \tag{5.48} \label{eq-5-48}
 $$
 
 For $n > 3$, the modes just repeat, because $k \geq \pi / a$.
@@ -537,12 +544,12 @@ A forced oscillation problem in a space translation invariant system.
 :::
 This is the system of [5.1](#eq-5-1), except that one wall has been removed and the end of the spring is constrained by some external agency to move back and forth with a displacement 
 $$
-z \cos \omega_{d} t . \tag{5.47} \label{eq-5-47}
+z \cos \omega_{d} t . \tag{5.49} \label{eq-5-49}
 $$
 
 As usual, in a forced oscillation problem, we first consider the driving term, in this case the fixed displacement of the $N + 1$st block, [5.49](#eq-5-49), to be the real part of a complex exponential driving term, 
 $$
-z e^{-i \omega_{d} t} . \tag{5.48} \label{eq-5-48}
+z e^{-i \omega_{d} t} . \tag{5.50} \label{eq-5-50}
 $$
 
 Then we look for a steady state solution in which the entire system is oscillating with the driving frequency $\omega_{d}$, with the irreducible time dependence, $e^{-i \omega_{d} t}$.
@@ -553,22 +560,22 @@ This situation is different from the free oscillation problem. In a typical free
 
 Solving [5.35](#eq-5-35) gives 
 $$
-k=\frac{1}{a} \cos ^{-1} \frac{2 B-\omega_{d}^{2}}{2 C} . \tag{5.49} \label{eq-5-49}
+k=\frac{1}{a} \cos ^{-1} \frac{2 B-\omega_{d}^{2}}{2 C} . \tag{5.51} \label{eq-5-51}
 $$
 
 We must combine the modes of the infinite system, $e^{\pm i k x}$, to satisfy the boundary conditions at $x = 0$ and $x = (N + 1)a = L$. As for the system [5.1](#eq-5-1), the condition that the system be stationary at $x = 0$ leads to a mode of the form 
 $$
-\psi(x, t)=y \sin k x e^{-i \omega_{d} t} \tag{5.50} \label{eq-5-50}
+\psi(x, t)=y \sin k x e^{-i \omega_{d} t} \tag{5.52} \label{eq-5-52}
 $$
 
 for some amplitude $y$. **But now the condition at** $x = L = (N + 1)a$ **determines not the wave number (that is already fixed by the dispersion relation), but the amplitude** $y$**.** 
 $$
-\psi(L, t)=y \sin k L e^{-i \omega_{d} t}=z e^{-i \omega_{d} t} . \tag{5.51} \label{eq-5-51}
+\psi(L, t)=y \sin k L e^{-i \omega_{d} t}=z e^{-i \omega_{d} t} . \tag{5.53} \label{eq-5-53}
 $$
 
 Thus 
 $$
-y=\frac{z}{\sin k L} . \tag{5.52} \label{eq-5-52}
+y=\frac{z}{\sin k L} . \tag{5.54} \label{eq-5-54}
 $$
 
 Notice that if $\omega_{d}$ is a normal mode frequency of the system [5.1](#eq-5-1) with no damping, then [5.54](#eq-5-54) doesn’t make sense because $\sin kL$ vanishes. That is as it should be. It corresponds to the infinite amplitude produced by a driving force on resonance with a normal frequency of a frictionless system. In the presence of damping, however, as we will discuss in chapter 8, the wave number $k$ is complex because the dispersion relation is complex. We will see later that if $k$ is complex, $\sin kL$ cannot vanish. Even if the damping is very small, of course, we do not get a real infinity in the amplitude as we go to the resonance. Eventually, nonlinear effects take over. Whether it is nonlinearity or the damping that is more important near any given resonance depends on the details of the physical system.[^5-5-5]
@@ -584,12 +591,12 @@ Forced oscillation of a mass on a spring.
 :::
 As another example, we will now discuss again the forced longitudinal oscillations of the simple system of a mass on a spring, shown in [Figure 5.18](#fig-5-18). The physics here is the same as that of the system in [Figure 2.9](#fig-2-9), except that to begin with, we will ignore damping. The block has mass $m$. The spring has spring constant $K$ and equilibrium length $a$. To be specific, imagine that this block sits on a nearly frictionless table, and that you are holding onto the other end of the spring, moving it back and forth along the table, parallel to the direction of the spring, with displacement 
 $$
-d_{0} \cos \omega_{d} t . \tag{5.53} \label{eq-5-53}
+d_{0} \cos \omega_{d} t . \tag{5.55} \label{eq-5-55}
 $$
 
 The question is, how does the block move? We already know how to solve this problem from chapter 2. Now we will do it in a different way, using space translation invariance, local interactions and boundary conditions. It may seem surprising that we can treat this problem using the techniques we have developed to deal with space translation invariant systems, because there is only one block. Nevertheless, that is what we are going to do. Certainly nothing prevents us from extending this system to an infinite system by repeating the block-spring combination. The infinite system then has the dispersion relation of the beaded string (or of the coupled pendulum for $\ell \rightarrow \infty$): 
 $$
-\omega_{d}^{2}=\frac{4 K}{m} \sin ^{2} \frac{k a}{2} . \tag{5.54} \label{eq-5-54}
+\omega_{d}^{2}=\frac{4 K}{m} \sin ^{2} \frac{k a}{2} . \tag{5.56} \label{eq-5-56}
 $$
 
 The relevant part of the infinite system is shown in [Figure 5.19](#fig-5-19). The point is that we can impose boundary conditions on the infinite system, [Figure 5.19](#fig-5-19), that make it equivalent to [Figure 5.18](#fig-5-18).
@@ -603,18 +610,20 @@ Part of the infinite system.
 :::
 We begin by imagining that the displacement is complex, $d_{0} e^{-i \omega_{d} t}$, so that at the end, we will take the real part to recover the real result of [5.55](#eq-5-55). Thus, we take 
 $$
-\psi_{2}(t)=d_{0} e^{-i \omega_{d} t} . \tag{5.55} \label{eq-5-55}
+\psi_{2}(t)=d_{0} e^{-i \omega_{d} t} . \tag{5.57} \label{eq-5-57}
 $$
 
 Then to ensure that there is no force on block 1 from the imaginary spring on the left, we must take 
 $$
-\psi_{0}(t)=\psi_{1}(t) . \tag{5.56} \label{eq-5-56}
+\psi_{0}(t)=\psi_{1}(t) . \tag{5.58} \label{eq-5-58}
 $$
 
 To satisfy [5.58](#eq-5-58), we can argue as in [Figure 5.13](#fig-5-13) that 
 $$
-\psi(x, t)=z(t) \cos k x \tag{5.57} \label{eq-5-57}
+\psi(x, t)=z(t) \cos k x \tag{5.59} \label{eq-5-59}
 $$
+
+where $x$ is defined as shown in [Figure 5.20](#fig-5-20).
 
 :::{figure} ../images/lt-33686-clipboard_eff7f38fda6bb624f275f3b523d7f73c2.png
 :label: fig-5-20
@@ -623,46 +632,45 @@ $$
 
 A better definition of the zero of $x$.
 :::
-where $x$ is defined as shown in [Figure 5.20](#fig-5-20).
 
 Now since the equilibrium position of block 2 is $3 a / 2$, we substitute 
 $$
-\psi_{2}(t)=z(t) \cos \frac{3 k a}{2} \tag{5.58} \label{eq-5-58}
+\psi_{2}(t)=z(t) \cos \frac{3 k a}{2} \tag{5.60} \label{eq-5-60}
 $$
 
 into [5.57](#eq-5-57), to obtain 
 $$
-z(t)=\frac{d_{0}}{\cos \frac{3 k a}{2}} e^{-i \omega_{d} t} . \tag{5.59} \label{eq-5-59}
+z(t)=\frac{d_{0}}{\cos \frac{3 k a}{2}} e^{-i \omega_{d} t} . \tag{5.61} \label{eq-5-61}
 $$
 
 Then the final result is 
 $$
-\psi_{1}(t)=\frac{\cos \frac{k a}{2}}{\cos \frac{3 k a}{2}} d_{0} e^{-i \omega_{d} t} \tag{5.60} \label{eq-5-60}
+\psi_{1}(t)=\frac{\cos \frac{k a}{2}}{\cos \frac{3 k a}{2}} d_{0} e^{-i \omega_{d} t} \tag{5.62} \label{eq-5-62}
 $$
 
 or in real form 
 $$
-\psi_{1}(l)=\frac{\cos \frac{k a}{2}}{\cos \frac{3 k a}{2}} d_{0} \cos \omega_{d} l . \tag{5.61} \label{eq-5-61}
+\psi_{1}(l)=\frac{\cos \frac{k a}{2}}{\cos \frac{3 k a}{2}} d_{0} \cos \omega_{d} l . \tag{5.63} \label{eq-5-63}
 $$
 
 We can now use the dispersion relation. First use trigonometry, 
 $$
-\cos 3 y=\cos ^{3} y-3 \cos y \sin ^{2} y=\cos y\left(1-4 \sin ^{2} y\right) \tag{5.62} \label{eq-5-62}
+\cos 3 y=\cos ^{3} y-3 \cos y \sin ^{2} y=\cos y\left(1-4 \sin ^{2} y\right) \tag{5.64} \label{eq-5-64}
 $$
 
 to write 
 $$
-\psi_{1}(t)=\frac{1}{1-4 \sin ^{2} \frac{k a}{2}} d_{0} \cos \omega_{d} t \tag{5.63} \label{eq-5-63}
+\psi_{1}(t)=\frac{1}{1-4 \sin ^{2} \frac{k a}{2}} d_{0} \cos \omega_{d} t \tag{5.65} \label{eq-5-65}
 $$
 
 or substituting [5.56](#eq-5-56), 
 $$
-\psi_{1}(t)=\frac{\omega_{0}^{2}}{\omega_{0}^{2}-\omega_{d}^{2}} d_{0} \cos \omega_{d} t , \tag{5.64} \label{eq-5-64}
+\psi_{1}(t)=\frac{\omega_{0}^{2}}{\omega_{0}^{2}-\omega_{d}^{2}} d_{0} \cos \omega_{d} t , \tag{5.66} \label{eq-5-66}
 $$
 
 where $\omega_{0}$ is the free oscillation frequency of the system, 
 $$
-\omega_{0}^{2}=\frac{K}{m} . \tag{5.65} \label{eq-5-65}
+\omega_{0}^{2}=\frac{K}{m} . \tag{5.67} \label{eq-5-67}
 $$
 
 This is exactly the same resonance formula that we got in chapter 2.
@@ -680,7 +688,7 @@ A system with two blocks.
 :::
 Here we can go to the same infinite system and argue that the solution is proportional to $\cos kx$ where $x$ is defined as shown in [Figure 5.22](#fig-5-22). Then the same argument leads to the result for the displacements of blocks 1 and 2: 
 $$
-\psi_{1}(t)=\frac{\cos \frac{k a}{2}}{\cos \frac{5 k a}{2}} d_{0} \cos \omega_{d} t, \quad \psi_{2}(t)=\frac{\cos \frac{3 k a}{2}}{\cos \frac{5 k a}{2}} d_{0} \cos \omega_{d} t . \tag{5.66} \label{eq-5-66}
+\psi_{1}(t)=\frac{\cos \frac{k a}{2}}{\cos \frac{5 k a}{2}} d_{0} \cos \omega_{d} t, \quad \psi_{2}(t)=\frac{\cos \frac{3 k a}{2}}{\cos \frac{5 k a}{2}} d_{0} \cos \omega_{d} t . \tag{5.68} \label{eq-5-68}
 $$
 
 You should be able to generalize this to arbitrary numbers of blocks.
@@ -700,7 +708,17 @@ _____________________
 
 We saw in chapter 1 the analogy between the $LC$ circuit in [Figure 1.10](#fig-1-10) and a corresponding system of a mass and springs in [Figure 1.11](#fig-1-11). In this section, we discuss what happens when we put $LC$ circuits together into a space translation invariant system.
 
-For example, consider an infinite space translation invariant circuit, a piece of which is shown in [Figure 5.23](#fig-5-23). One might guess, on the basis of the discussion in chapter 1, that the circuit in [Figure 5.23](#fig-5-23) is analogous to the combination of springs and masses shown in
+For example, consider an infinite space translation invariant circuit, a piece of which is shown in [Figure 5.23](#fig-5-23). One might guess, on the basis of the discussion in chapter 1, that the circuit in [Figure 5.23](#fig-5-23) is analogous to the combination of springs and masses shown in [Figure 5.24](#fig-5-24), with the correspondence between the two systems being: 
+$$
+\begin{aligned}
+m & \leftrightarrow \quad L \\
+K & \leftrightarrow 1 / C \\
+x_{j} & \leftrightarrow \quad Q_{j}
+ \tag{5.69} \label{eq-5-69}
+\end{aligned}
+$$
+
+where $x_{j}$ is the displacement of the $j$th block to the right and $Q_{j}$ is the charge that has been “displaced” through the $j$th inductor from the equilibrium situation with the capacitors uncharged. In fact, this is right, and we could use [5.69](#eq-5-69) to write down the dispersion relation for the circuit in [Figure 5.23](#fig-5-23). However, with our powerful tools of linearity and space translation invariance, we can solve the problem from scratch without too much effort. The strategy will be to write down what we know the solution has to look like, from space translation invariance, and then work backwards to find the dispersion relation.
 
 :::{figure} ../images/lt-33689-clipboard_eb8b66dbf5e19014aaf968e4ca73bfe2b.png
 :label: fig-5-23
@@ -709,17 +727,6 @@ For example, consider an infinite space translation invariant circuit, a piece o
 
 An infinite system of coupled $LC$ circuits.
 :::
-[Figure 5.24](#fig-5-24), with the correspondence between the two systems being: 
-$$
-\begin{aligned}
-m & \leftrightarrow \quad L \\
-K & \leftrightarrow 1 / C \\
-x_{j} & \leftrightarrow \quad Q_{j}
- \tag{5.67} \label{eq-5-67}
-\end{aligned}
-$$
-
-where $x_{j}$ is the displacement of the $j$th block to the right and $Q_{j}$ is the charge that has been “displaced” through the $j$th inductor from the equilibrium situation with the capacitors uncharged. In fact, this is right, and we could use [5.69](#eq-5-69) to write down the dispersion relation for the circuit in [Figure 5.23](#fig-5-23). However, with our powerful tools of linearity and space translation invariance, we can solve the problem from scratch without too much effort. The strategy will be to write down what we know the solution has to look like, from space translation invariance, and then work backwards to find the dispersion relation.
 
 :::{figure} ../images/lt-33690-clipboard_e4e343c6c9829c7620ba1d57e3952fb24.png
 :label: fig-5-24
@@ -739,32 +746,32 @@ A labeling for the infinite system of coupled $LC$ circuits.
 :::
 In particular, let us label the inductors and capacitors as shown in [Figure 5.25](#fig-5-25). Then the charge displaced through the $j$th inductor in the mode with angular wave number, $k$, is 
 $$
-Q_{j}(t)=q e^{i j k a} e^{-i \omega t} \tag{5.68} \label{eq-5-68}
+Q_{j}(t)=q e^{i j k a} e^{-i \omega t} \tag{5.70} \label{eq-5-70}
 $$
 
 for some constant charge, $q$. Note that we could just as well take the time dependence to be $\cos \omega t$, $\sin \omega t$, or $e^{i \omega t}$. It does not matter for the argument below. What matters is that when we differentiate $Q_{j}(t)$ twice with respect to time, we get $-\omega^{2} Q_{j}(t)$. The current through the $j$th inductor is 
 $$
-I_{j}=\frac{d}{d t} Q_{j}(t)=-i \omega q e^{i j k a} e^{-i \omega t} . \tag{5.69} \label{eq-5-69}
+I_{j}=\frac{d}{d t} Q_{j}(t)=-i \omega q e^{i j k a} e^{-i \omega t} . \tag{5.71} \label{eq-5-71}
 $$
 
 The charge on the $j$th capacitor, which we will call $q_{j}$, is also proportional to $e^{i j k a} e^{-i \omega t}$, but in fact, we can also compute it directly. The charge, $q_{j}$, is just 
 $$
-q_{j}=Q_{j}-Q_{j+1} \tag{5.70} \label{eq-5-70}
+q_{j}=Q_{j}-Q_{j+1} \tag{5.72} \label{eq-5-72}
 $$
 
 because the charge displaced through the $j$th inductor must either flow onto the $j$th capacitor or be displaced through the $j + 1$st inductor, so that $Q_{j}=q_{j}+Q_{j+1}$. Now we can compute the voltage, $V_{j}$, of each capacitor, 
 $$
-V_{j}=\frac{1}{C}\left(Q_{j}-Q_{j+1}\right)=\frac{q}{C}\left(1-e^{i k a}\right) e^{i j k a} e^{-i \omega t} , \tag{5.71} \label{eq-5-71}
+V_{j}=\frac{1}{C}\left(Q_{j}-Q_{j+1}\right)=\frac{q}{C}\left(1-e^{i k a}\right) e^{i j k a} e^{-i \omega t} , \tag{5.73} \label{eq-5-73}
 $$
 
 and then compute the voltage drop across the inductors, 
 $$
-L \frac{d I_{j}}{d t}=V_{j-1}-V_{j} , \tag{5.72} \label{eq-5-72}
+L \frac{d I_{j}}{d t}=V_{j-1}-V_{j} , \tag{5.74} \label{eq-5-74}
 $$
 
 inserting [5.71](#eq-5-71) and [5.73](#eq-5-73) into [5.74](#eq-5-74), and dividing both sides by the common factor $-q L e^{i j k a} e^{-i \omega t}$, we get the dispersion relation, 
 $$
-\omega^{2}=-\frac{1}{L C}\left(1-e^{i k a}\right)\left(e^{-i k a}-1\right)=\frac{4}{L C} \sin ^{2} \frac{k a}{2} . \tag{5.73} \label{eq-5-73}
+\omega^{2}=-\frac{1}{L C}\left(1-e^{i k a}\right)\left(e^{-i k a}-1\right)=\frac{4}{L C} \sin ^{2} \frac{k a}{2} . \tag{5.75} \label{eq-5-75}
 $$
 
 This corresponds to [5.37](#eq-5-37) with $B = 1 / LC$. This is just what we expect from [5.69](#eq-5-69). We will call [5.75](#eq-5-75) **the dispersion relation for coupled** $LC$ **circuits.**
@@ -789,15 +796,17 @@ A mechanical system analogous to [Figure 5.26](#fig-5-26).
 :::
 We already know that this is true for the middle. It remains only to understand the boundary conditions at the ends. If we label the inductors as shown in [Figure 5.28](#fig-5-28), then we can imagine that this system is part of the infinite system shown in [Figure 5.23](#fig-5-23), with the charges constrained to satisfy 
 $$
-Q_{0}=Q_{4}=0 . \tag{5.74} \label{eq-5-74}
+Q_{0}=Q_{4}=0 . \tag{5.76} \label{eq-5-76}
 $$
 
 This must be right. No charge can be displaced through inductors 0 and 4, because in [Figure 5.26](#fig-5-26), they do not exist. This is just what we expect from the analogy to the system in [5.27](#eq-5-27), where the displacement of the 0 and 4 blocks must vanish, because they are taking the place of the fixed walls.
 
 Now we can immediately write down the solution for the normal modes, in analogy with [5.21](#eq-5-21) and [5.22](#eq-5-22), 
 $$
-Q_{j} \propto \sin \frac{j n}{4} \tag{5.75} \label{eq-5-75}
+Q_{j} \propto \sin \frac{j n}{4} \tag{5.77} \label{eq-5-77}
 $$
+
+for $n$ = 1 to 3.
 
 :::{figure} ../images/lt-33694-clipboard_e847f73fdbfa8ead5ffe0f9fd785ade93.png
 :label: fig-5-28
@@ -806,7 +815,6 @@ $$
 
 A labeling of the inductors in [Figure 5.26](#fig-5-26).
 :::
-for $n$ = 1 to 3.
 
 ### Forced Oscillation Problem for Coupled $LC$ Circuits
 
@@ -819,19 +827,24 @@ A forced oscillation with three inductors.
 :::
 One more somewhat more practical example may be instructive. Consider the circuit shown in [Figure 5.29](#fig-5-29). The ![AC voltage source symbol](../images/lt-33696-clipboard_e2831b32e1f4ea50449b64252e54aac2d.png) in [Figure 5.29](#fig-5-29) stands for a source of harmonically varying voltage. We will assume that the voltage at this point in the circuit is fixed by the source, ![AC voltage source symbol](../images/lt-33696-clipboard_e2831b32e1f4ea50449b64252e54aac2d.png), to be 
 $$
-V \cos \omega t . \tag{5.76} \label{eq-5-76}
+V \cos \omega t . \tag{5.78} \label{eq-5-78}
 $$
 
 We would like to find the voltages at the other nodes of the system, as shown in [Figure 5.30](#fig-5-30), with 
 $$
-V_{3}-V \cos \omega t . \tag{5.77} \label{eq-5-77}
+V_{3}-V \cos \omega t . \tag{5.79} \label{eq-5-79}
 $$
 
 We could solve this problem using the displaced charges, however, it is a little easier to use the fact that **all** the physical quantities in the infinite system in [Figure 5.23](#fig-5-23) are proportional to $e^{i k x}$ in a mode with angular wave number $k$. Because this is a forced oscillation problem (and because, as usual, we are ignoring possible free oscillations of the system and looking for the steady state solution), $k$ is determined from $\omega$, by the dispersion relation for the infinite system of coupled $LC$ circuits, [5.75](#eq-5-75).
 
 The other thing we need is that 
 $$
-V_{0}=0 , \tag{5.78} \label{eq-5-78}
+V_{0}=0 , \tag{5.80} \label{eq-5-80}
+$$
+
+because the circuit is shorted out at the end. Thus we must combine the two modes of the infinite system, $e^{\pm i k x}$, into $\sin kx$, and the solution has the form 
+$$
+V_{j} \propto \sin j k a . \tag{5.81} \label{eq-5-81}
 $$
 
 :::{figure} ../images/lt-33697-clipboard_e037ed30072030bba6450f537d480ab6c.png
@@ -841,14 +854,10 @@ $$
 
 The voltages in the system of [Figure 5.29](#fig-5-29).
 :::
-because the circuit is shorted out at the end. Thus we must combine the two modes of the infinite system, $e^{\pm i k x}$, into $\sin kx$, and the solution has the form 
-$$
-V_{j} \propto \sin j k a . \tag{5.79} \label{eq-5-79}
-$$
 
 We can satisfy the boundary condition at the other end by taking 
 $$
-V_{j}=\frac{V}{\sin 3 k a} \sin j k a \cos \omega t . \tag{5.80} \label{eq-5-80}
+V_{j}=\frac{V}{\sin 3 k a} \sin j k a \cos \omega t . \tag{5.82} \label{eq-5-82}
 $$
 
 This is the solution.

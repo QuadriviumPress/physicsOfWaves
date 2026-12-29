@@ -237,7 +237,7 @@ B_{11} & \cdots & B_{1 \ell} & \cdots & B_{1 L} \\
 B_{k 1} & \cdots & B_{k \ell} & \cdots & B_{k L} \\
 \vdots & \ddots & \vdots & \ddots & \vdots \\
 B_{M 1} & \cdots & B_{M \ell} & \cdots & B_{M L}
-\end{array}\right) \tag{3.24} \label{eq-3-24}
+\end{array}\right)
 $$
 
 $$
@@ -247,7 +247,7 @@ C_{11} & \cdots & C_{1 \ell} & \cdots & C_{1 L} \\
 C_{j 1} & \cdots & C_{j \ell} & \cdots & C_{j L} \\
 \vdots & \ddots & \vdots & \ddots & \vdots \\
 C_{N 1} & \cdots & C_{N \ell} & \cdots & C_{N L}
-\end{array}\right) . \tag{3.25} \label{eq-3-25}
+\end{array}\right) . \tag{3.24} \label{eq-3-24}
 $$
 
 For example, 
@@ -263,7 +263,7 @@ $$
 2 & 3 & 13 \\
 0 & 1 & 3 \\
 2 & -1 & 1
-\end{array}\right) . \tag{3.26} \label{eq-3-26}
+\end{array}\right) . \tag{3.25} \label{eq-3-25}
 $$
 
 It is easy to check that the matrix product defined in this way is associative, $(AB)C = A(BC)$. However, in general, it is not commutative, $A B \neq B A$. In fact, if the matrices are not square, the product in the opposite order may not even make any sense! The matrix product $AB$ only makes sense if the number of columns of $A$ is the same as the number of rows of $B$. Beware!
@@ -274,7 +274,7 @@ I=\left(\begin{array}{lll}
 1 & 0 & 0 \\
 0 & 1 & 0 \\
 0 & 0 & 1
-\end{array}\right) . \tag{3.27} \label{eq-3-27}
+\end{array}\right) . \tag{3.26} \label{eq-3-26}
 $$
 
 The $N \times N$ identity matrix satisfies 
@@ -283,7 +283,7 @@ $$
 I A=A I=A &\text{ for any } N \times N \text{ matrix } A \\
 I B=B &\text{ for any } N \times M \text{ matrix } B \text{ ; } \\
 C I=C &\text{ for any } M \times N \text{ matrix } C \text{ . }
- \tag{3.28} \label{eq-3-28}
+ \tag{3.27} \label{eq-3-27}
 \end{aligned}
 $$
 
@@ -293,22 +293,22 @@ We will be primarily concerned with “square” (that is $N \times N$) matrices
 
 An $N$ dimensional column vector can be regarded as an $N \times 1$ matrix. We will call this object an “$N$-vector.” It should not be confused with a coordinate vector in three-dimensional space. Likewise, we can think of an $N$ dimensional row vector as a $1 \times N$ matrix. Matrix multiplication can also describe the product of a matrix with a vector to give a vector. The particularly important case that we will need in order to analyze wave phenomena involves square matrices. Consider an $N \times N$ matrix $A$ multiplying an $N$-vector, $X$, to give another $N$-vector, $F$. The square matrix $A$ has $N^{2}$ matrix elements, $A_{jk}$ for $j$ and $k = 1$ to $N$. The vectors $X$ and $F$ each have $N$ matrix elements, just their components $X_{j}$ and $F_{j}$ for $j = 1$ to $N$. Then the matrix equation: 
 $$
-A X-F \tag{3.29} \label{eq-3-29}
+A X-F \tag{3.28} \label{eq-3-28}
 $$
 
 actually stands for $N$ equations: 
 $$
-\sum_{k=1}^{N} A_{j k} \cdot X_{k}=F_{j} \tag{3.30} \label{eq-3-30}
+\sum_{k=1}^{N} A_{j k} \cdot X_{k}=F_{j} \tag{3.29} \label{eq-3-29}
 $$
 
 for $j=1$ to $N$. In other words, these are $N$ simultaneous linear equations for the $N$ $X_{j}$’s. You all know, from your studies of algebra how to solve for the $X_{j}$’s in terms of the $F_{j}$’s and the $A_{jk}$’s but it is very useful to do it in matrix notation. Sometimes, we can find the “inverse” of the matrix $A$, $A^{-1}$, which has the property 
 $$
-A A^{-1}=A^{-1} A=I , \tag{3.31} \label{eq-3-31}
+A A^{-1}=A^{-1} A=I , \tag{3.30} \label{eq-3-30}
 $$
 
 where $I$ is the identity matrix discussed in [3.26](#eq-3-26) and [3.27](#eq-3-27). If we can find such a matrix, then the $N$ simultaneous linear equations, [3.29](#eq-3-29), have a unique solution that we can write in a very compact form. Multiply both sides of [3.29](#eq-3-29) by $A^{-1}$. On the left-hand side, we can use [3.30](#eq-3-30) and [3.27](#eq-3-27) to get rid of the $A^{-1}A$ and write the solution as follows: 
 $$
-X=A^{-1} F . \tag{3.32} \label{eq-3-32}
+X=A^{-1} F . \tag{3.31} \label{eq-3-31}
 $$
 
 ### Inverse and Determinant
@@ -327,7 +327,7 @@ We can compute $A^{-1}$ in terms of the “determinant” of $A$. The determinan
 
 Thus the determinant of a $2 \times 2$ matrix, $A$ is 
 $$
-\operatorname{det} A=A_{11} A_{22}-A_{12} A_{21} . \tag{3.33} \label{eq-3-33}
+\operatorname{det} A=A_{11} A_{22}-A_{12} A_{21} . \tag{3.32} \label{eq-3-32}
 $$
 
 The determinant of a $3 \times 3$ matrix, $A$ is 
@@ -335,7 +335,7 @@ $$
 \begin{gathered}
 \operatorname{det} A=A_{11} A_{22} A_{33}+A_{12} A_{23} A_{31}+A_{13} A_{21} A_{32} \\
 -A_{11} A_{23} A_{32}-A_{13} A_{22} A_{31}-A_{12} A_{21} A_{33} .
- \tag{3.34} \label{eq-3-34}
+ \tag{3.33} \label{eq-3-33}
 \end{gathered}
 $$
 
@@ -343,12 +343,12 @@ Unless you are very unlucky, you will never have to compute the determinant of a
 
 If $\operatorname{det} A=0$, the matrix has no inverse. It is not “invertible.” In this case, the simultaneous linear equations have either no solution at all, or an infinite number of solutions. If $\operatorname{det} A \neq 0$, the inverse matrix exists and is uniquely given by 
 $$
-A^{-1}=\frac{\tilde{A}}{\operatorname{det} A} \tag{3.35} \label{eq-3-35}
+A^{-1}=\frac{\tilde{A}}{\operatorname{det} A} \tag{3.34} \label{eq-3-34}
 $$
 
 where $\tilde{A}$ is the **cofactor** matrix defined by its matrix elements as follows: 
 $$
-(\tilde{A})_{j k}=\operatorname{det} A(j k) \tag{3.36} \label{eq-3-36}
+(\tilde{A})_{j k}=\operatorname{det} A(j k) \tag{3.35} \label{eq-3-35}
 $$
 
 with 
@@ -358,7 +358,6 @@ $$
 &A(j k)_{l m}=0 \text { if } m=j \text { and } l \neq k \\
 &A(j k)_{l m}=0 \text { if } m \neq j \text { and } l=k \\
 &A(j k)_{l m}=A_{l m} \text { if } m \neq j \text { and } l \neq k
- \tag{3.37} \label{eq-3-37}
 \end{aligned}
 $$
 
@@ -370,7 +369,7 @@ A_{11} & \cdots & A_{1 j} & \cdots & A_{1 N} \\
 \hline A_{k 1} & \cdots & A_{k j} & \cdots & A_{k N} \\
 \hline \vdots & \ddots & \vdots & \ddots & \vdots \\
 A_{N 1} & \cdots & A_{N j} & \cdots & A_{N N}
-\end{array}\right) , \tag{3.38} \label{eq-3-38}
+\end{array}\right) , \tag{3.36} \label{eq-3-36}
 $$
 
 $$
@@ -380,7 +379,7 @@ A_{11} & \cdots & 0 & \cdots & A_{1 N} \\
 \hline 0 & \cdots & 1 & \cdots & 0 \\
 \hline \vdots & \ddots & \vdots & \ddots & \vdots \\
 A_{N 1} & \cdots & 0 & \cdots & A_{N N}
-\end{array}\right) . \tag{3.39} \label{eq-3-39}
+\end{array}\right) . \tag{3.37} \label{eq-3-37}
 $$
 
 Note the sneaky interchange of $j \leftrightarrow k$ in this definition, compared to [3.23](#eq-3-23).
@@ -390,7 +389,7 @@ $$
 A=\left(\begin{array}{ll}
 4 & 3 \\
 5 & 2
-\end{array}\right) \tag{3.40} \label{eq-3-40}
+\end{array}\right) \tag{3.38} \label{eq-3-38}
 $$
 
 then 
@@ -410,7 +409,7 @@ $$
 4 & 0 \\
 0 & 1
 \end{array}\right) .
- \tag{3.41} \label{eq-3-41}
+ \tag{3.39} \label{eq-3-39}
 \end{aligned}
 $$
 
@@ -419,7 +418,7 @@ $$
 \bar{A}=\left(\begin{array}{cc}
 2 & -3 \\
 -5 & 4
-\end{array}\right) \tag{3.42} \label{eq-3-42}
+\end{array}\right) \tag{3.40} \label{eq-3-40}
 $$
 
 and since $\operatorname{det} A=4 \cdot 2-5 \cdot 3=-7$, 
@@ -427,7 +426,7 @@ $$
 A^{-1}=\left(\begin{array}{cc}
 -2 / 7 & 3 / 7 \\
 5 / 7 & -4 / 7
-\end{array}\right) . \tag{3.43} \label{eq-3-43}
+\end{array}\right) . \tag{3.41} \label{eq-3-41}
 $$
 
 $A^{-1}$ satisfies $A A^{-1}=A^{-1} A=I$ where $I$ is the identity matrix: 
@@ -435,12 +434,12 @@ $$
 I=\left(\begin{array}{ll}
 1 & 0 \\
 0 & 1
-\end{array}\right) . \tag{3.44} \label{eq-3-44}
+\end{array}\right) . \tag{3.42} \label{eq-3-42}
 $$
 
 In terms of the submatrices, $A(jk)$, we can define the determinant inductively, as promised above. In fact, the reason that [3.30](#eq-3-30) works is that the determinant can be written as 
 $$
-\operatorname{det} A=\sum_{k=1}^{N} A_{1 k} \operatorname{det} A(k 1) . \tag{3.45} \label{eq-3-45}
+\operatorname{det} A=\sum_{k=1}^{N} A_{1 k} \operatorname{det} A(k 1) . \tag{3.43} \label{eq-3-43}
 $$
 
 Actually this is true for any row, not just $j = 1$. The relation, [3.30](#eq-3-30) can be rewritten as 
@@ -448,7 +447,7 @@ $$
 \sum_{k=1}^{N} A_{j k} \operatorname{det} A\left(k j^{\prime}\right)=\left\{\begin{array}{c}
 \operatorname{det} A \text { for } j=j^{\prime} \\
 0 \text { for } j \neq j^{\prime}
-\end{array}\right. \tag{3.46} \label{eq-3-46}
+\end{array}\right. \tag{3.44} \label{eq-3-44}
 $$
 
 The determinants of the submatrices, $\operatorname{det} A(k \mathrm{l})$, in [3.43](#eq-3-43) can, in turn, be computed by the same procedure. The result is a definition of the determinant that refers to itself. However, eventually, the process terminates because the matrices keep getting smaller and the determinant can always be computed in this way. The only problem with this procedure is that it is very tedious for a large matrix. For an $n \times n$ matrix, you end up computing $n!$ terms and adding them up. For large $n$, this is impractical. One of the nice features of the techniques that we will discuss in the coming chapters is that we will be able to avoid such calculations.
@@ -459,26 +458,26 @@ Suppose that $A$ and $B$ are $N \times N$ matrices and $v$ is an $N$-vector.
 
 1. If you know the inverses of $A$ and $B$, you can find the inverse of the product, $AB$, by multiplying the inverses in the reverse order: 
 $$
-(A B)^{-1}=B^{-1} A^{-1} . \tag{3.47} \label{eq-3-47}
+(A B)^{-1}=B^{-1} A^{-1} . \tag{3.45} \label{eq-3-45}
 $$
 
 2. The determinant of the product, $AB$, is the product of the determinants: 
 $$
-\operatorname{det}(A B)=\operatorname{det} A \operatorname{det} B , \tag{3.48} \label{eq-3-48}
+\operatorname{det}(A B)=\operatorname{det} A \operatorname{det} B , \tag{3.46} \label{eq-3-46}
 $$
 
     thus if $\operatorname{det}(A B)-0$, then either $A$ or $B$ has vanishing determinant.
 
 3. A matrix multiplying a nonzero vector can give zero only if the determinant of the matrix vanishes: 
 $$
-A v=0 \Rightarrow \operatorname{det} A=0 \text { or } v=0 \tag{3.49} \label{eq-3-49}
+A v=0 \Rightarrow \operatorname{det} A=0 \text { or } v=0 \tag{3.47} \label{eq-3-47}
 $$
 
     This is the statement, in matrix language, that $N$ homogeneous linear equations in $N$ unknowns can have a nontrivial solution, $v \neq 0$, only if the determinant of the coefficients vanishes.
 
 4. Similarly, if $\operatorname{det} A=0$, there exists a nonzero vector, $v$, that is annihilated by $A$: 
 $$
-\operatorname{det} A=0 \Rightarrow \exists v \neq 0 \text { such that } A v=0 . \tag{3.50} \label{eq-3-50}
+\operatorname{det} A=0 \Rightarrow \exists v \neq 0 \text { such that } A v=0 . \tag{3.48} \label{eq-3-48}
 $$
 
     This is the statement, in matrix language, that $N$ homogeneous linear equations in $N$ unknowns **actually do** have a nontrivial solution, $v \neq 0$, if the determinant of the coefficients vanishes.
@@ -491,7 +490,7 @@ A=\left(\begin{array}{cccc}
     \vdots & \vdots & \ddots & \vdots \\
     \vdots & \vdots & \ddots & \vdots \\
     A_{N 1} & A_{N 2} & \cdots & A_{N M}
-    \end{array}\right) \tag{3.51} \label{eq-3-51}
+    \end{array}\right) \tag{3.49} \label{eq-3-49}
 $$
 
     then 
@@ -501,7 +500,7 @@ A^{T}=\left(\begin{array}{ccccc}
     A_{12} & A_{22} & \cdots & \cdots & A_{N 2} \\
     \vdots & \vdots & \ddots & \ddots & \vdots \\
     A_{1 M} & A_{2 M} & \cdots & \cdots & A_{N M}
-    \end{array}\right) . \tag{3.52} \label{eq-3-52}
+    \end{array}\right) . \tag{3.50} \label{eq-3-50}
 $$
 
     Note that if $N \neq M$, the shape of the matrix is changed by transposition. Only for square matrices does the transpose give you back a matrix of the same kind. A square matrix that is equal to its transpose is called a “symmetric” matrix.
@@ -510,7 +509,7 @@ $$
 
 We will make extensive use of the concept of an “eigenvalue equation.” For an $N \times N$ matrix, $R$, the eigenvalue equation has the form: 
 $$
-R c=h c, \tag{3.53} \label{eq-3-53}
+R c=h c, \tag{3.51} \label{eq-3-51}
 $$
 
 where $c$ is a **nonzero** $N$-vector,[^3-2-1] and $h$ is a number. The idea is to find both the number, $h$, which is called the eigenvalue, and the vector, $c$, which is called the eigenvector. This is the problem we discussed in chapter 1 in [1.78](#eq-1-78) in connection with time translation invariance, but now written in matrix form.
@@ -520,7 +519,7 @@ $$
 R=\left(\begin{array}{ll}
 2 & 0 \\
 0 & 1
-\end{array}\right) . \tag{3.54} \label{eq-3-54}
+\end{array}\right) . \tag{3.52} \label{eq-3-52}
 $$
 
 Then the eigenvalues are just the diagonal elements, 2 and 1, and the eigenvectors are vectors in the coordinate directions, 
@@ -537,7 +536,7 @@ R\left(\begin{array}{l}
 \end{array}\right)=1\left(\begin{array}{l}
 0 \\
 1
-\end{array}\right) . \tag{3.55} \label{eq-3-55}
+\end{array}\right) . \tag{3.53} \label{eq-3-53}
 $$
 
 A less obvious example is 
@@ -545,7 +544,7 @@ $$
 R=\left(\begin{array}{ll}
 2 & 1 \\
 1 & 2
-\end{array}\right) . \tag{3.56} \label{eq-3-56}
+\end{array}\right) . \tag{3.54} \label{eq-3-54}
 $$
 
 This time the eigenvalues are 3 and 1, and the eigenvectors are as shown below: 
@@ -562,17 +561,17 @@ R\left(\begin{array}{l}
 \end{array}\right)=1\left(\begin{array}{c}
 1 \\
 -1
-\end{array}\right) . \tag{3.57} \label{eq-3-57}
+\end{array}\right) . \tag{3.55} \label{eq-3-55}
 $$
 
 It may seem odd that in the eigenvalue equation, both the eigenvalue **and** the eigenvector are unknowns. The reason that it works is that for most values of $h$, the equation, [3.51](#eq-3-51), has no solution. To see this, we write [3.51](#eq-3-51) as a set of homogeneous linear equations for the components of the eigenvector, $c$, 
 $$
-(R-h I) c=0 . \tag{3.58} \label{eq-3-58}
+(R-h I) c=0 . \tag{3.56} \label{eq-3-56}
 $$
 
 The set of equations, [3.56](#eq-3-56), has nonzero solutions for $c$ only if the determinant of the coefficient matrix, $R-h I$, vanishes. But this will happen only for $N$ values of $h$, because the condition 
 $$
-\operatorname{det}(R-h I)=0 \tag{3.59} \label{eq-3-59}
+\operatorname{det}(R-h I)=0 \tag{3.57} \label{eq-3-57}
 $$
 
 is an $N$th order equation for $h$. For each $h$ that solves [3.57](#eq-3-57), we can find a solution for $c$.[^3-2-2] We will give some examples of this procedure below.
@@ -586,7 +585,7 @@ x_{1} \\
 x_{2} \\
 \vdots \\
 x_{n}
-\end{array}\right) . \tag{3.60} \label{eq-3-60}
+\end{array}\right) . \tag{3.58} \label{eq-3-58}
 $$
 
 Define the “$K$ matrix”, an $n \times n$ matrix that has the coefficient $K_{jk}$ in its $j$th row and $k$th column: 
@@ -596,7 +595,7 @@ K_{11} & K_{12} & \cdots & K_{1 n} \\
 K_{21} & K_{22} & \cdots & K_{2 n} \\
 \vdots & \vdots & \ddots & \vdots \\
 K_{n 1} & K_{n 2} & \cdots & K_{n n}
-\end{array}\right) . \tag{3.117} \label{eq-3-117}
+\end{array}\right) . \tag{3.59} \label{eq-3-59}
 $$
 
 $K_{jk}$ is said to be the “$jk$ matrix element” of the $K$ matrix. Because of equation [3.19](#eq-3-19), the matrix $K$ is symmetric, $K = K^{T}$.
@@ -608,19 +607,19 @@ m_{1} & 0 & \cdots & 0 \\
 0 & m_{2} & \cdots & 0 \\
 \vdots & \vdots & \ddots & \vdots \\
 0 & 0 & \cdots & m_{n}
-\end{array}\right) . \tag{3.61} \label{eq-3-61}
+\end{array}\right) . \tag{3.60} \label{eq-3-60}
 $$
 
 $M$ is called the “mass matrix.”
 
 Using these definitions, we can rewrite [3.14](#eq-3-14) in matrix notation as follows: 
 $$
-M \frac{d^{2} X}{d t^{2}}=-K X . \tag{3.62} \label{eq-3-62}
+M \frac{d^{2} X}{d t^{2}}=-K X . \tag{3.61} \label{eq-3-61}
 $$
 
 There is nothing very fancy going on here. We have just used the matrix notation to get rid of the summation sign in [3.14](#eq-3-14). The sum is now implicit in the matrix multiplication in [3.61](#eq-3-61). This is useful because we can now use the properties of matrices and matrix multiplication discussed above to manipulate [3.61](#eq-3-61). For example, we can simplify [3.61](#eq-3-61) a bit by multiplying on the left by $M^{-1}$ to get 
 $$
-\frac{d^{2} X}{d t^{2}}=-M^{-1} K X . \tag{3.63} \label{eq-3-63}
+\frac{d^{2} X}{d t^{2}}=-M^{-1} K X . \tag{3.62} \label{eq-3-62}
 $$
 
 _____________________
@@ -633,41 +632,41 @@ _____________________
 
 If there is only one degree of freedom, then both $X$ and $M^{-1}$ are just numbers and the solutions to the equation of motion, [3.62](#eq-3-62), have the form of a constant amplitude times an exponential factor. In fact, we saw that this form is related to a very general fact about the physics – time translation invariance, [1.33](#eq-1-33). The arguments of chapter 1, [1.71](#eq-1-71)-[1.85](#eq-1-85), did not depend on the number of degrees of freedom. Thus they show that here again, we can find irreducible solutions, that go into themselves up to an overall constant when the clocks are reset. As in chapter 1, the first step is to allow the solutions to be complex. That is, we replace [3.62](#eq-3-62) by 
 $$
-\frac{d^{2} Z}{d t^{2}}=-M^{-1} K Z , \tag{3.64} \label{eq-3-64}
+\frac{d^{2} Z}{d t^{2}}=-M^{-1} K Z , \tag{3.63} \label{eq-3-63}
 $$
 
 where $Z$ is a complex $n$ vector with components, $z_{j}$. The real parts of the components of $Z$ are the components of a real solution satisfying [3.62](#eq-3-62), 
 $$
-x_{j}=\operatorname{Re} z_{j} . \tag{3.65} \label{eq-3-65}
+x_{j}=\operatorname{Re} z_{j} . \tag{3.64} \label{eq-3-64}
 $$
 
 We will say that the real vector, $X$, is the real part of the complex vector, $Z$, 
 $$
-X=\operatorname{Re} Z , \tag{3.66} \label{eq-3-66}
+X=\operatorname{Re} Z , \tag{3.65} \label{eq-3-65}
 $$
 
 if [3.64](#eq-3-64) is satisfied.
 
 Just as in chapter 1, we know that we can find irreducible solutions that have the same form up to an overall constant when the clocks are reset. We know from [1.85](#eq-1-85) that these have the form 
 $$
-Z(t)=A e^{-i \omega t} \tag{3.67} \label{eq-3-67}
+Z(t)=A e^{-i \omega t} \tag{3.66} \label{eq-3-66}
 $$
 
 where $A$ is some constant $n$-vector and the angular frequency, $\omega$, is still just a number. Now if $t \rightarrow t + a$, 
 $$
-Z(t) \rightarrow Z(t+a)=e^{-i \omega a} Z(t) . \tag{3.68} \label{eq-3-68}
+Z(t) \rightarrow Z(t+a)=e^{-i \omega a} Z(t) . \tag{3.67} \label{eq-3-67}
 $$
 
 While the irreducible form, [3.66](#eq-3-66), comes just from time translation invariance, we must still look at the equations of motion to determine the vector, $A$ and the angular frequency, $\omega$. Inserting [3.66](#eq-3-66) into [3.63](#eq-3-63), doing the differentiation and canceling the exponential factors from both sides, we find that [3.66](#eq-3-66) is a solution if
 $$
-\omega^{2} A=M^{-1} K A . \tag{3.69} \label{eq-3-69}
+\omega^{2} A=M^{-1} K A . \tag{3.68} \label{eq-3-68}
 $$
 
 This matrix equation is an eigenvalue equation of the form that we discussed in [3.51](#eq-3-51)-[3.57](#eq-3-57). $\omega^{2}$ is the eigenvalue of the matrix $M^{-1}K$ and $A$ is the corresponding eigenvector. Let us see what it means physically.
 
 The real part of the column vector $Z$ specifies the displacement of each of the degrees of freedom of the system. The eigenvalue equation, [3.68](#eq-3-68), does not involve any complex numbers (because we have not put in any damping). Therefore (as we will see explicitly below), we can choose the solutions so that all the components of $A$ are real. Then the real part of the complex solutions we seek in [3.66](#eq-3-66) is 
 $$
-X(t)=A \cos \omega t , \tag{3.70} \label{eq-3-70}
+X(t)=A \cos \omega t , \tag{3.69} \label{eq-3-69}
 $$
 
 or in terms of the components of $A$, 
@@ -676,11 +675,11 @@ A=\left(\begin{array}{c}
 a_{1} \\
 a_{2} \\
 \vdots
-\end{array}\right) . \tag{3.71} \label{eq-3-71}
+\end{array}\right) . \tag{3.70} \label{eq-3-70}
 $$
 
 $$
-x_{1}(t)=a_{1} \cos \omega t, \quad x_{2}(t)=a_{2} \cos \omega t, \quad \text { etc. } \tag{3.72} \label{eq-3-72}
+x_{1}(t)=a_{1} \cos \omega t, \quad x_{2}(t)=a_{2} \cos \omega t, \quad \text { etc. } \tag{3.71} \label{eq-3-71}
 $$
 
 Not only does everything move with the same frequency, but the **ratios** of displacements of the individual degrees of freedom are fixed. Everything oscillates in phase. The only difference between the motion of the different degrees of freedom is their different amplitudes from the different components of $A$.
@@ -691,12 +690,12 @@ If such a solution is to satisfy the equations of motion, then the acceleration 
 
 We have already discussed the mathematical structure of the eigenvalue equation in [3.51](#eq-3-51)-[3.57](#eq-3-57). We will do it again, for emphasis, in the case of physical interest, [3.68](#eq-3-68). It should be clear that not every value of $A$ and $\omega^{2}$ gives a solution of [3.68](#eq-3-68). We will solve for the allowed values by first finding the possible values of $\omega^{2}$ and then finding the corresponding values of $A$. To find the eigenvalues, note that [3.68](#eq-3-68) can be rewritten as 
 $$
-\left[M^{-1} K-\omega^{2} I\right] A=0 , \tag{3.73} \label{eq-3-73}
+\left[M^{-1} K-\omega^{2} I\right] A=0 , \tag{3.72} \label{eq-3-72}
 $$
 
 where $I$ is the $n \times n$ identity matrix. [3.72](#eq-3-72) is just a compact way of representing $n$ homogeneous linear equations in the $n$ components of $A$ where the coefficients depend on $\omega^{2}$. We saw in [3.47](#eq-3-47) and [3.48](#eq-3-48) that for systems of $n$ homogeneous linear equations in $n$ unknowns, a nonzero solution exists if and only if the determinant of the coefficient matrix vanishes. The reason is that if the determinant were nonzero, then the matrix, $M^{-1}K − \omega^{2}I$, would have an inverse, and we could use [3.31](#eq-3-31) to conclude that the only solution for the vector, $A$, is $A = 0$. Thus to have a nonzero amplitude, $A$, we must have 
 $$
-\operatorname{det}\left[M^{-1} K-\omega^{2} I\right]=0 . \tag{3.74} \label{eq-3-74}
+\operatorname{det}\left[M^{-1} K-\omega^{2} I\right]=0 . \tag{3.73} \label{eq-3-73}
 $$
 
 [3.73](#eq-3-73) is a polynomial equation for $\omega^{2}$. It is an equation of degree $n$ in $\omega^{2}$, because the term in the determinant from the product of all the diagonal elements of the matrix contains a piece that goes as $\left[\omega^{2}\right]^{n}$. All the coefficients in the polynomial are real. Physically, we expect all the solutions for $\omega^{2}$ to be real and positive whenever the system is in stable equilibrium because we expect such systems to oscillate. Mathematically, we can show that $\omega^{2}$ is always real, so long as all the masses are positive. We will do this below in [3.127](#eq-3-127)-[3.130](#eq-3-130).
@@ -721,7 +720,7 @@ $$
 \begin{gathered}
 X(t)=\operatorname{Re}[(b+i c) Z(t)]= \\
 b A \cos \omega t+c A \sin \omega t=d A \cos (\omega t-\theta)
- \tag{3.75} \label{eq-3-75}
+ \tag{3.74} \label{eq-3-74}
 \end{gathered}
 $$
 
@@ -731,7 +730,7 @@ We can now construct the complete solution to the equation of motion. Because of
 
 We can now see that the number of different normal modes is always equal to $n$, the number of degrees of freedom. Label the normal modes as $A^{\alpha}$, where $\alpha$ is a label that (we will argue below) goes from 1 to $n$. Label the corresponding frequencies $\omega_{\alpha}$. Then the most general possible motion of the system is a sum of all the normal modes, 
 $$
-Z(t)=\sum_{\alpha=1}^{n} w_{\alpha} A^{\alpha} e^{-i \omega_{\alpha} t} \tag{3.76} \label{eq-3-76}
+Z(t)=\sum_{\alpha=1}^{n} w_{\alpha} A^{\alpha} e^{-i \omega_{\alpha} t} \tag{3.75} \label{eq-3-75}
 $$
 
 or in real form (with $w = b + ic$) 
@@ -739,13 +738,19 @@ $$
 \begin{aligned}
 X(t)=& \sum_{\alpha=1}^{n}\left[b_{\alpha} A^{\alpha} \cos \left(\omega_{\alpha} t\right)+c_{\alpha} A^{\alpha} \sin \left(\omega_{\alpha} t\right)\right] \\
 &=\sum_{\alpha=1}^{n} d_{\alpha} A^{\alpha} \cos \left(\omega_{\alpha} t-\theta_{\alpha}\right)
- \tag{3.77} \label{eq-3-77}
+ \tag{3.76} \label{eq-3-76}
 \end{aligned}
 $$
 
 where $b_{\alpha}$ and $c_{\alpha}$ (or $d_{\alpha}$ and $\theta_{\alpha}$) are real numbers that must be determined from the initial conditions of the system. **Note that the set of all the normal mode vectors must be “complete,” in the mathematical sense that any possible configuration of this system can be described as a linear combination of normal modes.** Otherwise, we could not satisfy arbitrary initial conditions with the solution, [3.76](#eq-3-76). This can be proved mathematically (because the matrix, $K$, is symmetric and the masses are positive), but the physical argument will be enough for us here. Likewise no normal mode can possibly be a linear combination of the other normal modes, because each corresponds to an independent possible motion of the physical system with its own frequency. The mathematical way of saying this is that the set of all the normal modes is “linearly independent.”
 
-Because the set of normal modes must be both complete and linearly independent, there must be precisely $n$ normal modes, where again, $n$ is the [3.77](#eq-3-77) number of degrees of freedom.
+$$
+\begin{array}{l}
+\text{Because the set of normal modes must be both complete and linearly} \\
+\text{independent, there must be precisely } n \text{ normal modes, where again, } n \\
+\text{is the number of degrees of freedom.}
+\end{array} \tag{3.77} \label{eq-3-77}
+$$
 
 If there were fewer than $n$ normal modes, they could not possibly describe all possible configurations of the $n$ degrees of freedom. If there were more than $n$, they could not be linearly independent $n$ dimensional vectors. At least one of them could be written as a linear combination of the others. As we will see later, [3.77](#eq-3-77) is the physical principle behind Fourier analysis.
 
@@ -1072,41 +1077,41 @@ $$
 
 Because the eigenvalues are the same, any linear combination of the two mode vectors is still a normal mode with the same frequency, 
 $$
-M^{-1} K\left(\beta_{1} A^{1}+\beta_{2} A^{2}\right)=\omega^{2}\left(\beta_{1} A^{1}+\beta_{2} A^{2}\right) , \tag{3.118} \label{eq-3-118}
+M^{-1} K\left(\beta_{1} A^{1}+\beta_{2} A^{2}\right)=\omega^{2}\left(\beta_{1} A^{1}+\beta_{2} A^{2}\right) , \tag{3.117} \label{eq-3-117}
 $$
 
 for any constants, $\beta_{1}$ and $\beta_{2}$.
 
 Now if $A^{1 T} M A^{2} \neq 0$, we can use [3.117](#eq-3-117) to choose a new $A^{2}$ as follows: 
 $$
-A^{2} \rightarrow A^{2}-\frac{A^{1 T} M A^{2}}{A^{1 T} M A^{1}} A^{1} . \tag{3.119} \label{eq-3-119}
+A^{2} \rightarrow A^{2}-\frac{A^{1 T} M A^{2}}{A^{1 T} M A^{1}} A^{1} . \tag{3.118} \label{eq-3-118}
 $$
 
 This new normal mode satisfies 
 $$
-A^{1 T} M A^{2}=0 . \tag{3.120} \label{eq-3-120}
+A^{1 T} M A^{2}=0 . \tag{3.119} \label{eq-3-119}
 $$
 
 The construction in [3.118](#eq-3-118) can be extended to any number of normal modes of the same frequency. Thus even if we have several normal modes with the same frequency, we can still use the linearity of the system to choose the normal modes to satisfy 
 $$
-B^{\beta} A^{\alpha}=A^{\beta^{T}} M A^{\alpha}=0 \text { for } \beta \neq \alpha . \tag{3.121} \label{eq-3-121}
+B^{\beta} A^{\alpha}=A^{\beta^{T}} M A^{\alpha}=0 \text { for } \beta \neq \alpha . \tag{3.120} \label{eq-3-120}
 $$
 
 We will almost always assume that we have done this.
 
 We can use [3.120](#eq-3-120) to simplify the initial value problem. Consider [3.99](#eq-3-99). If we multiply this vector equation on both sides by the row vector $B^{\beta}$, we get 
 $$
-B^{\beta} X(0)=B^{\beta} \sum_{\alpha} b_{\alpha} A^{\alpha}=\sum_{\alpha} b_{\alpha} B^{\beta} A^{\alpha}=b_{\beta} B^{\beta} A^{\beta} . \tag{3.122} \label{eq-3-122}
+B^{\beta} X(0)=B^{\beta} \sum_{\alpha} b_{\alpha} A^{\alpha}=\sum_{\alpha} b_{\alpha} B^{\beta} A^{\alpha}=b_{\beta} B^{\beta} A^{\beta} . \tag{3.121} \label{eq-3-121}
 $$
 
 where the last step follows because of [3.120](#eq-3-120), which implies that the sum over $\alpha$ only contributes for $\alpha = \beta$. Thus we can calculate $b_{\alpha}$ directly from the normal modes and $X(0)$, 
 $$
-b_{\alpha}=\frac{B^{\alpha} X(0)}{B^{\alpha} A^{\alpha}} . \tag{3.123} \label{eq-3-123}
+b_{\alpha}=\frac{B^{\alpha} X(0)}{B^{\alpha} A^{\alpha}} . \tag{3.122} \label{eq-3-122}
 $$
 
 Similarly 
 $$
-\omega_{\alpha} c_{\alpha}=\left.\frac{1}{B^{\alpha} A^{\alpha}} B^{N} \frac{d X(t)}{d t}\right|_{t=0} . \tag{3.124} \label{eq-3-124}
+\omega_{\alpha} c_{\alpha}=\left.\frac{1}{B^{\alpha} A^{\alpha}} B^{N} \frac{d X(t)}{d t}\right|_{t=0} . \tag{3.123} \label{eq-3-123}
 $$
 
 The point is that we have already solved simultaneous linear equations like [3.99](#eq-3-99) in finding the eigenvectors of $M^{-1}K$ so it is not necessary to do it again in solving for $b_{\alpha}$ and $c_{\alpha}$. Physically, we know that the normal coordinate $X^{\alpha}$ must be proportional to the coefficient of the normal mode $A^{\alpha}$ in the motion. The precise statement of this is [3.122](#eq-3-122).
@@ -1117,17 +1122,17 @@ We can also use [3.120](#eq-3-120) and the physical requirement of linear indepe
 
 First consider the identity matrix. One can think of the identity matrix as a machine that takes any vector and returns the same vector. But, using [3.120](#eq-3-120), we can construct such a machine out of the normal modes. Consider the matrix $H$, defined as follows: 
 $$
-H=\sum_{\alpha} \frac{A^{\alpha} B^{\alpha}}{B^{\alpha} A^{\alpha}} . \tag{3.125} \label{eq-3-125}
+H=\sum_{\alpha} \frac{A^{\alpha} B^{\alpha}}{B^{\alpha} A^{\alpha}} . \tag{3.124} \label{eq-3-124}
 $$
 
 Note that $H$ is a matrix because $A^{\alpha}B^{\alpha}$ in the numerator is the product of a column vector times a row vector on the right, rather than on the left. If we let $H$ act on one of the normal mode vectors $A^{\beta}$, and use [3.120](#eq-3-120), it is easy to see that only the term $\alpha = \beta$ in the sum contributes and $H \cdot A^{\beta}=A^{\beta}$. But because the normal modes are a complete set of $N$ linearly independent vectors, that implies that $H \cdot V=V$ for any vector, $V$. Thus $H$ is the identity matrix, 
 $$
-H=I . \tag{3.126} \label{eq-3-126}
+H=I . \tag{3.125} \label{eq-3-125}
 $$
 
 We can use this form for $I$ to get an expression for $M^{-1}K$ in terms of a sum over normal modes. Consider the product $M^{-1} K \cdot H=M^{-1} K$, and use the eigenvalue condition $M^{-1} K A^{\alpha}=\omega_{\alpha}^{2} A^{\alpha}$ to obtain 
 $$
-M^{-1} K=\sum_{\alpha} \frac{\omega_{\alpha}^{2} A^{\alpha} B^{\alpha}}{B^{\alpha} A^{\alpha}} . \tag{3.127} \label{eq-3-127}
+M^{-1} K=\sum_{\alpha} \frac{\omega_{\alpha}^{2} A^{\alpha} B^{\alpha}}{B^{\alpha} A^{\alpha}} . \tag{3.126} \label{eq-3-126}
 $$
 
 In mathematical language, what is going on in [3.124](#eq-3-124) and [3.126](#eq-3-126) is a change of the basis in which we describe the matrices acting on our vector space from the original basis of some obvious set of independent displacements of the degrees of freedom to the less obvious but more useful basis of the normal modes.
@@ -1136,22 +1141,22 @@ In mathematical language, what is going on in [3.124](#eq-3-124) and [3.126](#eq
 
 We can use [3.120](#eq-3-120) to show that all the eigenvalues of $M^{-1}K$ are real. This is a particular example of an important general mathematical theorem. You will use it frequently when you study quantum mechanics. To prove it, let us assume the contrary and derive a contradiction. If $\omega^{2}$ is a complex eigenvalue with eigenvector, $A$, then the complex conjugate, $\omega^{2^{*}}$, is also an eigenvalue with eigenvector, $A^{*}$. This must be so because the $M^{-1}K$ matrix is real, which implies that we can take the complex conjugate of the eigenvalue equation, 
 $$
-M^{-1} K A=\omega^{2} A , \tag{3.128} \label{eq-3-128}
+M^{-1} K A=\omega^{2} A , \tag{3.127} \label{eq-3-127}
 $$
 
 to obtain 
 $$
-M^{-1} K A^{*}=\omega^{2^{*}} A^{*} . \tag{3.129} \label{eq-3-129}
+M^{-1} K A^{*}=\omega^{2^{*}} A^{*} . \tag{3.128} \label{eq-3-128}
 $$
 
 Then if $\omega^{2}$ is complex, $\omega^{2}$ and $\omega^{2^{*}}$ are different and [3.120](#eq-3-120) implies 
 $$
-A^{* T} M A=0 . \tag{3.130} \label{eq-3-130}
+A^{* T} M A=0 . \tag{3.129} \label{eq-3-129}
 $$
 
 But [3.129](#eq-3-129) is impossible unless $A = 0$ or at least one of the masses in $M$ is negative. To see this, let us expand it in the components of $A$. 
 $$
-A^{* T} M A=\sum_{j=1}^{n} a_{j}^{*} m_{j} a_{j}=\sum_{j=1}^{n} m_{j}\left|a_{j}\right|^{2} . \tag{3.131} \label{eq-3-131}
+A^{* T} M A=\sum_{j=1}^{n} a_{j}^{*} m_{j} a_{j}=\sum_{j=1}^{n} m_{j}\left|a_{j}\right|^{2} . \tag{3.130} \label{eq-3-130}
 $$
 
 Each of the terms in [3.130](#eq-3-130) is positive or zero. Thus the only solutions of the eigenvalue equation, [3.127](#eq-3-127), for complex $\omega^{2}$ are the trivial ones in which $A = 0$ on both sides. All the normal modes have real $\omega^{2}$.
@@ -1162,49 +1167,49 @@ Thus there are only three possibilities. $\omega^{2} > 0$ corresponds to stable 
 
 One of the advantages of the matrix formalism that we have introduced is that in matrix language we can apply the above discussion of forced oscillation and resonance in chapter 2 almost unchanged to systems with more than one degree of freedom. **We simply have to replace numbers by appropriate vectors and matrices.** In particular, the force $F(t)$ in the equation of motion, [2.2](#eq-2-2), becomes a vector that describes the force on each of the degrees of freedom in the system. The only restriction here is that the frequency of oscillation is the same for each component of the force. The $\omega_{0}^{2}$ in the equation of motion, [2.2](#eq-2-2), becomes the matrix $M^{-1}K$. The frictional term $\Gamma$ becomes a matrix. In terms of the matrix $\Gamma$, the frictional force vector is $M \Gamma d Z / d t$ (compare [2.1](#eq-2-1)). Then we can look for an irreducible, steady state solution to the equation of motion of the form 
 $$
-Z(t)=W e^{-i \omega t} \tag{3.132} \label{eq-3-132}
+Z(t)=W e^{-i \omega t} \tag{3.131} \label{eq-3-131}
 $$
 
 where $W$ is a constant vector, which yields the matrix equation 
 $$
-\left[-\omega^{2}-i \Gamma \omega+M^{-1} K\right\rceil W=M^{-1} F_{0} . \tag{3.133} \label{eq-3-133}
+\left[-\omega^{2}-i \Gamma \omega+M^{-1} K\right\rceil W=M^{-1} F_{0} . \tag{3.132} \label{eq-3-132}
 $$
 
 Formally, we can solve this by multiplying by the inverse matrix 
 $$
-W=\left[M^{-1} K-\omega^{2}-i \Gamma \omega\right]^{-1} M^{-1} F_{0} . \tag{3.134} \label{eq-3-134}
+W=\left[M^{-1} K-\omega^{2}-i \Gamma \omega\right]^{-1} M^{-1} F_{0} . \tag{3.133} \label{eq-3-133}
 $$
 
 If $\Gamma$ were zero in the matrix 
 $$
-\left[-\omega^{2}-i \Gamma \omega+M^{-1} K\right] , \tag{3.135} \label{eq-3-135}
+\left[-\omega^{2}-i \Gamma \omega+M^{-1} K\right] , \tag{3.134} \label{eq-3-134}
 $$
 
 then we know that the inverse matrix would not exist for any value of $\omega$ corresponding to a free oscillation frequency of the system, $\omega_{0}$, because the determinant of the $M^{-1} K-\omega_{0}^{2}$ matrix is zero. The amplitude $W$ would go to $\infty$ in this limit, in the direction of the normal mode associated with the driving frequency, so long as the driving force has a component in the normal mode direction. **For** $\omega$ **close to** $\omega_{0}$**, if there is no damping, the response amplitude is very large, proportional to** $1 /\left(\omega_{0}^{2}-\omega^{2}\right)$**, almost in the direction of the normal mode.** However, in the presence of damping, the response amplitude does not go to $\infty$ even for $\omega = \omega_{0}$, because the $i \Gamma \omega$ term is still nonvanishing.
 
 We can see all this explicitly if the damping matrix $\Gamma$ is proportional to the identity matrix, 
 $$
-\Gamma=\gamma I . \tag{3.136} \label{eq-3-136}
+\Gamma=\gamma I . \tag{3.135} \label{eq-3-135}
 $$
 
 Then we can use [3.124](#eq-3-124)-[3.126](#eq-3-126) to write $\left[M^{-1} K-\omega^{2}-i \Gamma \omega\right]$ as a sum over the normal modes, as follows: 
 $$
-\left[M^{-1} K-\omega^{2}-i \Gamma \omega\right]=\sum_{\alpha}\left(\omega_{\alpha}^{2}-\omega^{2}-i \gamma \omega\right) \frac{A^{\alpha} B^{\alpha}}{B^{\alpha} A^{\alpha}} . \tag{3.137} \label{eq-3-137}
+\left[M^{-1} K-\omega^{2}-i \Gamma \omega\right]=\sum_{\alpha}\left(\omega_{\alpha}^{2}-\omega^{2}-i \gamma \omega\right) \frac{A^{\alpha} B^{\alpha}}{B^{\alpha} A^{\alpha}} . \tag{3.136} \label{eq-3-136}
 $$
 
 Then the inverse matrix can be constructed in a similar way, just by inverting the factor in the numerator: 
 $$
-\left[M^{-1} K-\omega^{2}-i \Gamma \omega\right]^{-1}=\sum_{\alpha}\left(\omega_{\alpha}^{2}-\omega^{2}-i \gamma \omega\right)^{-1} \frac{A^{\alpha} B^{\alpha}}{B^{\alpha} A^{\alpha}} . \tag{3.138} \label{eq-3-138}
+\left[M^{-1} K-\omega^{2}-i \Gamma \omega\right]^{-1}=\sum_{\alpha}\left(\omega_{\alpha}^{2}-\omega^{2}-i \gamma \omega\right)^{-1} \frac{A^{\alpha} B^{\alpha}}{B^{\alpha} A^{\alpha}} . \tag{3.137} \label{eq-3-137}
 $$
 
 Using [3.137](#eq-3-137), we can rewrite [3.133](#eq-3-133) as 
 $$
-W=\sum_{\alpha} \frac{\Lambda^{\alpha}}{\omega_{\alpha}^{2}-\omega^{2}-i \gamma \omega} \frac{B^{\alpha} M^{-1} F_{0}}{B^{\alpha} A^{\alpha}} . \tag{3.139} \label{eq-3-139}
+W=\sum_{\alpha} \frac{\Lambda^{\alpha}}{\omega_{\alpha}^{2}-\omega^{2}-i \gamma \omega} \frac{B^{\alpha} M^{-1} F_{0}}{B^{\alpha} A^{\alpha}} . \tag{3.138} \label{eq-3-138}
 $$
 
 This has a simple interpretation. The second factor on the right hand side of [3.138](#eq-3-138) is the coefficient of the normal mode $A^{\alpha}$ in the driving term, $M^{-1} F_{0}$. This coefficient is multiplied by the complex number 
 $$
-\left[\frac{1}{\omega_{\alpha}^{2}-\omega^{2}-i \gamma \omega}\right] , \tag{3.140} \label{eq-3-140}
+\left[\frac{1}{\omega_{\alpha}^{2}-\omega^{2}-i \gamma \omega}\right] , \tag{3.139} \label{eq-3-139}
 $$
 
 which is exactly analogous to the factor in [2.21](#eq-2-21) in the one dimensional case. Thus if $\Gamma \propto I$, then, for each normal mode, the forced oscillation works just as it does for one degree of freedom. If $\Gamma$ is not proportional to the identity matrix, the formulas are a bit more complicated, but the physics is qualitatively the same.
@@ -1219,7 +1224,7 @@ F(t)=\left(\begin{array}{l}
 \end{array}\right) f_{0} \cos \omega t=\operatorname{Re}\left[\left(\begin{array}{l}
 2 \\
 1
-\end{array}\right) f_{0} e^{-i \omega t}\right] . \tag{3.141} \label{eq-3-141}
+\end{array}\right) f_{0} e^{-i \omega t}\right] . \tag{3.140} \label{eq-3-140}
 $$
 
 Thus 
@@ -1227,7 +1232,7 @@ $$
 M^{-1} F_{0}=\left(\begin{array}{l}
 2 \\
 1
-\end{array}\right) \frac{f_{0}}{m} . \tag{3.142} \label{eq-3-142}
+\end{array}\right) \frac{f_{0}}{m} . \tag{3.141} \label{eq-3-141}
 $$
 
 Now to use [3.133](#eq-3-133), we need only invert the matrix 
@@ -1235,7 +1240,7 @@ $$
 \left[M^{-1} K-\omega^{2}-i \Gamma \omega\right]=\left(\begin{array}{cc}
 \frac{g}{\ell}+\frac{\kappa}{m}-\omega^{2}-i \gamma \omega & -\frac{\kappa}{m} \\
 -\frac{\kappa}{m} & \frac{g}{\ell}+\frac{\kappa}{m}-\omega^{2}-i \gamma \omega
-\end{array}\right) . \tag{3.143} \label{eq-3-143}
+\end{array}\right) . \tag{3.142} \label{eq-3-142}
 $$
 
 This is simple enough to do by hand. We will do that first, and then compare the result with [3.137](#eq-3-137). The determinant is 
@@ -1243,7 +1248,7 @@ $$
 \begin{gathered}
 \left(\frac{g}{\ell}+\frac{\kappa}{m}-\omega^{2}-i \gamma \omega\right)^{2}-\left(\frac{\kappa}{m}\right)^{2} \\
 =\left(\frac{g}{\ell}+2 \frac{\kappa}{m}-\omega^{2}-i \gamma \omega\right) \cdot\left(\frac{g}{\ell}-\omega^{2}-i \gamma \omega\right) .
- \tag{3.144} \label{eq-3-144}
+ \tag{3.143} \label{eq-3-143}
 \end{gathered}
 $$
 
@@ -1256,7 +1261,7 @@ $$
 \frac{g}{\ell}+\frac{\kappa}{m}-\omega^{2}-i \gamma \omega & \frac{\kappa}{m} \\
 \frac{\kappa}{m} & \frac{g}{\ell}+\frac{\kappa}{m}-\omega^{2}-i \gamma \omega
 \end{array}\right) .
- \tag{3.145} \label{eq-3-145}
+ \tag{3.144} \label{eq-3-144}
 \end{gathered}
 $$
 
@@ -1272,7 +1277,7 @@ $$
 1 & -1 \\
 -1 & 1
 \end{array}\right)
- \tag{3.146} \label{eq-3-146}
+ \tag{3.145} \label{eq-3-145}
 \end{gathered}
 $$
 
@@ -1295,7 +1300,7 @@ W=\frac{1}{2} \frac{1}{\left(\frac{g}{\ell}-\omega^{2}-i \gamma \omega\right)}\l
 1 \\
 -1
 \end{array}\right) \frac{f_{0}}{m},
- \tag{3.147} \label{eq-3-147}
+ \tag{3.146} \label{eq-3-146}
 \end{gathered}
 $$
 
@@ -1304,7 +1309,7 @@ $$
 X(t)=\operatorname{Re}\left(W e^{-i \omega t}\right)=\left(\begin{array}{l}
 \alpha_{1} \cos \omega t+\beta_{1} \sin \omega t \\
 \alpha_{2} \cos \omega t+\beta_{2} \sin \omega t
-\end{array}\right) \tag{3.148} \label{eq-3-148}
+\end{array}\right) \tag{3.147} \label{eq-3-147}
 $$
 
 where 
@@ -1312,7 +1317,7 @@ $$
 \begin{aligned}
 &\alpha_{1(2)}=\frac{3}{2} \frac{\left(\frac{g}{\ell}-\omega^{2}\right)}{\left(\frac{g}{\ell}-\omega^{2}\right)^{2}+(\gamma \omega)^{2}} \frac{f_{0}}{m} \\
 &\pm \frac{1}{2} \frac{\left(\frac{g}{\ell}+2 \frac{\kappa}{m}-\omega^{2}\right)}{\left(\frac{g}{\ell}+2 \frac{\kappa}{m}-\omega^{2}\right)^{2}+(\gamma \omega)^{2}} \frac{f_{0}}{m}
- \tag{3.149} \label{eq-3-149}
+ \tag{3.148} \label{eq-3-148}
 \end{aligned}
 $$
 
@@ -1321,13 +1326,13 @@ $$
 \begin{aligned}
 &\beta_{1(2)}=\frac{3}{2} \frac{\gamma \omega}{\left(\frac{g}{\ell}-\omega^{2}\right)^{2}+(\gamma \omega)^{2}} \frac{f_{0}}{m} \\
 &\pm \frac{1}{2} \frac{\gamma \omega}{\left(\frac{g}{\ell}+2 \frac{\kappa}{m}-\omega^{2}\right)^{2}+(\gamma \omega)^{2}} \frac{f_{0}}{m} .
- \tag{3.150} \label{eq-3-150}
+ \tag{3.149} \label{eq-3-149}
 \end{aligned}
 $$
 
 The power expended by the external force is the sum over all the degrees of freedom of the force times the velocity. In matrix language, this can be written as 
 $$
-P(t)=F(t)^{T} \cdot \frac{d X(t)}{d t} . \tag{3.151} \label{eq-3-151}
+P(t)=F(t)^{T} \cdot \frac{d X(t)}{d t} . \tag{3.150} \label{eq-3-150}
 $$
 
 The average power lost to the frictional force comes from the $\cos ^{2} \omega t$ term in [3.150](#eq-3-150) and is 
@@ -1335,6 +1340,7 @@ $$
 \begin{aligned}
 &=\frac{1}{\left(\frac{g}{\ell}-\omega^{2}\right)^{2}+(\gamma \omega)^{2}} \frac{9 \gamma \omega^{2} f_{0}^{2}}{4 m} \\
 &+\frac{1}{\left(\frac{g}{\ell}+2 \frac{\kappa}{m}-\omega^{2}\right)^{2}+(\gamma \omega)^{2}} \frac{\gamma \omega^{2} f_{0}^{2}}{4 m}
+ \tag{3.151} \label{eq-3-151}
 \end{aligned}
 $$
 

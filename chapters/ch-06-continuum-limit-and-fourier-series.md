@@ -98,6 +98,11 @@ $$
 \end{array}\right. \tag{6.9} \label{eq-6-9}
 $$
 
+so that
+$$
+c_{n}=\frac{2}{\ell} \int_{0}^{\ell} d x \sin \frac{n \pi x}{\ell} \psi(x) . \tag{6.10} \label{eq-6-10}
+$$
+
 This is just the method of normal coordinates adapted to the continuous situation.
 
 ### Free Ends
@@ -114,42 +119,42 @@ A continuous string with one end free to oscillate in the transverse direction.
 
 Because the rod is frictionless, the force on the ring due to the rod must have no component in the $z$ direction. But because the ring is massless, the total force on the ring must vanish. Therefore, the force on the ring due to the string must have no component in the $z$ direction. That implies that the string is horizontal at $x = \ell$. But the shape of the string at any given time is given by the graph of the transverse displacement, $\psi(x,t)$ versus $x^{2}$. Thus the slope of $\psi(x,t)$ at $x = \ell$ must vanish. Therefore, the appropriate boundary conditions for the displacement are 
 $$
-\psi(0, t)=0,\left.\quad \frac{\partial}{\partial x} \psi(x, t)\right|_{x=\bar{\ell}}=0 . \tag{6.10} \label{eq-6-10}
+\psi(0, t)=0,\left.\quad \frac{\partial}{\partial x} \psi(x, t)\right|_{x=\bar{\ell}}=0 . \tag{6.11} \label{eq-6-11}
 $$
 
 This implies that the normal modes also satisfy similar boundary conditions: 
 $$
-A_{n}(0)=0, \quad A_{n}^{\prime}(\ell)=0 . \tag{6.11} \label{eq-6-11}
+A_{n}(0)=0, \quad A_{n}^{\prime}(\ell)=0 . \tag{6.12} \label{eq-6-12}
 $$
 
 The first condition implies that the solution must have the form 
 $$
-A_{n}(x) \propto \sin k_{n} x \tag{6.12} \label{eq-6-12}
+A_{n}(x) \propto \sin k_{n} x \tag{6.13} \label{eq-6-13}
 $$
 
 for some $k_{n}$. The second condition determines the possible values of $k_{n}$. It implies that $\sin k_{n}x$ must have a maximum or minimum at $x = \ell$ which, in turn, implies that 
 $$
-k_{n} \ell=\frac{\pi}{2}+n \pi \tag{6.13} \label{eq-6-13}
+k_{n} \ell=\frac{\pi}{2}+n \pi \tag{6.14} \label{eq-6-14}
 $$
 
 where $n$ is a nonnegative integer (nonnegative because we can choose all the $k_{n} > 0$ in [6.13](#eq-6-13) — negative values just change the sign of $A_{n}(x)$ and do not lead to new solutions). The solutions have the form 
 $$
-\sin \left(\frac{(2 n+1) \pi x}{2 \ell}\right) \quad \text { for } n=0 \text { to } \infty . \tag{6.14} \label{eq-6-14}
+\sin \left(\frac{(2 n+1) \pi x}{2 \ell}\right) \quad \text { for } n=0 \text { to } \infty . \tag{6.15} \label{eq-6-15}
 $$
 
 These normal modes are animated in program 6-2. With these normal modes, we can describe an arbitrary function, $\psi(x)$, satisfying the boundary conditions for this system, [6.11](#eq-6-11). 
 $$
-\psi(0)=0, \quad \psi^{\prime}(\ell)=0 . \tag{6.15} \label{eq-6-15}
+\psi(0)=0, \quad \psi^{\prime}(\ell)=0 . \tag{6.16} \label{eq-6-16}
 $$
 
 Thus for such a function, we can write 
 $$
-\psi(x)=\sum_{n=1}^{\infty} c_{n} \sin \left(\frac{(2 n+1) \pi x}{2 \ell}\right) \tag{6.16} \label{eq-6-16}
+\psi(x)=\sum_{n=1}^{\infty} c_{n} \sin \left(\frac{(2 n+1) \pi x}{2 \ell}\right) \tag{6.17} \label{eq-6-17}
 $$
 
 where 
 $$
-c_{n}=\frac{2}{\ell} \int_{0}^{\ell} d x \sin \left(\frac{(2 n+1) \pi x}{2 \ell}\right) \psi(x) . \tag{6.17} \label{eq-6-17}
+c_{n}=\frac{2}{\ell} \int_{0}^{\ell} d x \sin \left(\frac{(2 n+1) \pi x}{2 \ell}\right) \psi(x) . \tag{6.18} \label{eq-6-18}
 $$
 
 #### Examples of Fourier Series
@@ -160,7 +165,7 @@ $$
 \psi(x)=\left\{\begin{array}{cc}
 x & \text { for } x \leq w, \\
 \frac{w(1-x)}{1-w} & \text { for } x>w .
-\end{array}\right. \tag{6.18} \label{eq-6-18}
+\end{array}\right. \tag{6.19} \label{eq-6-19}
 $$
 
 For definiteness, we will take $w = 0.75$, so the function $\psi(x)$ has the form shown in [Figure 6.2](#fig-6-2).
@@ -172,7 +177,7 @@ $$
 c_{n} &=\int_{0}^{1} d x \sin n \pi x \psi(x) \\
 &=\int_{0}^{w} d x x \sin n \pi x+\frac{w}{1-w} \int_{w}^{1} d x(1-x) \sin n \pi x \\
 &=\frac{\sin n \pi w}{(1-w) n^{2} \pi^{2}} .
- \tag{6.19} \label{eq-6-19}
+ \tag{6.20} \label{eq-6-20}
 \end{align*}
 $$
 
@@ -210,7 +215,7 @@ The sum of the first six terms in the Fourier series for $\psi(x)$. The dotted l
 :::
 What is going on here is that if we include terms in the Fourier series only up to $n = N$, the truncated Fourier series 
 $$
-\psi(x)=\sum_{n=1}^{N} c_{n} \sin n \pi x \tag{6.20} \label{eq-6-20}
+\psi(x)=\sum_{n=1}^{N} c_{n} \sin n \pi x \tag{6.21} \label{eq-6-21}
 $$
 
 does not include any modes with very small wavelengths. The smallest wavelength that appears (for the highest angular wave number) is $2 / N$ (no dimensions here because we took $a = 1$). Thus while the Fourier series can describe any features of the shape of the function that are larger than $2 / N$, there is no way that it can pick up features that are much smaller. In this example, because the function has an infinitely sharp kink, the Fourier series never gets very good near $x = w$. However, eventually the discrepancy is squeezed into such a small region around the kink that the result will look OK to the naked eye.
@@ -232,12 +237,12 @@ Let us now use this mathematics to solve a physics problem. We will solve the in
 
 Suppose we pluck the string. Specifically, suppose that the string has linear mass density $\rho_{L}$, tension $T$, and fixed ends at $x = 0$ and $\ell$. Suppose further that at time $t = 0$ the string is at rest, but pulled out of its equilibrium position into the shape, $\psi(x)$, given by [6.19](#eq-6-19). If the string is then released at $t = 0$, we can find the subsequent motion by summing over all the normal modes with fixed coefficients multiplied by $\cos \omega_{n} t$ and/or $\sin \omega_{n} t$, where $\omega_{n}$ is the frequency of the mode $\sin \frac{n \pi x}{\ell}$ with $k=\frac{n \pi}{\ell}$ (the frequency is given by [6.5](#eq-6-5)) 
 $$
-\omega_{n}=\sqrt{\frac{T}{\rho_{L}}} k_{n}=\sqrt{\frac{T}{\rho_{L}}} \frac{n \pi}{\ell} . \tag{6.21} \label{eq-6-21}
+\omega_{n}=\sqrt{\frac{T}{\rho_{L}}} k_{n}=\sqrt{\frac{T}{\rho_{L}}} \frac{n \pi}{\ell} . \tag{6.22} \label{eq-6-22}
 $$
 
 In this case, only the $\cos \omega_{n} t$ terms appear, because the velocity is zero at $t = 0$. Thus we can write 
 $$
-\psi(x, t)=\sum_{n=1}^{\infty} c_{n} \sin \frac{n \pi x}{\ell} \cos \omega_{n} t . \tag{6.22} \label{eq-6-22}
+\psi(x, t)=\sum_{n=1}^{\infty} c_{n} \sin \frac{n \pi x}{\ell} \cos \omega_{n} t . \tag{6.23} \label{eq-6-23}
 $$
 
 This satisfies the boundary conditions at $t = 0$, by virtue of the Fourier series, [6.8](#eq-6-8). The disadvantage of (6.23) is that we are left with an infinite sum. For the simple dispersion relation, [6.5](#eq-6-5), there are other ways to solve this problem that we will discuss later when we learn about traveling waves. However, the advantage of the solution (6.23) is that it does not depend on the dispersion relation.

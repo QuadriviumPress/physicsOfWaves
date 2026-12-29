@@ -556,7 +556,7 @@ The details of this phenomenon for electromagnetic waves are somewhat complicate
 
 A simple experiment to demonstrate tunneling.
 :::
-In fact, we will find that we have already analyzed it in chapter 9. Consider the scattering problem illustrated in [Figure 11.12](#fig-11-12). The unshaded region is a membrane with lower density. The arrows indicate the directions of the $\vec{k}$ vectors of the plane waves. The shaded regions
+In fact, we will find that we have already analyzed it in chapter 9. Consider the scattering problem illustrated in [Figure 11.12](#fig-11-12). The unshaded region is a membrane with lower density. The arrows indicate the directions of the $\vec{k}$ vectors of the plane waves. The shaded regions have surface mass density $\rho_{s}$ and surface tension $T_{s}$. The unshaded region, which extends from $x = 0$ to $x = d$, has the same surface tension but surface mass density $\rho_{s} / 4$. Thus the ratio of phase velocities in the two regions is two, the same as the ratio from air to glass in [Figure 11.11](#fig-11-11). The dashed lines are massless boundaries between the different membranes.
 
 :::{figure} ../images/lt-33107-clipboard_ed1e83e8f3a7615ab3a296e60156b3151.png
 :label: fig-11-12
@@ -565,7 +565,6 @@ In fact, we will find that we have already analyzed it in chapter 9. Consider th
 
 Tunneling in an infinite membrane.
 :::
-have surface mass density $\rho_{s}$ and surface tension $T_{s}$. The unshaded region, which extends from $x = 0$ to $x = d$, has the same surface tension but surface mass density $\rho_{s} / 4$. Thus the ratio of phase velocities in the two regions is two, the same as the ratio from air to glass in [Figure 11.11](#fig-11-11). The dashed lines are massless boundaries between the different membranes.
 
 We can now ask what the coefficients, $R$ and $\tau$, for reflection and transmission are. We have done this problem for a single boundary earlier in this chapter in [11.42](#eq-11-42)-[11.49](#eq-11-49). We could solve this one by putting two of these solutions together using the transfer matrix techniques of chapter 9. In fact, we do not even have to do that, because we can read off the result from [9.97](#eq-9-97) and [9.98](#eq-9-98) in the discussion of thin films in chapter 9. The point is that all the terms in our solution must have the same irreducible $y$ dependence, $e^{i k_{y} y}$, because of the space translation invariance of the whole system including the boundary in the $y$ direction. This common factor plays no role in the boundary conditions. If we factor it out, what is left looks like a one-dimensional scattering problem. Comparing [11.47](#eq-11-47) for $T_{s}=T_{s}^{\prime}$ with [9.10](#eq-9-10), you can see that the analyses become the same if we make the replacements 
 $$
@@ -776,6 +775,8 @@ c_{x}\left(2 c_{y}^{2}-1\right)+c_{y}\left(2 c_{x}^{2}-1\right)=0 \\
 \end{gathered}
 $$
 
+with $c_{x} \equiv \cos (\pi x / L)$ and $c_{y} \equiv \cos (\pi y / L)$. The pattern is shown in [figure 11.18](#fig-11-18).
+
 :::{figure} ../images/lt-33111-clipboard_e20b8eb72e86ec697bc8dcb61da44415b.png
 :label: fig-11-16
 :enumerator: 11.16
@@ -783,6 +784,7 @@ $$
 
 The Chladni pattern for the mode (1,1).
 :::
+
 :::{figure} ../images/lt-33112-clipboard_e368f39d8edfa8b14501bfb496cee3132.png
 :label: fig-11-17
 :enumerator: 11.17
@@ -790,12 +792,6 @@ The Chladni pattern for the mode (1,1).
 
 The Chladni pattern for the mode (2,0).
 :::
-with $c_{x} \equiv \cos (\pi x / L)$ and $c_{y} \equiv \cos (\pi y / L)$9. The pattern is shown in [figure 11.18](#fig-11-18).
-
-We could go on, but you should have the idea by now. Let us look at one last mode: 
-$$
-\psi_{(3,1)}^{+}(x, y, t)=A\left(\cos \frac{\pi x}{L} \cos \frac{3 \pi y}{L}+\cos \frac{3 \pi x}{L} \cos \frac{\pi y}{L}\right) \cos \omega t , \tag{11.94} \label{eq-11-94}
-$$
 
 :::{figure} ../images/lt-33113-clipboard_eec182305e322fb3a22d6311e0129fe6c.png
 :label: fig-11-18
@@ -804,6 +800,12 @@ $$
 
 The Chladni pattern for the mode (2,1).
 :::
+
+We could go on, but you should have the idea by now. Let us look at one last mode: 
+$$
+\psi_{(3,1)}^{+}(x, y, t)=A\left(\cos \frac{\pi x}{L} \cos \frac{3 \pi y}{L}+\cos \frac{3 \pi x}{L} \cos \frac{\pi y}{L}\right) \cos \omega t , \tag{11.94} \label{eq-11-94}
+$$
+
 vanishing for 
 $$
 \begin{gathered}
@@ -896,6 +898,11 @@ $$
 \frac{k_{x}}{\sqrt{k_{x}^{2}+k_{y}^{2}}}=\frac{k_{x}}{\sqrt{k_{x}^{2}+\left(\omega_{n} / v\right)^{2}}} , \tag{11.105} \label{eq-11-105}
 $$
 
+because it has to go that much farther as it bounces back and forth to move a given distance in $x$, as illustrated in [Figure 11.21](#fig-11-21). In fact, the phase velocity of the zig-zag waves for fixed $n$, $\omega / k_{x}$, is actually **larger** than $v$ by the reciprocal of the factor, [11.105](#eq-11-105), rather than smaller, 
+$$
+v_{n \phi}=\frac{\omega}{k_{x}}=v \frac{\sqrt{k_{x}^{2}+\left(\omega_{n} / v\right)^{2}}}{k_{x}} . \tag{11.106} \label{eq-11-106}
+$$
+
 :::{figure} ../images/lt-33116-clipboard_e900004bdf48ef43c631e7e9ae232ed3a.png
 :label: fig-11-21
 :enumerator: 11.21
@@ -903,11 +910,6 @@ $$
 
 A zig-zag wave in the waveguide.
 :::
-
-because it has to go that much farther as it bounces back and forth to move a given distance in $x$, as illustrated in [Figure 11.21](#fig-11-21). In fact, the phase velocity of the zig-zag waves for fixed $n$, $\omega / k_{x}$, is actually **larger** than $v$ by the factor, [11.105](#eq-11-105), rather than smaller, 
-$$
-v_{n \phi}=\frac{\omega}{k_{x}}=v \frac{\sqrt{k_{x}^{2}+\left(\omega_{n} / v\right)^{2}}}{k_{x}} . \tag{11.106} \label{eq-11-106}
-$$
 
 However, the group velocity, $\partial \omega / \partial k_{x}$, of the zig-zag waves, the velocity with which you can actually send signals, is smaller by just the expected factor, 
 $$
@@ -1405,12 +1407,12 @@ So far, we have discussed “converging” or “convex” lenses for which $f$ 
 
 The focusing property of a lens can be used to project an image of an object on a surface, as shown in [Figure 11.40](#fig-11-40). What is happening is that light fanning out from each point on the object is focused back to a single point on the screen. As in $Figures \text { } 11.36$ and $11.37$, the distances satisfy the thin lens formula, 
 $$
-\frac{1}{d_{1}}+\frac{1}{d_{2}}=\frac{1}{f} \tag{11.154} \label{eq-11-154}
+\frac{1}{d_{1}}+\frac{1}{d_{2}}=\frac{1}{f} \tag{11.153}
 $$
 
 This tells you where to put the screen. Note also that it is easy to see where on the screen the image of a particular point on the object appears because a ray of light that goes right through the center of the lens is not deflected at all (we also used this for parallel rays above [Figure 11.35](#fig-11-35)). This plus simple geometry then implies that the ratio of the size of the image to the size of the object is $d_{2} / d_{1}$. 
 $$
-\frac{\text { size of image }}{\text { size of object }}=\frac{d_{2}}{d_{1}} \tag{11.155} \label{eq-11-155}
+\frac{\text { size of image }}{\text { size of object }}=\frac{d_{2}}{d_{1}} \tag{11.154} \label{eq-11-154}
 $$
 
 If the screen in [Figure 11.40](#fig-11-40) is removed, you can see that the light to the right of where the screen was is a copy of the light coming from the object, but upside down, and changed in size by $d_{2} / d_{1}$. If you have played with lenses, you know this.
@@ -1489,7 +1491,7 @@ By combining lenses in various ways, you can construct all sorts of interesting 
 
 A simple telescope is illustrated in [Figure 11.48](#fig-11-48). The distances are somewhat distorted. In a real telescope the object would be much farther away and the sizes of the lenses much smaller. When you look at a distant object (large $L$) with your telescope, the light arrives at the first (“objective”) lens as a nearly parallel bundle of rays. We know from the thin lens formula 
 $$
-\frac{1}{d_{1}}+\frac{1}{d_{2}}=\frac{1}{f} \tag{11.156} \label{eq-11-156}
+\frac{1}{d_{1}}+\frac{1}{d_{2}}=\frac{1}{f} \tag{11.153}
 $$
 
 with $d_{1}=L \gg f$ that a real image forms at a distance from the objective $d_{2}$ just slightly larger than its focal length $f_{1}$. The “eyepiece” is then placed a distance just beyond its focal length, $f_{2}$, from the real image, to make the light from the image into a nearly parallel bundle again. Essentially what you are doing with the eyepiece is looking at the light from the real image with a magnifying glass.
@@ -1502,22 +1504,22 @@ with $d_{1}=L \gg f$ that a real image forms at a distance from the objective $d
 
 We can understand how (and how much) a telescope magnifies distant objects by looking at the angles involved. If the object has size $h_{o}$, its angular size without the telescope is 
 $$
-\frac{h_{o}}{L+f_{1}+f_{2}} \approx \frac{h_{o}}{L} \tag{11.157} \label{eq-11-157}
+\frac{h_{o}}{L+f_{1}+f_{2}} \approx \frac{h_{o}}{L} \tag{11.155} \label{eq-11-155}
 $$
 
 By similar triangles, the size of the real image is 
 $$
-\frac{h_{o}}{L} \cdot f_{1} \tag{11.158} \label{eq-11-158}
+\frac{h_{o}}{L} \cdot f_{1} \tag{11.156} \label{eq-11-156}
 $$
 
 and thus the angular size of the real image at the eyepiece (and your eye) is 
 $$
-\frac{h_{o}}{L} \cdot \frac{f_{1}}{f_{2}} \tag{11.159} \label{eq-11-159}
+\frac{h_{o}}{L} \cdot \frac{f_{1}}{f_{2}} \tag{11.157} \label{eq-11-157}
 $$
 
 Thus the magnification is approximately 
 $$
-\frac{f_{1}}{f_{2}} \tag{11.160} \label{eq-11-160}
+\frac{f_{1}}{f_{2}} \tag{11.158} \label{eq-11-158}
 $$
 
 Note that the telescope image appears upside down because what you are actually seeing is the real image.
@@ -1532,22 +1534,22 @@ A microscope looks something like what is shown in [Figure 11.49](#fig-11-49) (w
 
 The sample is placed just a little more than the focal length, $f_{1}$, away from the objective so that a real image forms that is much bigger than the sample. Then you look at the real image with the eyepiece as a magnifying glass, again positioned a little more than its focal length, $f_{2}$, away, to be able to view the image comfortably with your eyes relaxed. If the sample has size $h_{o}$, the size of the real image is
 $$
-\frac{L}{f_{1}} \cdot h_{o} \tag{11.161} \label{eq-11-161}
+\frac{L}{f_{1}} \cdot h_{o} \tag{11.159} \label{eq-11-159}
 $$
 
 and the angular size of the image at the eyepiece (and your eye) is 
 $$
-\frac{L h_{o}}{f_{1} f_{2}} \tag{11.162} \label{eq-11-162}
+\frac{L h_{o}}{f_{1} f_{2}} \tag{11.160} \label{eq-11-160}
 $$
 
 This should be compared with the angular size of the object at some reference length, $L_{0} \approx 25 \mathrm{~cm}$, at which you can view the object comfortably with your unaided eye, which is 
 $$
-\frac{h_{o}}{L_{0}} \tag{11.163} \label{eq-11-163}
+\frac{h_{o}}{L_{0}} \tag{11.161} \label{eq-11-161}
 $$
 
 Thus the magnification is 
 $$
-\frac{L L_{0}}{f_{1} f_{2}} \tag{11.164} \label{eq-11-164}
+\frac{L L_{0}}{f_{1} f_{2}} \tag{11.162} \label{eq-11-162}
 $$
 
 ## 11.7: Rainbows
@@ -1556,12 +1558,12 @@ Most elementary physics books either do not explain the rainbow at all, or expla
 
 To begin with, consider the refraction of a narrow ray of light from a spherical drop of water, illustrated in [Figure 11.50](#fig-11-50). The index of refraction of water, $n$, varies from about 1.332 for red light to about 1.343 for violet light. The ray enters somewhere on the drop, which we can parameterize by the angle $\theta$ between the direction of the incoming light and the radius from the center of the drop to the point where the light enters. The angle $\theta$ is also the angle between the light ray and the perpendicular to the surface of the drop, so it is appropriate to use in Snell’s law. Thus the angle $\phi$ of the refracted ray inside the drop is given by 
 $$
-\sin \phi=\frac{1}{n} \sin \theta \tag{11.165} \label{eq-11-165}
+\sin \phi=\frac{1}{n} \sin \theta \tag{11.163} \label{eq-11-163}
 $$
 
 or 
 $$
-\phi=\sin ^{-1}\left(\frac{\sin \theta}{n}\right) \tag{11.166} \label{eq-11-166}
+\phi=\sin ^{-1}\left(\frac{\sin \theta}{n}\right) \tag{11.164} \label{eq-11-164}
 $$
 
 :::{figure} ../images/lt-33345-clipboard_e0a476ac492e822963c14bded29ed2028.png
@@ -1580,7 +1582,7 @@ Some of the light is also reflected from the drop. Note that the reflected light
 
 The important geometrical fact that makes the problem fairly simple is that the angle between the ray and the perpendicular to the surface is the same when it comes out of the drop as when it comes in. Snell’s law works in reverse, and the ray coming out of the drop makes an angle $\theta$ with the perpendicular. As you can see from [Figure 11.51](#fig-11-51), this means that the refracted ray coming out of the drop is just a version of the reflected ray in [Figure 11.50](#fig-11-50) rotated by $\pi-2 \phi$. This means that it is rotated by
 $$
-\theta_{1}=(\pi-2 \phi)-(\pi-2 \theta)=2 \theta-2 \phi \tag{11.167} \label{eq-11-167}
+\theta_{1}=(\pi-2 \phi)-(\pi-2 \theta)=2 \theta-2 \phi \tag{11.165} \label{eq-11-165}
 $$
 
 from the original direction of the incoming light.
@@ -1606,7 +1608,7 @@ So where does the rainbow come from? The answer is that in addition to being ref
 
 Comparing [Figure 11.51](#fig-11-51), [Figure 11.53](#fig-11-53) and equation [11.165](#eq-11-165), it is clear that for this path the light is rotated by 
 $$
-\theta_{2}=2(\pi-2 \phi)-(\pi-2 \theta)=2 \theta+\pi-4 \phi \tag{11.168} \label{eq-11-168}
+\theta_{2}=2(\pi-2 \phi)-(\pi-2 \theta)=2 \theta+\pi-4 \phi \tag{11.166} \label{eq-11-166}
 $$
 
 And now here is the critical point. If we plot this $\theta_{2}$ versus $\theta$, the graph has a minimum! This is shown in [Figure 11.54](#fig-11-54).
@@ -1627,7 +1629,7 @@ $$
 &\text { incoming }\\
 &\text { energy between } \propto I_{i} d \theta\\
 &\theta \text { and } \theta+d \theta
- \tag{11.169} \label{eq-11-169}
+ \tag{11.167} \label{eq-11-167}
 \end{aligned}
 $$
 
@@ -1636,12 +1638,12 @@ $$
 \text { outgoing } \\
 =\quad \text { energy between } \quad \propto I_{o} d \theta_{\text {out }} \\
 \theta_{\text {out }} \text { and } \theta_{\text {out }}+d \theta_{\text {out }}
- \tag{11.170} \label{eq-11-170}
+ \tag{11.168} \label{eq-11-168}
 \end{gathered}
 $$
 
 $$
-I_{o} \propto \frac{I_{i} d \theta}{d \theta_{\text {out }}}=\frac{I_{i}}{\frac{d \theta_{\text {out }}}{d \theta}} \tag{11.171} \label{eq-11-171}
+I_{o} \propto \frac{I_{i} d \theta}{d \theta_{\text {out }}}=\frac{I_{i}}{\frac{d \theta_{\text {out }}}{d \theta}} \tag{11.169} \label{eq-11-169}
 $$
 
 When $d \theta_{\text {out }} / d \theta=0$, the intensity goes to infinity! The edge is infinitely more bright than the interior. That is why we see it!
@@ -1670,7 +1672,7 @@ We can now check this picture by seeing how it explains the second rainbow. As y
 
 Now the light ray is rotated by 
 $$
-\theta_{3}=3(\pi-2 \phi)-(\pi-2 \theta)=2 \theta+2 \pi-6 \phi \tag{11.172} \label{eq-11-172}
+\theta_{3}=3(\pi-2 \phi)-(\pi-2 \theta)=2 \theta+2 \pi-6 \phi \tag{11.170} \label{eq-11-170}
 $$
 
 This is shown, along with $\theta_{2}$, in the plot in [Figure 11.57](#fig-11-57). The minimum of $\theta_{3}$ is the position of the second rainbow. But now because the angle is greater than $\pi$, the light is reaching your eye from the side of the drop that is closer to you, and it is bending completely around.
@@ -1703,7 +1705,7 @@ $$
 \begin{aligned}
 &\frac{1}{v^{2}} \frac{\partial^{2}}{\partial t^{2}} \chi(r, t)=\vec{\nabla}^{2} \chi(r, t)=\vec{\nabla} \cdot \vec{\nabla} \chi(r, t) \\
 &=\vec{\nabla} \cdot(\vec{\nabla} r) \frac{\partial}{\partial r} \chi(r, t)=\vec{\nabla} \cdot(\vec{r} / r) \frac{\partial}{\partial r} \chi(r, t)
- \tag{11.173} \label{eq-11-173}
+ \tag{11.171} \label{eq-11-171}
 \end{aligned}
 $$
 
@@ -1712,20 +1714,20 @@ $$
 =(\vec{\nabla} \cdot \vec{r} / r) \frac{\partial}{\partial r} \chi(r, t)+(\vec{\nabla} r) \cdot(\vec{r} / r) \frac{\partial^{2}}{\partial r^{2}} \chi(r, t) \\
 =[(\vec{\nabla} \cdot \vec{r}) / r+\vec{r} \cdot \vec{\nabla}(1 / r)] \frac{\partial}{\partial r} \chi(r, t)+(\vec{r} / r) \cdot(\vec{r} / r) \frac{\partial^{2}}{\partial r^{2}} \chi(r, t) \\
 =\frac{2}{r} \frac{\partial}{\partial r} \chi(r, t)+\frac{\partial^{2}}{\partial r^{2}} \chi(r, t) .
- \tag{11.174} \label{eq-11-174}
+ \tag{11.172} \label{eq-11-172}
 \end{gathered}
 $$
 
 We can rewrite this in the following useful form: 
 $$
-\frac{1}{v^{2}} \frac{\partial^{2}}{\partial t^{2}} \chi(r, t)=\frac{1}{r} \frac{\partial^{2}}{\partial r^{2}} r \chi(r, t) . \tag{11.175} \label{eq-11-175}
+\frac{1}{v^{2}} \frac{\partial^{2}}{\partial t^{2}} \chi(r, t)=\frac{1}{r} \frac{\partial^{2}}{\partial r^{2}} r \chi(r, t) . \tag{11.173} \label{eq-11-173}
 $$
 
 Thus $r \chi(r, t)$ satisfies the one-dimensional wave equation.
 
 We can now solve the problem that we posed above. The solutions for $r\chi$ have the form $\sin (k r \pm \omega t)$ and $\cos (k r \pm \omega t)$, where $k=\omega / v$. Because the pressure at $r = R$ is $p_{0} \cos \omega t$, we are interested in the combinations $\cos (k r-k R-\omega t)$ and $\cos (k r-k R+\omega t)$. These describe waves going outward from and inward toward the origin respectively. The appropriate boundary condition at infinity is to take the outgoing wave, so that the disturbance is produced entirely by the speaker. Thus 
 $$
-\chi(r, t)=\frac{p_{0} R}{r} \cos (k r-k R-\omega t) . \tag{11.176} \label{eq-11-176}
+\chi(r, t)=\frac{p_{0} R}{r} \cos (k r-k R-\omega t) . \tag{11.174} \label{eq-11-174}
 $$
 
 The general features of the solution, [11.174](#eq-11-174), are easy to understand. The wave-fronts, along which the phase of oscillation is constant, are spheres centered about the origin, as they must be because of the rotational symmetry. The waves move out from the origin at speed $v$. As they move outward, their local intensity must decrease, because the same amount of energy is being spread over a larger area. This is the reason for the $1 / r$ in [11.174](#eq-11-174). If the amplitude falls as $1 / r$, the intensity of the wave falls as $1 / r^{2}$, as it must. Though the physics is clear, the precise form of this solution is deceptively simple. In two dimensions, for example, it is not possible to find a solution to an analogous problem using the functions that you know from high school. In two dimensions, the amplitude of the wave must decrease roughly as $1 / \sqrt{r}$. The solutions to the two-dimensional wave equation with this property are called Bessel functions. You will learn about them in more advanced courses.
@@ -1806,11 +1808,6 @@ $$
 \omega=2 \sqrt{\frac{T}{m a}} .
 $$
 
-Find the displacement for each of the beads. You can do this by solving for the displacement, $z_{j k}(t)$, of the bead whose horizontal position is 
-$$
-x=\frac{k L}{4}, \quad y=\frac{j L}{4}
-$$
-
 :::{figure} ../images/lt-33379-clipboard_e4c05c7ff895737b593e6875bd4af49b7.png
 :label: fig-11-60
 :enumerator: 11.60
@@ -1818,6 +1815,12 @@ $$
 
 A two-dimensional beaded string.
 :::
+
+Find the displacement for each of the beads. You can do this by solving for the displacement, $z_{j k}(t)$, of the bead whose horizontal position is 
+$$
+x=\frac{k L}{4}, \quad y=\frac{j L}{4}
+$$
+
 for all relevant $j$ and $k$. All displacements will be proportional to $d \cos \omega t$, so write your answer in the form of a table of the coefficients of $d \cos \omega t$ for each $j$ and $k$:
 
 ![An empty answer table with rows j = 1 to 3 and columns k = 1 to 4.](../images/lt-33380-clipboard_e9b0c4c9170288604b75eefcd5ba0f76c.png)
@@ -2051,6 +2054,7 @@ $$
 \begin{gathered}
 \psi_{x}(x, y, t)=\mp i e^{\pm i k x-i \omega t} \cosh [k(2 L-y)] , \\
 \psi_{y}(x, y, t)=e^{\pm i k x-i \omega t} \sinh [k(2 L-y)] ,
+ \tag{11.175} \label{eq-11-175}
 \end{gathered}
 $$
 
@@ -2068,7 +2072,7 @@ What boundary conditions are satisfied at the vertical boundaries, $x = 0$ and $
 
 Find the form of the displacements for the normal modes in this system. You may want to check that they satisfy $\vec{\nabla} \cdot \vec{\psi}=0$. Show that the dispersion relation for this system is 
 $$
-\omega^{2}=\left[\frac{\rho_{W}-\rho_{P}}{\rho_{W}+\rho_{P}} g k+\frac{k^{3} \tau_{S}}{\rho_{W}+\rho_{P}}\right] \tanh k L ,
+\omega^{2}=\left[\frac{\rho_{W}-\rho_{P}}{\rho_{W}+\rho_{P}} g k+\frac{k^{3} \tau_{S}}{\rho_{W}+\rho_{P}}\right] \tanh k L , \tag{11.176} \label{eq-11-176}
 $$
 
 where $\rho_{P}$ is the density of the paint-thinner, $\rho_{W}$ is the density of the water, and $\tau_{S}$ is the surface tension of the boundary between the water and the paint-thinner. **Hint:** You use an energy argument analogous to [11.127](#eq-11-127)-[11.137](#eq-11-137), and just discuss how the various contributions change when you go from [11.137](#eq-11-137) to [11.176](#eq-11-176).
@@ -2145,7 +2149,7 @@ Find $R$ and $T$.
 Consider a universe filled with material that has a nonzero conductivity, $\sigma$. That is, in this material, there is a current proportional to the electric field (Ohm’s law),
 
 $$
-\vec{J}(\vec{r}, t)=\sigma \vec{E}(\vec{r}, t) .
+\vec{J}(\vec{r}, t)=\sigma \vec{E}(\vec{r}, t) . \tag{11.177} \label{eq-11-177}
 $$
 
 We will assume that the material has no other electrical properties, in particular that there is no polarization or magnetization, and that no charge builds up anywhere, so that $\rho = 0$. Consider the propagation of a plane electromagnetic wave in this universe. Because this universe is perfectly space translation invariant and rotation invariant, and because (11.177) is linear, we would expect that there will be plane wave solutions in which the electric and magnetic fields are proportional to 
@@ -2248,7 +2252,7 @@ One of the problems with glass lenses is that the index of refraction of glass d
 
 Suppose that the indices of refraction of the two glasses are 
 $$
-n_{1}(\lambda)=n_{1}^{0}+\alpha_{1} \lambda, \quad n_{2}(\lambda)=n_{2}^{0}+\alpha_{2} \lambda .
+n_{1}(\lambda)=n_{1}^{0}+\alpha_{1} \lambda, \quad n_{2}(\lambda)=n_{2}^{0}+\alpha_{2} \lambda . \tag{11.178} \label{eq-11-178}
 $$
 
 What relation must be satisfied if the compound lens is to have a focal length that is independent of $\lambda$?
