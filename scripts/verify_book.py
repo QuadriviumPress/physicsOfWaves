@@ -1,4 +1,7 @@
-"""Structural checks for the converted MyST book."""
+"""Check the converted book against its outline and equation numbers.
+
+``myst-tools structure`` checks references, footnotes, images and leftovers.
+"""
 
 from __future__ import annotations
 
@@ -10,71 +13,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT_DIRS = ("chapters", "front", "back")
 
-# Source constructs MyST does not understand. Any of these reaching the
-# Markdown means a reader sees raw LaTeX on the page.
-LEFTOVERS = {
-    r"\\PageIndex": "unexpanded \\PageIndex counter",
-    r"\\(?:eq)?ref\{": "unresolved \\ref — should be a MyST link",
-    r"\$\\PageIndex": "unexpanded \\PageIndex counter",
-}
-
-
 def content_files() -> list[Path]:
     return [p for d in CONTENT_DIRS for p in sorted((ROOT / d).glob("*.md"))]
-
-
-def check_leftovers(errors: list[str]) -> None:
-    for path in content_files():
-        text = path.read_text(encoding="utf-8")
-        for pattern, why in LEFTOVERS.items():
-            n = len(re.findall(pattern, text))
-            if n:
-                errors.append(f"{path.name}: {n} × {why}")
-
-
-def check_references(errors: list[str]) -> None:
-    """Every internal link must have a target somewhere in the book."""
-    targets: set[str] = set()
-    links: list[tuple[str, str]] = []
-    for path in content_files():
-        text = path.read_text(encoding="utf-8")
-        targets.update(re.findall(r"\\label\{([^}]+)\}", text))
-        targets.update(re.findall(r"^:label: (\S+)$", text, re.M))
-        targets.update(re.findall(r"^label: (\S+)$", text, re.M))
-        targets.update(re.findall(r"^\((\S+)\)=$", text, re.M))
-        links += [
-            (path.name, m)
-            for m in re.findall(r"\]\(#([^)]+)\)", text)
-        ]
-    for name, target in links:
-        if target not in targets:
-            errors.append(f"{name}: link to #{target} has no target")
-
-
-def check_duplicate_labels(errors: list[str]) -> None:
-    seen: dict[str, str] = {}
-    for path in content_files():
-        text = path.read_text(encoding="utf-8")
-        found = re.findall(r"\\label\{([^}]+)\}", text) + re.findall(
-            r"^:label: (\S+)$", text, re.M
-        )
-        for label in found:
-            if label in seen:
-                errors.append(
-                    f"{path.name}: label {label} already defined in {seen[label]}"
-                )
-            seen[label] = path.name
-
-
-def check_footnotes(errors: list[str]) -> None:
-    """MyST drops a footnote definition nothing references."""
-    for path in content_files():
-        text = path.read_text(encoding="utf-8")
-        defs = re.findall(r"^\[\^([\w.-]+)\]:", text, re.M)
-        refs = re.findall(r"\[\^([\w.-]+)\]", text)
-        for note in defs:
-            if refs.count(note) <= 1:
-                errors.append(f"{path.name}: footnote [^{note}] has no marker")
 
 
 def check_structure(errors: list[str]) -> None:
@@ -195,22 +135,9 @@ def check_equation_cites(errors: list[str]) -> None:
                 )
 
 
-def check_images(errors: list[str]) -> None:
-    for path in content_files():
-        text = path.read_text(encoding="utf-8")
-        for rel in re.findall(r":::\{figure\}\s+\.\./images/(\S+)", text):
-            if not (ROOT / "images" / rel).exists():
-                errors.append(f"{path.name}: missing image {rel}")
-
-
 def main() -> int:
     errors: list[str] = []
     check_structure(errors)
-    check_leftovers(errors)
-    check_references(errors)
-    check_duplicate_labels(errors)
-    check_footnotes(errors)
-    check_images(errors)
     check_equation_cites(errors)
 
     if errors:
