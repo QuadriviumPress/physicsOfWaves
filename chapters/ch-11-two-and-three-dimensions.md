@@ -89,7 +89,7 @@ Equations [11.7](#eq-11-7) and [11.8](#eq-11-8) are the complete solution to the
 
 ### Difference between One and Two Dimensions
 
-![Figure](../images/lt-33064-clipboard_e92415c95d1897f439c87351b8b341ab6.png)11-1
+![Program icon](../images/lt-33064-clipboard_e92415c95d1897f439c87351b8b341ab6.png)11-1
 
 So far, our analysis has been essentially the same in two dimensions as it was in one. The next step, though, is very different. In the one-dimensional case, where the normal modes are $e^{\pm i k x}$, there are only two modes with any given value of $\omega^{2}$. Thus, no matter what the boundary conditions are, we only have to worry about superposing two modes at a time. But in the two-dimensional case, there are a continuously infinite number of solutions to [11.8](#eq-11-8) for any $\omega$, because you can lower $k_{x}$ and compensate by raising $k_{y}$. Thus a normal mode of the finite two-dimensional system with no damping (which is just some solution in which all the beads oscillate in phase with the same $\omega$) may be a linear combination of an infinite number of the nice simple space translation invariant modes of the infinite system.
 
@@ -174,7 +174,7 @@ Now because the system is continuous, the integers $n$ and $n^{\prime}$ run from
 
 ### Three Dimensions
 
-The beaded mesh cannot be extended to three dimensions because there is no transverse direction. But a system of masses connected by elastic rods can be three-dimensional, and indeed, this sort of system is a good model of an elastic solid. This system is rather complicated because each mass can move in all three directions. A two-dimensional version of this is illustrated in [Figure 11.3](#fig-11-3). This system is the same as [Figure 11.1](#fig-11-1) except that the strings have been replaced by light, elastic rods, so that the system is in equilibrium even without the frame. Now we are interested in the oscillations of this system **in the plane of the paper.** Compared to [Figure 11.1](#fig-11-1), this system has twice as many degrees of freedom, because each block can move in both the $x$ and $y$ directions, while in [Figure 11.1](#fig-11-1), the blocks moved only
+The beaded mesh cannot be extended to three dimensions because there is no transverse direction. But a system of masses connected by elastic rods can be three-dimensional, and indeed, this sort of system is a good model of an elastic solid. This system is rather complicated because each mass can move in all three directions. A two-dimensional version of this is illustrated in [Figure 11.3](#fig-11-3). This system is the same as [Figure 11.1](#fig-11-1) except that the strings have been replaced by light, elastic rods, so that the system is in equilibrium even without the frame. Now we are interested in the oscillations of this system **in the plane of the paper.** Compared to [Figure 11.1](#fig-11-1), this system has twice as many degrees of freedom, because each block can move in both the $x$ and $y$ directions, while in [Figure 11.1](#fig-11-1), the blocks moved only in the $z$ direction. This means that we cannot use space translation invariance alone, even to determine the modes of the infinite system.
 
 :::{figure} ../images/lt-33065-clipboard_ea7446d0106806389f70eed624d34522a.png
 :label: fig-11-3
@@ -183,7 +183,6 @@ The beaded mesh cannot be extended to three dimensions because there is no trans
 
 A two-dimensional solid, with masses connected by elastic rods.
 :::
-in the $z$ direction. This means that we cannot use space translation invariance alone, even to determine the modes of the infinite system.
 
 For each value of $\vec{k}$, there will be four modes rather than the usual two. We would have to do some matrix analysis to see which combinations of $x$ and $y$ motion were actually the normal modes. We will not do this in general, but will discuss it briefly in the continuum limit, to remind you of some physics that is important for fields like geology.
 
@@ -288,7 +287,7 @@ The $\alpha$ and $\beta$ in [11.30](#eq-11-30) run over all the transmitted and 
 
 ### Snell’s Law — the Translation Invariant Boundary
 
-![Figure](../images/lt-33099-clipboard_efff697574e54189547410113bfaa02ef.png) 11-2
+![Program icon](../images/lt-33099-clipboard_efff697574e54189547410113bfaa02ef.png) 11-2
 
 As far as we know from considerations of the physics at $\pm \infty$, the reflected and transmitted waves could be a complicated superposition of an infinite number of plane waves going in various directions away from the boundary. In fact, if the boundary were irregularly shaped, that is exactly what we would expect. It is the fact that the boundary, $x = 0$, is itself invariant under space translations in the $y$ direction that allows us to cut down the infinite number of parameters in [11.30](#eq-11-30) to only two. Because translations in the $y$ direction leave the whole system invariant, **including the boundary**, we can find solutions in which all the components have the same irreducible $y$ dependence. If the incoming wave is proportional to 
 $$
@@ -393,7 +392,7 @@ You can see from [11.48](#eq-11-48) and [11.49](#eq-11-49) that we can adjust th
 :::{figure} ../images/lt-33102-clipboard_ec4b1d238b691607c9b07eda2e3731165.png
 :label: fig-11-7
 :enumerator: 11.7
-:alt: Lines of constant \psi=1 for a system with refraction but no reflection.
+:alt: Lines of constant ψ=1 for a system with refraction but no reflection.
 
 Lines of constant $\psi=1$ for a system with refraction but no reflection.
 :::
@@ -477,16 +476,15 @@ Incidentally, this is the same reason that the sky is blue. Blue light is scatte
 
 ### Total Internal Reflection
 
-The situation in which the wave comes from a region of large $|\vec{k}|$ into a region of smaller $|\vec{k}|$ has another feature that is surprising and very useful. This situation is depicted in [Figure 11.9](#fig-11-9) for a system with no reflection. For small $\theta$, as shown in [Figure 11.9](#fig-11-9), this looks rather
-
 :::{figure} ../images/lt-33104-clipboard_ef5c3cb7a6613e4021bb299de6ec8cfc5.png
 :label: fig-11-9
 :enumerator: 11.9
-:alt: Lines of constant \psi=1 for n^{\prime} < n.
+:alt: Lines of constant ψ=1 for n′ < n.
 
 Lines of constant $\psi=1$ for $n^{\prime} < n$.
 :::
-like [Figure 11.7](#fig-11-7), except that the wave is refracted away from the perpendicular to the surface instead of toward it. But suppose that the angle $\theta$ is large, satisfying 
+
+The situation in which the wave comes from a region of large $|\vec{k}|$ into a region of smaller $|\vec{k}|$ has another feature that is surprising and very useful. This situation is depicted in [Figure 11.9](#fig-11-9) for a system with no reflection. For small $\theta$, as shown in [Figure 11.9](#fig-11-9), this looks rather like [Figure 11.7](#fig-11-7), except that the wave is refracted away from the perpendicular to the surface instead of toward it. But suppose that the angle $\theta$ is large, satisfying 
 $$
 n \sin \theta / n^{\prime}>1 . \tag{11.61} \label{eq-11-61}
 $$
@@ -685,7 +683,7 @@ $$
 
 While the general case is more complicated than this, we will use [11.81](#eq-11-81) for illustration. The instructive thing about Chladni plates, as we will see, is not what is happening at the edges, but what is happening in the middle!
 
-The general solution to this forced oscillation problem is not easy to write down. However, we are primarily interested in the resonances. Those are the modes of free oscillation of
+The general solution to this forced oscillation problem is not easy to write down. However, we are primarily interested in the resonances. Those are the modes of free oscillation of the plate (subject to the boundary condition [11.81](#eq-11-81)) that can be excited by the driving force. These will be those modes that have nonzero values of the displacement at the origin.
 
 :::{figure} ../images/lt-33109-clipboard_e0a2b4b3f8b72aa0adb87922d4adf4949.png
 :label: fig-11-14
@@ -694,7 +692,6 @@ The general solution to this forced oscillation problem is not easy to write dow
 
 Shear.
 :::
-the plate (subject to the boundary condition [11.81](#eq-11-81)) that can be excited by the driving force. These will be those modes that have nonzero values of the displacement at the origin.
 
 The relevant free oscillation modes of the plate have the form<sup>5 </sup>
 $$
@@ -737,7 +734,7 @@ so the Chladni sand pattern looks like the diagram in [Figure 11.15](#fig-11-15)
 :::{figure} ../images/lt-33110-clipboard_e7782014a6a4e34048ca3f1cb71a93a9c.png
 :label: fig-11-15
 :enumerator: 11.15
-:alt: The Chladni pattern for the mode \left(n_{x}, n_{y}\right)=(1,0).
+:alt: The Chladni pattern for the mode (nₓ, n_y)=(1,0).
 
 The Chladni pattern for the mode $\left(n_{x}, n_{y}\right)=(1,0)$.
 :::
@@ -835,7 +832,7 @@ _________________
 
 Generically, a “waveguide” is a device that forces a traveling wave to propagate only where you want it to go. Typically, a waveguide is some kind of tube that allows the wave disturbance to propagate in one direction while confining it in the other directions. In this section, we will discuss the case of straight wave guides with simple uniform cross sections. The really interesting physics occurs when the width of the waveguide is not much larger than the wavelength of the wave. Then, as we will see, the physics of the waveguide has a dramatic effect on the propagation of the wave.
 
-The simplest situation to discuss is the case of transverse oscillations of a membrane in the form of an infinite strip, as shown in [Figure 11.20](#fig-11-20). Consider a membrane with surface
+The simplest situation to discuss is the case of transverse oscillations of a membrane in the form of an infinite strip, as shown in [Figure 11.20](#fig-11-20). Consider a membrane with surface mass density $\rho_{s}$ and surface tension $T_{s}$, stretched in an infinite strip in the $x$-$y$ plane between $y = 0$ and $y = \ell$ and from $x = -\infty$ to $\infty$. The edges, at $y = 0$ and $y = \ell$ are held fixed in the plane. We are interested in the oscillations of the interior of the strip up and down out of the plane.
 
 :::{figure} ../images/lt-33115-clipboard_ef9af3be1811c7fc090ff42a492c1ec97.png
 :label: fig-11-20
@@ -844,7 +841,6 @@ The simplest situation to discuss is the case of transverse oscillations of a me
 
 A section of an infinite strip of stretched membrane that acts as a waveguide.
 :::
-mass density $\rho_{s}$ and surface tension $T_{s}$, stretched in an infinite strip in the $x$-$y$ plane between $y = 0$ and $y = \ell$ and from $x = -\infty$ to $\infty$. The edges, at $y = 0$ and $y = \ell$ are held fixed in the plane. We are interested in the oscillations of the interior of the strip up and down out of the plane.
 
 This is a job for separation of variables. We can look for modes of this system which are products of a function of $x$ and a function of $y$. In particular, we can satisfy the boundary conditions at $y = 0$ by combining two modes of the infinite system, 
 $$
@@ -900,8 +896,6 @@ $$
 \frac{k_{x}}{\sqrt{k_{x}^{2}+k_{y}^{2}}}=\frac{k_{x}}{\sqrt{k_{x}^{2}+\left(\omega_{n} / v\right)^{2}}} , \tag{11.105} \label{eq-11-105}
 $$
 
-because it has to go that much farther as it bounces back and forth to move a given distance in $x$, as illustrated in [Figure 11.21](#fig-11-21). In fact, the phase velocity of the zig-zag waves for fixed
-
 :::{figure} ../images/lt-33116-clipboard_e900004bdf48ef43c631e7e9ae232ed3a.png
 :label: fig-11-21
 :enumerator: 11.21
@@ -909,7 +903,8 @@ because it has to go that much farther as it bounces back and forth to move a gi
 
 A zig-zag wave in the waveguide.
 :::
-$n$, $\omega / k_{x}$, is actually **larger** than $v$ by the factor, [11.105](#eq-11-105), rather than smaller, 
+
+because it has to go that much farther as it bounces back and forth to move a given distance in $x$, as illustrated in [Figure 11.21](#fig-11-21). In fact, the phase velocity of the zig-zag waves for fixed $n$, $\omega / k_{x}$, is actually **larger** than $v$ by the factor, [11.105](#eq-11-105), rather than smaller, 
 $$
 v_{n \phi}=\frac{\omega}{k_{x}}=v \frac{\sqrt{k_{x}^{2}+\left(\omega_{n} / v\right)^{2}}}{k_{x}} . \tag{11.106} \label{eq-11-106}
 $$
@@ -1250,15 +1245,13 @@ Technically, what “thin” means in this context is that if a narrow beam of l
 
 Thin Spherical Lenses
 
-In Chapter 11, we derive the formula for the angular change in a narrow (we are ignoring diffraction) beam of light due to a prism. The analysis uses the geometrical construction
-
 :::{figure} ../images/lt-33305-clipboard_eabc4c24b82f53375bbd14f06d2492528.png
 :label: fig-11-26
 :enumerator: 11.26
-:alt: shown in [Figure 11.26](#fig-11-26) and gives
-
-shown in [Figure 11.26](#fig-11-26) and gives
+:alt: A ray bends at both faces of a triangular prism with apex angle φ. Its total deflection δ is marked where the extended incoming and outgoing rays meet.
 :::
+
+In Chapter 11, we derive the formula for the angular change in a narrow (we are ignoring diffraction) beam of light due to a prism. The analysis uses the geometrical construction shown in [Figure 11.26](#fig-11-26) and gives
 $$
 \begin{gathered}
 \delta=\theta_{\text {in }}+\theta_{\text {out }}-\theta_{1}-\theta_{2} \\
@@ -1284,24 +1277,23 @@ $$
 :::{figure} ../images/lt-33306-clipboard_e26301ac77bc7c29ce09446d559b4822b.png
 :label: fig-11-27
 :enumerator: 11.27
-:alt: More often, the lens is curved on both sides. If the radii are r_{1} and r_{2}, the result looks like [Figure 11.28](#fig-11-28). [Figure 11.28](#fig-11-28) shows the beam at the very tip of the lens for convenience, but as
-
-More often, the lens is curved on both sides. If the radii are $r_{1}$ and $r_{2}$, the result looks like [Figure 11.28](#fig-11-28). [Figure 11.28](#fig-11-28) shows the beam at the very tip of the lens for convenience, but as
+:alt: A lens flat on its left side and curved with radius r₁ on its right. A horizontal ray at height h meets the curved surface, where the tangent and the radius both make the angle θ₁.
 :::
+
+More often, the lens is curved on both sides. If the radii are $r_{1}$ and $r_{2}$, the result looks like [Figure 11.28](#fig-11-28). [Figure 11.28](#fig-11-28) shows the beam at the very tip of the lens for convenience, but as the previous diagram should make clear, $\theta_{1}+\theta_{2}$ is the “effective prism” angle for any $h$. The figure also exaggerates the curvature of the two sides, so that the lens pictured is not really “thin.” A thin lens looks more like [Figure 11.29](#fig-11-29). This is important because if the lens is fat, the height $h$ is not very well-defined because if the light inside the lens is not horizontal, we might have one $h$ where the light enters the lens and a very different $h$ where it comes out. But if the lens is thin and if the light rays are not too far from the perpendicular, this ambiguity in $h$ can be ignored just like other corrections to small angle relations (like $\sin \theta \approx \theta$).
+
 :::{figure} ../images/lt-33307-clipboard_eb1e965bf2cbc037fd422251897e5e31e.png
 :label: fig-11-28
 :enumerator: 11.28
-:alt: the previous diagram should make clear, $\theta_{1}+\theta_{2}$ is the “effective prism” angle for any $h$. The figure also exaggerates the curvature of the two sides, so that the lens pictured is not really “thin.” A thin lens looks more like [Figure 11.29](#fig-11-29). This is important because if the lens is fat, the height $h$ is not very well-defined because if the light inside the lens is not horizontal, we might have one $h$ where the light enters the lens and a very different $h$ where it comes out. But if the lens is thin and if the light rays are not too far from the perpendicular, this ambiguity in
-
-the previous diagram should make clear, $\theta_{1}+\theta_{2}$ is the “effective prism” angle for any $h$. The figure also exaggerates the curvature of the two sides, so that the lens pictured is not really “thin.” A thin lens looks more like [Figure 11.29](#fig-11-29). This is important because if the lens is fat, the height $h$ is not very well-defined because if the light inside the lens is not horizontal, we might have one $h$ where the light enters the lens and a very different $h$ where it comes out. But if the lens is thin and if the light rays are not too far from the perpendicular, this ambiguity in
+:alt: A lens curved on both sides with radii r₁ and r₂. At its tip, a height h above the axis, the two surfaces tilt from the vertical by θ₁ and θ₂.
 :::
+
 :::{figure} ../images/lt-33308-clipboard_e116ff60a41ad5eaccd25f5a5e512a4f2.png
 :label: fig-11-29
 :enumerator: 11.29
-:alt: h can be ignored just like other corrections to small angle relations (like \sin \theta \approx \theta).
-
-$h$ can be ignored just like other corrections to small angle relations (like $\sin \theta \approx \theta$).
+:alt: Outline of a tall, very thin lens curved on both sides.
 :::
+
 Putting together the geometry from [Figure 11.28](#fig-11-28) with the formula for $\delta$ in a prism, we get the constant $f$ for a thin spherical lens: 
 $$
 \begin{gathered}
@@ -1318,26 +1310,24 @@ $$
 
 This is called the “lens-maker’s formula”
 
+A lens of this kind focuses parallel rays of light, as shown in [Figure 11.30](#fig-11-30). This works because $\delta \approx h / f$ as shown in [Figure 11.31](#fig-11-31). Parallel rays at any angle are focused onto a “focal plane” a distance $f$ from the lens as shown in [Figure 11.32](#fig-11-32). The analytical way of explaining how this works is to note that the difference in the slopes of the rays on the two sides of the lens is proportional to the height. Thus in this case, because the slopes on one side are the same, the difference in slopes on the other side is proportional to the difference in height, and that means that they all come together at the same $x$.
+
 :::{figure} ../images/lt-33309-clipboard_eff2fd4d5c922892cab3aca929af49136.png
 :label: fig-11-30
 :enumerator: 11.30
-:alt: A lens of this kind focuses parallel rays of light, as shown in [Figure 11.30](#fig-11-30). This works because $\delta \approx h / f$ as shown in [Figure 11.31](#fig-11-31). Parallel rays at any angle are focused onto a “focal plane” a distance $f$ from the lens as shown in [Figure 11.32](#fig-11-32). The analytical way of explaining how this works is to note that the difference in the slopes of the rays on the two
-
-A lens of this kind focuses parallel rays of light, as shown in [Figure 11.30](#fig-11-30). This works because $\delta \approx h / f$ as shown in [Figure 11.31](#fig-11-31). Parallel rays at any angle are focused onto a “focal plane” a distance $f$ from the lens as shown in [Figure 11.32](#fig-11-32). The analytical way of explaining how this works is to note that the difference in the slopes of the rays on the two
+:alt: Five horizontal parallel rays pass through a convex lens, cross at one point a distance f beyond it, and spread apart again.
 :::
+
 :::{figure} ../images/lt-33310-clipboard_e2acabd26d220d60335ae4967be0868ac.png
 :label: fig-11-31
 :enumerator: 11.31
-:alt: ![Figure](../images/lt-33311-clipboard_e1c78d59e075e1a0061ad979fdb78e882.png)
-
-![Figure](../images/lt-33311-clipboard_e1c78d59e075e1a0061ad979fdb78e882.png)
+:alt: A ray entering a convex lens parallel to the axis at height h bends by the angle δ and crosses the axis a distance f beyond the lens.
 :::
-:::{figure} ../images/book-fig-11-32.png
+
+:::{figure} ../images/lt-33311-clipboard_e1c78d59e075e1a0061ad979fdb78e882.png
 :label: fig-11-32
 :enumerator: 11.32
-:alt: sides of the lens is proportional to the height. Thus in this case, because the slopes on one side are the same, the difference in slopes on the other side is proportional to the difference in height, and that means that they all come together at the same x.
-
-sides of the lens is proportional to the height. Thus in this case, because the slopes on one side are the same, the difference in slopes on the other side is proportional to the difference in height, and that means that they all come together at the same $x$.
+:alt: Parallel rays tilted upward pass through a convex lens and meet at a point above the axis in the focal plane, a distance f beyond the lens.
 :::
 
 Another way to see that this focusing must work is illustrated in $Figures \text { } 11.33$ and $11.34$. Note that if the parallel rays are coming in at an angle $\delta_{i}$, the ray a distance $h_{i}=\delta f$ above the center of the lens is bent to the horizontal, as shown in [Figure 11.33](#fig-11-33) with the solid line. Then for the rays on either side of that ray (shown as dashed lines), because the dependence of the bending on the height in the lens is linear, the total angular bend, $\delta_{i}+\delta_{o}$ is $f$ multiplied by the total distance from the center, $h_{i}+h_{o}$, but then $h_{o}=\delta_{o} f$, which is the condition for focusing. This is illustrated in [Figure 11.34](#fig-11-34).
@@ -1345,44 +1335,41 @@ Another way to see that this focusing must work is illustrated in $Figures \text
 :::{figure} ../images/lt-33312-clipboard_e1b5ce1dccffba4a91d9fb96daa71e29e.png
 :label: fig-11-33
 :enumerator: 11.33
-:alt: ![Figure](../images/lt-33313-clipboard_e81d076109f07fbae018e8375ae74ac2d.png)
-
-![Figure](../images/lt-33313-clipboard_e81d076109f07fbae018e8375ae74ac2d.png)
+:alt: Tilted parallel rays enter a convex lens at angle δᵢ. The solid ray at height hᵢ leaves horizontally, and the dashed rays cross it in the focal plane at distance f.
 :::
-:::{figure} ../images/book-fig-11-34.png
+
+:::{figure} ../images/lt-33313-clipboard_e81d076109f07fbae018e8375ae74ac2d.png
 :label: fig-11-34
 :enumerator: 11.34
-:alt: For a bundle of parallel rays at any angle, you can determine where they hit the focal plane by tracing any ray, the easiest being the one through the center of the lens, which is not bent at all, as shown in [Figure 11.35](#fig-11-35). The parallel rays (a part of a plane wave — we know this is impossible, but we are ignoring diffraction) can be thought of as coming from a point source at infinity. If there is a point source closer to the lens, it focuses farther away. Now play with the animation LENS.EXE.
+:alt: Two solid rays from a tilted parallel bundle cross in the focal plane. The upper ray strikes the lens at height hᵢ + hₒ and bends through δᵢ + δₒ.
+:::
 
 For a bundle of parallel rays at any angle, you can determine where they hit the focal plane by tracing any ray, the easiest being the one through the center of the lens, which is not bent at all, as shown in [Figure 11.35](#fig-11-35). The parallel rays (a part of a plane wave — we know this is impossible, but we are ignoring diffraction) can be thought of as coming from a point source at infinity. If there is a point source closer to the lens, it focuses farther away. Now play with the animation LENS.EXE.
-:::
 
 :::{figure} ../images/lt-33314-clipboard_e777501e06303f18e5ab9445dead9c06c.png
 :label: fig-11-35
 :enumerator: 11.35
-:alt: To find the relation between d_{1} and d_{2}, consider the diagram in [Figure 11.37](#fig-11-37) — the sum of the angles of deflection on the two sides equals \delta:
-
-To find the relation between $d_{1}$ and $d_{2}$, consider the diagram in [Figure 11.37](#fig-11-37) — the sum of the angles of deflection on the two sides equals $\delta$:
+:alt: Parallel rays tilted downward focus at a distance f beyond a convex lens. The bold ray through the center of the lens is not bent.
 :::
-$$
-\delta_{1}+\delta_{2}=\delta \tag{11.151} \label{eq-11-151}
-$$
 
 :::{figure} ../images/lt-33315-clipboard_e9a376e13127f0e2e17865c4ff9235811.png
 :label: fig-11-36
 :enumerator: 11.36
-:alt: ![Figure](../images/lt-33316-clipboard_e7b7f44b5ee3948bd7aec2f6b3d1be8bb.png)
-
-![Figure](../images/lt-33316-clipboard_e7b7f44b5ee3948bd7aec2f6b3d1be8bb.png)
+:alt: Rays from a point on the axis a distance d₁ before a convex lens converge to a point a distance d₂ after it.
 :::
-:::{figure} ../images/book-fig-11-37.png
+
+:::{figure} ../images/lt-33316-clipboard_e7b7f44b5ee3948bd7aec2f6b3d1be8bb.png
 :label: fig-11-37
 :enumerator: 11.37
-:alt: which for small angles is equivalent to
-
-which for small angles is equivalent to
+:alt: A ray from a point source at distance d₁ rises at angle δ₁ to height h on a convex lens, then descends at angle δ₂ to the axis at distance d₂.
 :::
 
+To find the relation between $d_{1}$ and $d_{2}$, consider the diagram in [Figure 11.37](#fig-11-37) — the sum of the angles of deflection on the two sides equals $\delta$:
+$$
+\delta_{1}+\delta_{2}=\delta \tag{11.151} \label{eq-11-151}
+$$
+
+which for small angles is equivalent to
 $$
 \frac{h}{d_{1}}+\frac{h}{d_{2}}=\frac{h}{f} \tag{11.152} \label{eq-11-152}
 $$
@@ -1394,23 +1381,21 @@ $$
 
 This is called the “thin lens formula.”
 
-So far, we have discussed “converging” or “convex” lenses for which $f$ is positive, but there are also “diverging” or “concave” lenses, for which $f$ is negative. In this case, parallel rays are not focused, but defocused, and appear to diverge from a plane a distance −$f$ (which is a positive number) beyond the lens, as shown in Figure $11.38$: The point from which the
+So far, we have discussed “converging” or “convex” lenses for which $f$ is positive, but there are also “diverging” or “concave” lenses, for which $f$ is negative. In this case, parallel rays are not focused, but defocused, and appear to diverge from a plane a distance −$f$ (which is a positive number) beyond the lens, as shown in Figure $11.38$: The point from which the outgoing rays diverge is called a “virtual image.” In this case it is a virtual image of the point at infinity. Shown in [Figure 11.39](#fig-11-39) is the effect of a concave lens on a point source. Again there is a virtual image. Here the thin lens formula is still satisfied, but both $f$ and $d_{2}$ are negative.
 
 :::{figure} ../images/lt-33317-clipboard_ebf219d6f2a48bb787418ab3d9fb5ccc6.png
 :label: fig-11-38
 :enumerator: 11.38
-:alt: outgoing rays diverge is called a “virtual image.” In this case it is a virtual image of the point at infinity. Shown in [Figure 11.39](#fig-11-39) is the effect of a concave lens on a point source. Again there is a virtual image. Here the thin lens formula is still satisfied, but both f and d_{2} are negative.
-
-outgoing rays diverge is called a “virtual image.” In this case it is a virtual image of the point at infinity. Shown in [Figure 11.39](#fig-11-39) is the effect of a concave lens on a point source. Again there is a virtual image. Here the thin lens formula is still satisfied, but both $f$ and $d_{2}$ are negative.
+:alt: Horizontal parallel rays spread apart after a concave lens. Dashed extensions meet at a point a distance −f before the lens.
 :::
+
 :::{figure} ../images/lt-33318-clipboard_eeda60b0834fe93e8c169c0fc39731981.png
 :label: fig-11-39
 :enumerator: 11.39
-:alt: ### Images
+:alt: Rays from a point source at distance d₁ spread further after a concave lens. Dashed extensions meet at a closer point, a distance −d₂ before the lens.
+:::
 
 ### Images
-:::
-The focusing property of a lens can be used to project an image of an object on a surface, as shown in [Figure 11.40](#fig-11-40). What is happening is that light fanning out from each point on
 
 :::{figure} ../images/lt-33319-clipboard_e5ad44c326e9120f541f44b5a2ecbe9c6.png
 :label: fig-11-40
@@ -1418,7 +1403,7 @@ The focusing property of a lens can be used to project an image of an object on 
 :alt: Rays from a point on the object converge through a convex lens to a point on the screen. The lens separates distances d₁ and d₂.
 :::
 
-the object is focused back to a single point on the screen. As in $Figures \text { } 11.36$ and $11.37$, the distances satisfy the thin lens formula, 
+The focusing property of a lens can be used to project an image of an object on a surface, as shown in [Figure 11.40](#fig-11-40). What is happening is that light fanning out from each point on the object is focused back to a single point on the screen. As in $Figures \text { } 11.36$ and $11.37$, the distances satisfy the thin lens formula, 
 $$
 \frac{1}{d_{1}}+\frac{1}{d_{2}}=\frac{1}{f} \tag{11.154} \label{eq-11-154}
 $$
@@ -1435,49 +1420,48 @@ Notice that [11.153](#eq-11-153) implies that neither $d_{1}$ nor $d_{2}$ can be
 :::{figure} ../images/lt-33320-clipboard_e530b0dec21b172fdba53f6b2a55d8b97.png
 :label: fig-11-41
 :enumerator: 11.41
-:alt: The image formation illustrated in [Figure 11.40](#fig-11-40) is what happens in a camera, and in your own eyeball. The lens focuses light from outside points onto points on the film, or your retina. Of course, the retina is not actually a plane. For the same reason, your eye lens is not a spherical lens, but some more complicated shape instead. The ray tracing has been done by evolution, however, so that objects in a plane get focused properly onto the retina.
+:alt: An upright object stands close to a convex lens at distance d₁. The diverging rays trace back to a larger upright virtual image at distance −d₂ on the same side.
+:::
 
 The image formation illustrated in [Figure 11.40](#fig-11-40) is what happens in a camera, and in your own eyeball. The lens focuses light from outside points onto points on the film, or your retina. Of course, the retina is not actually a plane. For the same reason, your eye lens is not a spherical lens, but some more complicated shape instead. The ray tracing has been done by evolution, however, so that objects in a plane get focused properly onto the retina.
-:::
+
 Because the distance from your eye lens to your retina is fixed by the geometry of your eye, you must be able to adjust the shape of your lens. By doing so, you can change the focal length of your lens and thus change the distance at which points are perfectly in focus (this is called “accommodation”).
 
-The formation of an image on your retina is illustrated in the diagram in [Figure 11.42](#fig-11-42). Again as in [Figure 11.40](#fig-11-40) the image is upside down. You cannot focus on objects that are too
+The formation of an image on your retina is illustrated in the diagram in [Figure 11.42](#fig-11-42). Again as in [Figure 11.40](#fig-11-40) the image is upside down. You cannot focus on objects that are too close to your eye lens because the amount of accommodation you can do is limited. If you bring the object closer than the smallest focal length your eye lens can produce, the real image is beyond your retina, and the object will look fuzzy, as shown in [Figure 11.43](#fig-11-43).
 
 :::{figure} ../images/lt-33328-clipboard_e60c4c06e78a58fa92ed83244628acdbd.png
 :label: fig-11-42
 :enumerator: 11.42
-:alt: close to your eye lens because the amount of accommodation you can do is limited. If you bring the object closer than the smallest focal length your eye lens can produce, the real image is beyond your retina, and the object will look fuzzy, as shown in [Figure 11.43](#fig-11-43).
-
-close to your eye lens because the amount of accommodation you can do is limited. If you bring the object closer than the smallest focal length your eye lens can produce, the real image is beyond your retina, and the object will look fuzzy, as shown in [Figure 11.43](#fig-11-43).
+:alt: Rays from an upright object pass through the eye lens and focus to a smaller inverted image on the retina.
 :::
+
 :::{figure} ../images/lt-33327-clipboard_e2d691372d720aba944ebf5272090f20d.png
 :label: fig-11-43
 :enumerator: 11.43
-:alt: A magnifying glass works by allowing you to produce a larger image of the object on your retina. It does this in two ways, both of which are illustrated in the diagram in [Figure 11.44](#fig-11-44) (with fewer light rays shown now because the diagrams are getting too busy).
+:alt: An object close to the eye. Rays from each of its points reach the retina before converging, so the image is spread out and blurred.
+:::
 
 A magnifying glass works by allowing you to produce a larger image of the object on your retina. It does this in two ways, both of which are illustrated in the diagram in [Figure 11.44](#fig-11-44) (with fewer light rays shown now because the diagrams are getting too busy).
-:::
+
 :::{figure} ../images/lt-33326-clipboard_ed78ac76e2e4c7372405557578d8c178e.png
 :label: fig-11-44
 :enumerator: 11.44
-:alt: Obviously, the image is larger. But note also that the magnifying glass changes the amount of accommodation required by your eye lens. Your eye is actually focusing on the virtual image which is much farther away, and that is easier. Thus when you look at an object in a magnifying glass, you can bring it much closer to your eye than you could without the glass. This further increases the magnifying effect, because closer objects look bigger. In this diagram you can also see a third salutary effect of the magnifying glass — more of the light from the object reaches your eye.
+:alt: A magnifying glass between an object and the eye lens. The rays appear to come from a larger, more distant virtual image and form an inverted image on the retina.
+:::
 
 Obviously, the image is larger. But note also that the magnifying glass changes the amount of accommodation required by your eye lens. Your eye is actually focusing on the virtual image which is much farther away, and that is easier. Thus when you look at an object in a magnifying glass, you can bring it much closer to your eye than you could without the glass. This further increases the magnifying effect, because closer objects look bigger. In this diagram you can also see a third salutary effect of the magnifying glass — more of the light from the object reaches your eye.
-:::
-One of the magnifying effects of a lens can be obtained without a lens in a very simple way — with a pinhole. If you look at a nearby object through a pinhole, you can bring it
 
-much closer to your eye. The reason is that only a narrow beam of light gets through the pinhole from each point on the object you are looking at, so not much focusing is required. The size of the image on your retina is not increased when you look at the object through a pinhole at the same distance as without the pinhole, but with the pinhole, you can bring it much closer to your eye without fuzziness, and therefore you make it appear bigger.
+One of the magnifying effects of a lens can be obtained without a lens in a very simple way — with a pinhole. If you look at a nearby object through a pinhole, you can bring it much closer to your eye. The reason is that only a narrow beam of light gets through the pinhole from each point on the object you are looking at, so not much focusing is required. The size of the image on your retina is not increased when you look at the object through a pinhole at the same distance as without the pinhole, but with the pinhole, you can bring it much closer to your eye without fuzziness, and therefore you make it appear bigger.
 
 You may also have played with pinhole cameras, in which you form an image on a screen in a dark box without a lens, as shown in [Figure 11.45](#fig-11-45).
 
 :::{figure} ../images/lt-33324-clipboard_e9c68caafb2ba137339eb1207ed832bda.png
 :label: fig-11-45
 :enumerator: 11.45
-:alt: One disadvantage to a pinhole camera is that you need a very bright object. You throw away most of the light coming from the object. You can get more light by making the pinhole larger, but that makes the image fuzzier. Actually, however, you cannot make the pinhole too small anyway. Ultimately, as we will see in chapter 13, diffraction limits the resolution of a pinhole camera. If you try to make the image very sharp by making the pinhole very tiny, the beam you get inside the camera will be spread by diffraction. The best you can do is choose
-
-One disadvantage to a pinhole camera is that you need a very bright object. You throw away most of the light coming from the object. You can get more light by making the pinhole larger, but that makes the image fuzzier. Actually, however, you cannot make the pinhole too small anyway. Ultimately, as we will see in chapter 13, diffraction limits the resolution of a pinhole camera. If you try to make the image very sharp by making the pinhole very tiny, the beam you get inside the camera will be spread by diffraction. The best you can do is choose
+:alt: Rays from the top and bottom of an upright arrow cross at a pinhole in a box and form a smaller inverted image on the back wall.
 :::
-the size of your pinhole so that the spreading at the screen due to diffraction just matches the size of the pinhole.
+
+One disadvantage to a pinhole camera is that you need a very bright object. You throw away most of the light coming from the object. You can get more light by making the pinhole larger, but that makes the image fuzzier. Actually, however, you cannot make the pinhole too small anyway. Ultimately, as we will see in chapter 13, diffraction limits the resolution of a pinhole camera. If you try to make the image very sharp by making the pinhole very tiny, the beam you get inside the camera will be spread by diffraction. The best you can do is choose the size of your pinhole so that the spreading at the screen due to diffraction just matches the size of the pinhole.
 
 While we are on the subject, note that diffraction and the finite size of your pupil limit the angular resolution of your eye. As we will understand in detail in chapter 13, the finite size, $s$ of your pupil introduces an angular spread of order $d / \lambda$ for light of wavelength $\lambda$. Unless you have huge eyes, $s$ is less than .25 cm, so for green light with wavelength 500 nanometers (550 is about the middle of the visible spectrum), the angular resolution is greater than about 2 × 10−4. At a distance of 10 meters, for example, even if your eyes are perfect, you will not be able to resolve two objects less than a few millimeters apart.
 
@@ -1486,19 +1470,19 @@ You can use a pinhole to study your eyes in rather interesting ways. Put the pin
 :::{figure} ../images/lt-33323-clipboard_e8f6d01c3d76142698b69937f46afc4a9.png
 :label: fig-11-46
 :enumerator: 11.46
-:alt: You can watch the size of your pupil change with this arrangement. Just cover or close your other eye. Because you are now getting less light, both pupils will expand. Uncover the other eye and look at the bright light again and the pupils will contract. Can you notice a short time-lag?
+:alt: Light spreads from a pinhole close to the eye. The eye lens makes the rays nearly parallel, so they light a spot on the retina.
+:::
 
 You can watch the size of your pupil change with this arrangement. Just cover or close your other eye. Because you are now getting less light, both pupils will expand. Uncover the other eye and look at the bright light again and the pupils will contract. Can you notice a short time-lag?
-:::
-Now carefully bring a pen or pencil point up from below in between the pinhole and your eye, until it just begins to obscure your view. What do you see? This should convince you, if you were not sure before, that the image on your retina is upside down, as shown in [Figure 11.47](#fig-11-47). The bottom half of the image on your retina is missing. Your brain, being used
+
+Now carefully bring a pen or pencil point up from below in between the pinhole and your eye, until it just begins to obscure your view. What do you see? This should convince you, if you were not sure before, that the image on your retina is upside down, as shown in [Figure 11.47](#fig-11-47). The bottom half of the image on your retina is missing. Your brain, being used to seeing images on the retina upside down, interprets this as an object coming down from above!
 
 :::{figure} ../images/lt-33321-clipboard_ec716650157ff469805dd24e59dde0b54.png
 :label: fig-11-47
 :enumerator: 11.47
-:alt: to seeing images on the retina upside down, interprets this as an object coming down from above!
-
-to seeing images on the retina upside down, interprets this as an object coming down from above!
+:alt: A pencil point rises between the pinhole and the eye lens. It blocks the lower rays, so only the upper part of the spot on the retina is lit.
 :::
+
 ### Magnification, telescopes, microscopes, and all that
 
 By combining lenses in various ways, you can construct all sorts of interesting optical instruments. The simplest way to think about magnification is just to consider the angular size of the observed image, compared to the angular size you would see without the instrument.
@@ -1508,15 +1492,14 @@ $$
 \frac{1}{d_{1}}+\frac{1}{d_{2}}=\frac{1}{f} \tag{11.156} \label{eq-11-156}
 $$
 
-with $d_{1}=L \gg f$ that a real image forms at a distance from the objective $d_{2}$ just slightly larger than its focal length $f_{1}$. The “eyepiece” is then placed a distance just beyond its focal length, $f_{2}$, from the real image, to make the light from the image into a nearly parallel bundle
+with $d_{1}=L \gg f$ that a real image forms at a distance from the objective $d_{2}$ just slightly larger than its focal length $f_{1}$. The “eyepiece” is then placed a distance just beyond its focal length, $f_{2}$, from the real image, to make the light from the image into a nearly parallel bundle again. Essentially what you are doing with the eyepiece is looking at the light from the real image with a magnifying glass.
 
 :::{figure} ../images/lt-33329-clipboard_e7f58c6f04be48d32e00fe5ad77e0f141.png
 :label: fig-11-48
 :enumerator: 11.48
-:alt: again. Essentially what you are doing with the eyepiece is looking at the light from the real image with a magnifying glass.
-
-again. Essentially what you are doing with the eyepiece is looking at the light from the real image with a magnifying glass.
+:alt: A telescope. The objective forms an inverted real image of a distant object about f₁ behind it, and the eyepiece sits about f₂ beyond that image.
 :::
+
 We can understand how (and how much) a telescope magnifies distant objects by looking at the angles involved. If the object has size $h_{o}$, its angular size without the telescope is 
 $$
 \frac{h_{o}}{L+f_{1}+f_{2}} \approx \frac{h_{o}}{L} \tag{11.157} \label{eq-11-157}
@@ -1544,10 +1527,10 @@ A microscope looks something like what is shown in [Figure 11.49](#fig-11-49) (w
 :::{figure} ../images/lt-33330-clipboard_eb4c4c4a28c6996ad1635866439dfb8da.png
 :label: fig-11-49
 :enumerator: 11.49
-:alt: The sample is placed just a little more than the focal length, $f_{1}$, away from the objective so that a real image forms that is much bigger than the sample. Then you look at the real image with the eyepiece as a magnifying glass, again positioned a little more than its focal length, $f_{2}$, away, to be able to view the image comfortably with your eyes relaxed. If the sample has size $h_{o}$, the size of the real image is
+:alt: A microscope. A small sample about f₁ from the objective forms a much larger inverted real image at distance L, viewed through an eyepiece about f₂ beyond it.
+:::
 
 The sample is placed just a little more than the focal length, $f_{1}$, away from the objective so that a real image forms that is much bigger than the sample. Then you look at the real image with the eyepiece as a magnifying glass, again positioned a little more than its focal length, $f_{2}$, away, to be able to view the image comfortably with your eyes relaxed. If the sample has size $h_{o}$, the size of the real image is
-:::
 $$
 \frac{L}{f_{1}} \cdot h_{o} \tag{11.161} \label{eq-11-161}
 $$
@@ -1584,19 +1567,18 @@ $$
 :::{figure} ../images/lt-33345-clipboard_e0a476ac492e822963c14bded29ed2028.png
 :label: fig-11-50
 :enumerator: 11.50
-:alt: Some of the light is also reflected from the drop. Note that the reflected light is reflected specularly. For $\theta = 0$, the light is reflected directly backwards. As $\theta$ increases from 0 the reflected ray is rotated counter-clockwise with respect to the incoming ray by an angle $\pi-2 \theta$ until at $\theta=\pi / 2$ it just kisses the sphere and is not rotated at all.
+:alt: A horizontal ray meets a spherical drop at angle θ to the surface normal. Part reflects at angle θ and part refracts into the drop at angle φ.
+:::
 
 Some of the light is also reflected from the drop. Note that the reflected light is reflected specularly. For $\theta = 0$, the light is reflected directly backwards. As $\theta$ increases from 0 the reflected ray is rotated counter-clockwise with respect to the incoming ray by an angle $\pi-2 \theta$ until at $\theta=\pi / 2$ it just kisses the sphere and is not rotated at all.
-:::
-The important geometrical fact that makes the problem fairly simple is that the angle between the ray and the perpendicular to the surface is the same when it comes out of the drop as when it comes in. Snell’s law works in reverse, and the ray coming out of the drop makes an angle $\theta$ with the perpendicular. As you can see from [Figure 11.51](#fig-11-51), this means
 
 :::{figure} ../images/lt-33349-clipboard_efc75f161c9bfd3a70594e79951094d9f.png
 :label: fig-11-51
 :enumerator: 11.51
-:alt: that the refracted ray coming out of the drop is just a version of the reflected ray in [Figure 11.50](#fig-11-50) rotated by \pi-2 \phi. This means that it is rotated by
-
-that the refracted ray coming out of the drop is just a version of the reflected ray in [Figure 11.50](#fig-11-50) rotated by $\pi-2 \phi$. This means that it is rotated by
+:alt: The refracted ray crosses the drop, meets the far surface at angle φ, and leaves at angle θ. The radii to the two surface points are π − 2φ apart.
 :::
+
+The important geometrical fact that makes the problem fairly simple is that the angle between the ray and the perpendicular to the surface is the same when it comes out of the drop as when it comes in. Snell’s law works in reverse, and the ray coming out of the drop makes an angle $\theta$ with the perpendicular. As you can see from [Figure 11.51](#fig-11-51), this means that the refracted ray coming out of the drop is just a version of the reflected ray in [Figure 11.50](#fig-11-50) rotated by $\pi-2 \phi$. This means that it is rotated by
 $$
 \theta_{1}=(\pi-2 \phi)-(\pi-2 \theta)=2 \theta-2 \phi \tag{11.167} \label{eq-11-167}
 $$
@@ -1614,7 +1596,7 @@ The trouble with this is that it has nothing to do with the rainbow. The problem
 :::{figure} ../images/lt-33351-clipboard_ec3c50699d6ae8f05722480568e58d5ff.png
 :label: fig-11-52
 :enumerator: 11.52
-:alt: Plot of \theta_{1} versus \theta for red light and blue light.
+:alt: Plot of θ₁ versus θ for red light and blue light.
 
 Plot of $\theta_{1}$ versus $\theta$ for red light and blue light.
 :::
@@ -1634,10 +1616,11 @@ Now the outgoing angle has a minimum for $\theta \approx 1.05$ (which is the val
 :::{figure} ../images/lt-33352-clipboard_eed1e8c67f49127bedcc7ce5f9092eebc.png
 :label: fig-11-53
 :enumerator: 11.53
-:alt: You can also see from the graph in [Figure 11.54](#fig-11-54) that the colors are spread out. The red light is on the outside (farther away from 2 \pi) and the blue light on the inside.
+:alt: The ray reflects once inside the drop before leaving through the lower surface at angle θ. Each internal crossing subtends π − 2φ at the center.
+:::
 
 You can also see from the graph in [Figure 11.54](#fig-11-54) that the colors are spread out. The red light is on the outside (farther away from $2 \pi$) and the blue light on the inside.
-:::
+
 Mathematically, why does the light pile up at the edge? The energy from sunlight falling on a small part of the surface of the water drop between $\theta$ and $\theta+d \theta$ is proportional to $I d \theta$ (there are other factors, like $\cos \theta$, but they vary slowly, so let’s forget them). The angle of the outgoing ray, $\theta_{out}$ is a function of $\theta$, and the energy $\propto I_{i} d \theta$ is spread over an angular region between $\theta_{out}$ and $\theta_{\text {out }}+d \theta_{\text {out }}$. Thus the outgoing intensity is proportional to 
 $$
 \begin{aligned}
@@ -1661,27 +1644,30 @@ $$
 I_{o} \propto \frac{I_{i} d \theta}{d \theta_{\text {out }}}=\frac{I_{i}}{\frac{d \theta_{\text {out }}}{d \theta}} \tag{11.171} \label{eq-11-171}
 $$
 
+When $d \theta_{\text {out }} / d \theta=0$, the intensity goes to infinity! The edge is infinitely more bright than the interior. That is why we see it!
+
 :::{figure} ../images/lt-33353-clipboard_e25c7b8c9811793f2f58ed5ec947bad12.png
 :label: fig-11-54
 :enumerator: 11.54
-:alt: Plot of \theta_{2} versus \theta for red light and blue light.
+:alt: Plot of θ₂ versus θ for red light and blue light.
 
 Plot of $\theta_{2}$ versus $\theta$ for red light and blue light.
 :::
+
 :::{figure} ../images/lt-33354-clipboard_eb8d93416147cc3db4a29164d194acd83.png
 :label: fig-11-55
 :enumerator: 11.55
-:alt: When d \theta_{\text {out }} / d \theta=0, the intensity goes to infinity! The edge is infinitely more bright than the interior. That is why we see it!
-
-When $d \theta_{\text {out }} / d \theta=0$, the intensity goes to infinity! The edge is infinitely more bright than the interior. That is why we see it!
+:alt: Sunlight enters a drop, reflects once from its back, and leaves toward the eye. The outgoing ray makes an angle of 41 degrees with the incoming direction.
 :::
+
+We can now check this picture by seeing how it explains the second rainbow. As you might guess, this comes from yet another reflection, as shown in [Figure 11.56](#fig-11-56).
+
 :::{figure} ../images/lt-33355-clipboard_e87bd55ce23c76487ef94163afc6c8eaf.png
 :label: fig-11-56
 :enumerator: 11.56
-:alt: We can now check this picture by seeing how it explains the second rainbow. As you might guess, this comes from yet another reflection, as shown in [Figure 11.56](#fig-11-56).
-
-We can now check this picture by seeing how it explains the second rainbow. As you might guess, this comes from yet another reflection, as shown in [Figure 11.56](#fig-11-56).
+:alt: The ray reflects twice inside the drop and leaves through the left side at angle θ. Each of the three internal crossings subtends π − 2φ at the center.
 :::
+
 Now the light ray is rotated by 
 $$
 \theta_{3}=3(\pi-2 \phi)-(\pi-2 \theta)=2 \theta+2 \pi-6 \phi \tag{11.172} \label{eq-11-172}
@@ -1696,15 +1682,13 @@ By accident, the minima for $\theta_{2}$ and $\theta_{3}$ are almost equally (wi
 :::{figure} ../images/lt-33357-clipboard_e5b99c76506f6edc5649e2e7ca85ecc8b.png
 :label: fig-11-57
 :enumerator: 11.57
-:alt: Plot of \theta_{2} and \theta_{3} versus \theta for red light and blue light.
+:alt: Plot of θ₂ and θ₃ versus θ for red light and blue light.
 
 Plot of $\theta_{2}$ and $\theta_{3}$ versus $\theta$ for red light and blue light.
 :::
 Another prediction of this picture that can often be seen is “Alexander’s dark band” that appears between the rainbows. The light that is not concentrated at the minimum value of $\theta$ is spread inside the first rainbow but outside the second rainbow; thus the region between the two rainbows (or outside the first if the second cannot be seen) is darker. If we plot the angular distance away from $\pi$ as a function of the angle at which the incoming sunlight enters the water drop, the first and second rainbows look like [Figure 11.58](#fig-11-58) (as usual, I have exaggerated the difference in index of refraction between red and blue). Here you clearly see that the angle of the first rainbow is smaller and that there is a dark band between the two.
 
 ## 11.8: Spherical Waves
-
-Consider sound waves in a very large room with absorbing walls. In the middle of the room (we will take the middle of the room to be the origin of our coordinate system, $\vec{r} = 0$) is a
 
 :::{figure} ../images/lt-33375-clipboard_e7e088867598d761e28223159e0415fa7.png
 :label: fig-11-58
@@ -1713,7 +1697,8 @@ Consider sound waves in a very large room with absorbing walls. In the middle of
 
 Both rainbows.
 :::
-spherical loudspeaker, a sphere that produces an oscillating pressure at its surface (at radius $R$) of the form $p_{0} \cos \omega t$. What sort of sound waves are produced? It seems rather silly to use our plane wave solutions with space translation invariance for this problem, because this system has a symmetry under rotations about the origin. Instead, let us look directly at the wave equation and make use of the spherical nature of the problem. That is, assume that the solution has the form $\psi(\vec{r}, t)=\chi(|\vec{r}|, t)$. Putting this into the wave equation gives (with $r \equiv|\vec{r}|$)<sup>8 </sup>
+
+Consider sound waves in a very large room with absorbing walls. In the middle of the room (we will take the middle of the room to be the origin of our coordinate system, $\vec{r} = 0$) is a spherical loudspeaker, a sphere that produces an oscillating pressure at its surface (at radius $R$) of the form $p_{0} \cos \omega t$. What sort of sound waves are produced? It seems rather silly to use our plane wave solutions with space translation invariance for this problem, because this system has a symmetry under rotations about the origin. Instead, let us look directly at the wave equation and make use of the spherical nature of the problem. That is, assume that the solution has the form $\psi(\vec{r}, t)=\chi(|\vec{r}|, t)$. Putting this into the wave equation gives (with $r \equiv|\vec{r}|$)<sup>8 </sup>
 $$
 \begin{aligned}
 &\frac{1}{v^{2}} \frac{\partial^{2}}{\partial t^{2}} \chi(r, t)=\vec{\nabla}^{2} \chi(r, t)=\vec{\nabla} \cdot \vec{\nabla} \chi(r, t) \\
@@ -1789,11 +1774,11 @@ Consider the free transverse oscillations of the two-dimensional beaded string s
 
 2. Suppose that $T_{v}=100 T_{h}$. Draw nine diagrams, one for each normal mode, **in order of increasing frequency** indicating which beads are moving up (by a + sign), which are moving down (by a − sign), and which are not moving (by a 0). You can interchange + and − and still have the right answer by changing the setting of your clock, or multiplying your normal mode vector by −1. For example, the lowest frequency mode looks like
 
-![Figure](../images/lt-33376-clipboard_e9419143ba61a5363c28b6e2614588043.png)
+![Plus signs in all nine positions of a three by three grid.](../images/lt-33376-clipboard_e9419143ba61a5363c28b6e2614588043.png)
 
 while the mode with the fifth highest (and also the fifth lowest — in other words the one in the middle) looks like
 
-![Figure](../images/lt-33377-clipboard_e7331c438261f9cb65293fd57f7833073.png)
+![A three by three grid. The rows read minus, zero, plus; zero, zero, zero; and plus, zero, minus.](../images/lt-33377-clipboard_e7331c438261f9cb65293fd57f7833073.png)
 
 :::{figure} ../images/lt-33378-clipboard_e27042ed39a423213aeba4bb5da37f7e4.png
 :label: fig-11-59
@@ -1835,15 +1820,13 @@ A two-dimensional beaded string.
 :::
 for all relevant $j$ and $k$. All displacements will be proportional to $d \cos \omega t$, so write your answer in the form of a table of the coefficients of $d \cos \omega t$ for each $j$ and $k$:
 
-![Figure](../images/lt-33380-clipboard_e9b0c4c9170288604b75eefcd5ba0f76c.png)
+![An empty answer table with rows j = 1 to 3 and columns k = 1 to 4.](../images/lt-33380-clipboard_e9b0c4c9170288604b75eefcd5ba0f76c.png)
 
 ::::
 
 ::::{exercise}
 :label: prb-11-3
 :enumerator: 11.3
-
-Consider the forced transverse oscillations of the semi-infinite two-dimensional beaded string shown in [Figure 11.61](#fig-11-61). All the strings have tension $T$; all the solid circles are beads with mass $m$. The equilibrium separations of the beads are all $a$. The frame at $y = 0$ and $y = 4a$ is held fixed in the $z = 0$ plane. The open circles at $x = 0$ are moved up and
 
 :::{figure} ../images/lt-33381-clipboard_e61c105316a05286a3d66b66fffdc84f0.png
 :label: fig-11-61
@@ -1852,7 +1835,8 @@ Consider the forced transverse oscillations of the semi-infinite two-dimensional
 
 A semi-infinite two-dimensional beaded string.
 :::
-down out of the plane of the paper with transverse displacement, 
+
+Consider the forced transverse oscillations of the semi-infinite two-dimensional beaded string shown in [Figure 11.61](#fig-11-61). All the strings have tension $T$; all the solid circles are beads with mass $m$. The equilibrium separations of the beads are all $a$. The frame at $y = 0$ and $y = 4a$ is held fixed in the $z = 0$ plane. The open circles at $x = 0$ are moved up and down out of the plane of the paper with transverse displacement, 
 $$
 z_{1}(t)=z_{3}(t)=\frac{d}{\sqrt{2}} \cos \omega t, \quad z_{2}(t)=-d \cos \omega t ,
 $$
@@ -2060,7 +2044,7 @@ Find $\gamma$. You should find $\gamma \rightarrow 0$ for $\rho_{s} \rightarrow 
 :label: prb-11-10
 :enumerator: 11.10
 
-![Figure](../images/lt-33385-clipboard_ec0d1b6ffcc323bfc43290cc4713b326c.png)**11-4.**Instead of an open ocean, consider a system with a bottom at $y = 0$ and a fixed top at $y = 2L$, half full of water and half full of paint-thinner, another nearly incompressible fluid which is lighter than water and floats in the top half without mixing with the water.
+![Program icon](../images/lt-33385-clipboard_ec0d1b6ffcc323bfc43290cc4713b326c.png)**11-4.**Instead of an open ocean, consider a system with a bottom at $y = 0$ and a fixed top at $y = 2L$, half full of water and half full of paint-thinner, another nearly incompressible fluid which is lighter than water and floats in the top half without mixing with the water.
 
 Show that waves in this system have the form of [11.122](#eq-11-122) for $y \leq L$ (in the water) and 
 $$
@@ -2074,7 +2058,7 @@ for $L \leq y \leq 2 L$ (in the paint-thinner), by arguing that [11.175](#eq-11-
 
 Show that $\psi_{x}$ is discontinuous at $y = L$ and explain physically what is happening at this boundary and why. When you have done this, take a look at program 11-4, in which this system is animated. If you look carefully, you will notice the effect of the breakdown of linearity for large displacements.
 
-![Figure](../images/lt-33386-clipboard_e9a626f5ceb11c0669c736e6ab1793b43.png)
+![A wave crosses the boundary x = 0 between two membranes. Its direction changes from angle θ to angle θ′. Triangles below show the wave vector components in each region.](../images/lt-33386-clipboard_e9a626f5ceb11c0669c736e6ab1793b43.png)
 
 Figure $11.64$: Scattering from a boundary in an elastic membrane.
 
@@ -2225,8 +2209,6 @@ $$
 
 2. Explain (qualitatively) the factor of $1 / r$ in the pressure.
 
-Now suppose that there is a massless, flexible spherical boundary between two different gases at radius $r = r_{b}$, shown as the dashed circle in the diagram in [Figure 11.66](#fig-11-66). The equilibrium pressure, $p_{0}$, is the same on both sides of the boundary. Also, assume that $\gamma$ is
-
 :::{figure} ../images/lt-33388-clipboard_e96de0e939f5d398a9d2a7bfd75e40e1c.png
 :label: fig-11-66
 :enumerator: 11.66
@@ -2234,7 +2216,8 @@ Now suppose that there is a massless, flexible spherical boundary between two di
 
 A spherical sound damper with a reflecting boundary.
 :::
-the same for both gases and that the only difference is the densities. Inside the density is $\rho$, and outside the density is $\rho^{\prime}$. Now for $\ell<r<r_{b}$, the pressure is still given as above, but in the region outside the dashed circle, there is a reflected wave as well as the incoming wave, 
+
+Now suppose that there is a massless, flexible spherical boundary between two different gases at radius $r = r_{b}$, shown as the dashed circle in the diagram in [Figure 11.66](#fig-11-66). The equilibrium pressure, $p_{0}$, is the same on both sides of the boundary. Also, assume that $\gamma$ is the same for both gases and that the only difference is the densities. Inside the density is $\rho$, and outside the density is $\rho^{\prime}$. Now for $\ell<r<r_{b}$, the pressure is still given as above, but in the region outside the dashed circle, there is a reflected wave as well as the incoming wave, 
 $$
 p(r, t)-p_{0}=\frac{A}{r} e^{-i\left(k^{\prime} r+\omega t\right)}+\frac{B}{r} e^{i\left(k^{\prime} r-\omega t\right)}
 $$
@@ -2261,7 +2244,7 @@ in which you can drop terms proportional to $1 / r_{b}$ compared to $k$ or $k^{\
 
 One of the problems with glass lenses is that the index of refraction of glass depends on frequency. Thus, according to the lens maker’s formula, the focal length of a glass lens will depend on frequency, and that is not good, because if one color is focused sharply, the others will be fuzzy. This is called “chromatic aberration.” Fortunately, different kinds of glass have different behavior in this respect, and this makes it possible to eliminate chromatic aberration. Suppose that you make a lens that looks like this by gluing together lenses made of two different types of glass.
 
-![Figure](../images/lt-33389-clipboard_e876c92ef47c0e36dd5b37c565854149d.png)
+![A lens curved on both sides, made of glass 1 with radii r₁ and r₂, is glued to a piece of glass 2 that fits its right surface and is flat on the far side.](../images/lt-33389-clipboard_e876c92ef47c0e36dd5b37c565854149d.png)
 
 Suppose that the indices of refraction of the two glasses are 
 $$
@@ -2278,7 +2261,7 @@ What relation must be satisfied if the compound lens is to have a focal length t
 
 You can also make a telescope with one converging lens (the objective) and one diverging lens (the eyepiece).
 
-![Figure](../images/lt-33390-clipboard_e1cfea58535d1f350dc263b78e4702ce4.png)
+![Parallel rays enter a converging objective, narrow toward a smaller diverging eyepiece, and leave it as a narrower parallel beam.](../images/lt-33390-clipboard_e1cfea58535d1f350dc263b78e4702ce4.png)
 
 The focal length of the convex lens is $f_{1}$ and the focal length of the concave lens is $-f_{2}$.
 

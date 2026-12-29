@@ -43,8 +43,6 @@ Two pendulums coupled by a spring.
 :::
 Consider the system of two pendulums shown in [Figure 3.1](#fig-3-1). The pendulums consist of rigid rods pivoted at the top so they oscillate without friction in the plane of the paper. The masses at the ends of the rods are coupled by a spring. We will consider the free motion of the system, with no external forces other than gravity. This is a classic example of two “coupled oscillators.” The spring that connects the two oscillators is the coupling. We will assume that the spring in [Figure 3.1](#fig-3-1) is unstretched when the two pendulums are hanging straight down, as shown. Then the equilibrium configuration is that shown in [Figure 3.1](#fig-3-1). This is an example of a system with two degrees of freedom, because two quantities, the displacements of each of the two blocks from equilibrium, are required to specify the configuration of the system. For example, if the oscillations are small, we can specify the configuration by giving the horizontal displacement of each of the two blocks from the equilibrium position.
 
-Suppose that block 1 has mass $m_{1}$, block 2 has mass $m_{2}$, both pendulums have length $\ell$ and the spring constant is $\kappa$ (Greek letter kappa). Label the (small) horizontal displacements of the blocks to the right, $x_{1}$ and $x_{2}$, as shown in [Figure 3.2](#fig-3-2). We could have called these
-
 :::{figure} ../images/lt-33728-clipboard_ec444b301110fb34320c23302888ac93f.png
 :label: fig-3-2
 :enumerator: 3.2
@@ -52,7 +50,8 @@ Suppose that block 1 has mass $m_{1}$, block 2 has mass $m_{2}$, both pendulums 
 
 Two pendulums coupled by a spring displaced from their equilibrium positions.
 :::
-masses and displacements anything, but it is very convenient to use the same symbol, $x$, with different subscripts. We can then write Newton’s law, $F = m a$, in a compact and useful form. 
+
+Suppose that block 1 has mass $m_{1}$, block 2 has mass $m_{2}$, both pendulums have length $\ell$ and the spring constant is $\kappa$ (Greek letter kappa). Label the (small) horizontal displacements of the blocks to the right, $x_{1}$ and $x_{2}$, as shown in [Figure 3.2](#fig-3-2). We could have called these masses and displacements anything, but it is very convenient to use the same symbol, $x$, with different subscripts. We can then write Newton’s law, $F = m a$, in a compact and useful form. 
 $$
 m_{j} \frac{d^{2}}{d t^{2}} x_{j}=F_{j} , \tag{3.1} \label{eq-3-1}
 $$
@@ -113,13 +112,13 @@ We will see below that this is an example of a very general relation.
 :::{figure} ../images/lt-33730-clipboard_edc3d4152acd0eb7c7e9545e731ad41a2.png
 :label: fig-3-4
 :enumerator: 3.4
-:alt: The forces on the two blocks in [Figure 3.3](#fig-3-3).
+:alt: The forces on the two blocks in Figure 3.3.
 
 The forces on the two blocks in [Figure 3.3](#fig-3-3).
 :::
 ### Linearity and Normal Modes
 
-![Figure](../images/lt-33731-clipboard_eab6f8664555cd092fb83f2135f6b6e46.png)3-1
+![Program icon](../images/lt-33731-clipboard_eab6f8664555cd092fb83f2135f6b6e46.png)3-1
 
 We will see in this chapter that the most general possible motion of this system, and of any such system of oscillators, can be decomposed into particularly simple solutions, in which all the degrees of freedom oscillate with the same frequency. These simple solutions are called “normal modes.” The displacements for the most general motion can be written as sums of the simple solutions. We will study how this works in detail later, but it may be useful to see it first. A possible motion of the system of two coupled oscillators is animated in program 3-1. Below the actual motion, we show the two simple motions into which the more complicated motion can be decomposed. For this system, the normal mode with the lower frequency is one in which the displacements of the two blocks are the same: 
 $$
@@ -858,7 +857,7 @@ This gives [3.10](#eq-3-10). The displacement in this normal mode is shown in [F
 :::{figure} ../images/lt-33733-clipboard_e3ed32a00d16ad35033b13616f7b0885b.png
 :label: fig-3-6
 :enumerator: 3.6
-:alt: The displacement in the normal mode, A^{1}.
+:alt: The displacement in the normal mode, A¹.
 
 The displacement in the normal mode, $A^{1}$.
 :::
@@ -914,7 +913,7 @@ This gives [3.11](#eq-3-11). The displacement in this normal mode is shown in [F
 :::{figure} ../images/lt-33734-clipboard_e70f1de6dbbf93b5dfd3aaba60de9a128.png
 :label: fig-3-7
 :enumerator: 3.7
-:alt: The displacement in the normal mode, A^{2}.
+:alt: The displacement in the normal mode, A².
 
 The displacement in the normal mode, $A^{2}$.
 :::
@@ -1416,7 +1415,7 @@ $$
 
 Consider the vertical oscillation of the system of springs and masses shown below with the spring constants $K_{A} = 78$, $K_{B} = 15$ and $K_{C} = 6$ (all dynes/cm). Find the normal modes, normal coordinates and associated angular frequencies. If the 1 g. block is displaced up 1 cm from its equilibrium position with the 3 g block held at its equilibrium position and both blocks released from rest, describe the subsequent motion of both blocks.
 
-![Figure](../images/lt-33798-clipboard_e6a80531bd98c6f7636a4d0c0ec06d3d0.png)
+![A 3 g block hangs from the ceiling on spring K_A. A 1 g block hangs below it, supported by spring K_B from the 3 g block and by spring K_C from the ceiling.](../images/lt-33798-clipboard_e6a80531bd98c6f7636a4d0c0ec06d3d0.png)
 
 ::::
 
@@ -1556,7 +1555,7 @@ $$
 
 Consider the longitudinal oscillations of the system shown below:
 
-![Figure](../images/lt-33799-clipboard_e88b7707e932f7cf9e1dadfe99a4bae66.png)
+![Two blocks in a row between walls. The springs are 15 dyne/cm to the left of block 1, 90 dyne/cm between the blocks, and 10 dyne/cm to the right of block 2.](../images/lt-33799-clipboard_e88b7707e932f7cf9e1dadfe99a4bae66.png)
 
 The blocks are free to slide horizontally without friction. The displacements of the blocks from equilibrium are both measured to the right. Block 1 has a mass of 15 grams and block 2 a mass of 10 grams. The spring constants of the springs are shown in dynes/cm.
 
@@ -1589,7 +1588,7 @@ $$
 
 Consider the longitudinal oscillations of the system shown below:
 
-![Figure](../images/lt-33800-clipboard_ef91153cedb48c386a991350e46555567.png)
+![Two blocks in a row between walls, with spring K₁ to the left of block 1, K₂ between the blocks, and K₃ to the right of block 2.](../images/lt-33800-clipboard_ef91153cedb48c386a991350e46555567.png)
 
 The blocks are free to slide horizontally without friction. The displacements of the blocks from equilibrium are both measured to the right. Block 1 has a mass of 15 grams and block 2 a mass of 10 grams. The spring constants of the springs are $K_{1}$, $K_{2}$ and $K_{3}$, as shown. The normal modes of this system are 
 $$

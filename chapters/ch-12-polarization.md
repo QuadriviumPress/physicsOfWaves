@@ -91,7 +91,7 @@ This is shown in the $x$-$y$ plane in [Figure 12.1](#fig-12-1). The polarization
 :::{figure} ../images/lt-32887-clipboard_e99b76e76bcac0c23aa0707a8d7400636.png
 :label: fig-12-1
 :enumerator: 12.1
-:alt: u_{1}, u_{2} and u_{\theta}.
+:alt: u₁, u₂ and u_θ.
 
 $u_{1}$, $u_{2}$ and $u_{\theta}$.
 :::
@@ -200,7 +200,7 @@ Notice that the overall phase factor $e^{i \phi}$ cancels out in [12.11](#eq-12-
 
 ### General Electromagnetic Plane Waves
 
-![Figure](../images/lt-32891-clipboard_e6158ab7274d56dd646f1ae4175b430a7.png)12-1
+![Program icon](../images/lt-32891-clipboard_e6158ab7274d56dd646f1ae4175b430a7.png)12-1
 
 We saw in chapters 8 and 9 that an electromagnetic plane wave traveling in the $+z$ direction looks like this, 
 $$
@@ -391,7 +391,7 @@ One reason that polarization is important is that the polarization state of an e
 
 ### Unpolarized Light
 
-![Figure](../images/lt-32895-clipboard_e470f047f0b1d4bd4ecc91b7a748c5db6.png)12-2
+![Program icon](../images/lt-32895-clipboard_e470f047f0b1d4bd4ecc91b7a748c5db6.png)12-2
 
 In any beam of light, at any given point and time, the electric field points in a particular direction. Likewise, because any plane electromagnetic wave with a definite angular frequency can be described by [12.20](#eq-12-20) and [12.21](#eq-12-21), 
 $$
@@ -644,16 +644,15 @@ Initially unpolarized light passing through a pair of crossed polarizers.
 
 Polarization offers many opportunities to get confused when you think of the light wave in terms of photons. Let us imagine turning down the intensity of the light to the point where one photon at a time is going through the polarizers and consider first the deceptively simple situation of light moving in the $z$ direction through crossed polarizers in the $x$-$y$ plane. Suppose that the first polarizer transmits light polarized in the $x$ direction, and the second transmits light polarized in the $y$ direction. This is deceptively simple because it seems that we can interpret what is going on simply in terms of photons. The situation is depicted in [Figure 12.8](#fig-12-8). This seems simple enough to interpret in terms of photons. The unpolarized light in region $I$ is composed equally of photons polarized in the $x$ direction and in the $y$ direction (goes the wrong “classical” argument). Those polarized in the $x$ direction get through the first polarizer, so half the photons are still around in region $II$, where the intensity is reduced by half. Then none of these get through the second polarizer, so that the intensity in region $III$ is zero.
 
-But compare this with the apparently similar situation in which the second polarizer transmits light polarized at $45^{\circ}$ in the $x$-$y$ plane, as shown in [Figure 12.9](#fig-12-9). Now the wave description tells us that the intensity in region $III$ is reduced by another factor of 2 from that in region $II$. This is impossible to interpret in terms of classical particles. To see this, it is only necessary to turn down the intensity so that only one photon comes through at a time. Then the first polarizer is OK. As before, if the photon is polarized in the $x$ direction, it gets through. But now what happens at the second polarizer? The photon cannot split up. Either it gets through or it doesn’t. To be consistent with the wave description, in which the intensity is reduced by another factor of two, the transmission at the second polarizer must be a probabilistic event. Half the time the photon gets through. Half the time it is absorbed. There is no way for the
+But compare this with the apparently similar situation in which the second polarizer transmits light polarized at $45^{\circ}$ in the $x$-$y$ plane, as shown in [Figure 12.9](#fig-12-9). Now the wave description tells us that the intensity in region $III$ is reduced by another factor of 2 from that in region $II$. This is impossible to interpret in terms of classical particles. To see this, it is only necessary to turn down the intensity so that only one photon comes through at a time. Then the first polarizer is OK. As before, if the photon is polarized in the $x$ direction, it gets through. But now what happens at the second polarizer? The photon cannot split up. Either it gets through or it doesn’t. To be consistent with the wave description, in which the intensity is reduced by another factor of two, the transmission at the second polarizer must be a probabilistic event. Half the time the photon gets through. Half the time it is absorbed. There is no way for the photon in region $II$ to tell whether it is going to make it! It is random. God plays dice.
 
 :::{figure} ../images/lt-32933-clipboard_e063bd818d6043f115d59603beacd8dfb.png
 :label: fig-12-9
 :enumerator: 12.9
-:alt: Initially unpolarized light passing through a pair of polarizers with axes at 45^{\circ}.
+:alt: Initially unpolarized light passing through a pair of polarizers with axes at 45°.
 
 Initially unpolarized light passing through a pair of polarizers with axes at $45^{\circ}$.
 :::
-photon in region $II$ to tell whether it is going to make it! It is random. God plays dice.
 
 __________________________
 
@@ -973,16 +972,16 @@ The vector $\hat{z}-\hat{r}(\hat{r} \cdot \hat{z})$ is the component of $\hat{z}
 :label: fig-12-13
 :enumerator: 12.13
 :alt: Subtracting the projection of the vertical unit vector along the radial direction leaves a perpendicular vector of length sin θ.
-
-Evidently, the magnitude of $\hat{z}-\hat{r}(\hat{r} \cdot \hat{z})$ is $\sin \theta$. This means that the intensity of the electromagnetic wave at an angle $\theta$ from the $z$ axis is proportional to $\sin ^{2} \theta$. The intensity pattern can be conveniently represented in polar coordinates, where we plot the intensity as a function of $\theta$. The result is shown below. This is the “antenna pattern” for the oscillating
 :::
+
+Evidently, the magnitude of $\hat{z}-\hat{r}(\hat{r} \cdot \hat{z})$ is $\sin \theta$. This means that the intensity of the electromagnetic wave at an angle $\theta$ from the $z$ axis is proportional to $\sin ^{2} \theta$. The intensity pattern can be conveniently represented in polar coordinates, where we plot the intensity as a function of $\theta$. The result is shown below. This is the “antenna pattern” for the oscillating dipole in the $z$ direction. It is shown in [Figure 12.14](#fig-12-14). The two lobes of the pattern arise because the field is highest in the $x$-$y$ plane, for $\theta=\pi / 2$, and drops to zero as we approach the $z$ axis, $\theta = 0$ or $\theta = \pi$.
+
 :::{figure} ../images/lt-32980-clipboard_e1e28f92c777a75cd4c8901e4eb85e009.png
 :label: fig-12-14
 :enumerator: 12.14
-:alt: dipole in the z direction. It is shown in [Figure 12.14](#fig-12-14). The two lobes of the pattern arise because the field is highest in the x-y plane, for \theta=\pi / 2, and drops to zero as we approach the z axis, \theta = 0 or \theta = \pi.
-
-dipole in the $z$ direction. It is shown in [Figure 12.14](#fig-12-14). The two lobes of the pattern arise because the field is highest in the $x$-$y$ plane, for $\theta=\pi / 2$, and drops to zero as we approach the $z$ axis, $\theta = 0$ or $\theta = \pi$.
+:alt: Antenna pattern of a dipole along the z direction. Two equal rounded lobes extend left and right and meet at the origin.
 :::
+
 ### Checking Maxwell’s equations
 
 These things are called retarded potentials. This is a confusing name, since there is really nothing special about the potentials themselves. What is special is the assumption of a particular relation between the potentials and the charges and currents — that the fields are being produced entirely by the charges and currents. Here I show that they satisfy Maxwell’s equations. I call this an appendix because you are NOT responsible for knowing the details. I include it for your general education.

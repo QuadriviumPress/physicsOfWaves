@@ -120,14 +120,14 @@ This is the key to the Kelvin wake. The different frequency components of the wa
 :::{figure} ../images/lt-32816-clipboard_e9bbd8ab35e6cdea57f949126f82dadc9.png
 :label: fig-14-3
 :enumerator: 14.3
-:alt: A wake constructed numerically from [14.3](#eq-14-3) for f(\omega)=e^{-\omega^{2} v / g}.
+:alt: A wake constructed numerically from equation 14.3 for f(ω)=e^(-ω² v / g).
 
 A wake constructed numerically from [14.3](#eq-14-3) for $f(\omega)=e^{-\omega^{2} v / g}$.
 :::
 :::{figure} ../images/lt-32817-clipboard_ea67b45be15be65a73c17b325ed170cf5.png
 :label: fig-14-4
 :enumerator: 14.4
-:alt: Another view of the wake in [Figure 14.3](#fig-14-3).
+:alt: Another view of the wake in Figure 14.3.
 
 Another view of the wake in [Figure 14.3](#fig-14-3).
 :::
@@ -211,7 +211,7 @@ $$
 :::{figure} ../images/lt-32818-clipboard_e915307f3ded1b19c3b386dfd3d86cb35.png
 :label: fig-14-5
 :enumerator: 14.5
-:alt: Wave packets (red) and phase waves (blue) for \omega \approx 1.05 \mathrm{~g} / \mathrm{v}.
+:alt: Wave packets (red) and phase waves (blue) for ω ≈ 1.05 g / v.
 
 Wave packets (red) and phase waves (blue) for $\omega \approx 1.05 \mathrm{~g} / \mathrm{v}$.
 :::
@@ -229,22 +229,22 @@ These maxima represent the interaction of the plane wave with frequency $omega$ 
 
 Now we can build up a picture of the wake by putting these together for the range of important $\omega$. As $\omega$ changes, the direction of the red wave packet lines and the blue phase waves will change according to [14.27](#eq-14-27) and [14.12](#eq-14-12). For $\omega \approx g / v$, the wave packets are nearly horizontal and the phase waves are moving nearly horizontally. This is shown in [Figure 14.6](#fig-14-6) for $\omega=1.001 \mathrm{~g} / \mathrm{v}$: As $\omega$ increases, the angle of the wave packets increases for a while, giving a situation like that shown in [Figure 14.5](#fig-14-5). But the interesting thing is that there is a critical value of $\omega$ that gives the maximum angle for the group velocity.
 
-It is particularly simple to analyze [14.18](#eq-14-18) because $\partial k_{x} / \partial \omega$ is constant. The $\omega$ dependence of $\partial k_{y} / \partial \omega$ is shown in [Figure 14.7](#fig-14-7). Because it goes to infinity as $\omega \rightarrow g / v$ and as $\omega \rightarrow \infty$, in these two limits the group velocity goes to zero, and its direction goes to $\hat{y}$. The minimum of $\partial k_{y} / \partial \omega$ corresponds to the maximum of $\left|\vec{v}_{g}\right|$, and also to the maximum angle of the wake wave propagation from the $y$ direction. This maximum angle is particularly important for two reasons. Not only does the maximum angle correspond to the edge of the
+It is particularly simple to analyze [14.18](#eq-14-18) because $\partial k_{x} / \partial \omega$ is constant. The $\omega$ dependence of $\partial k_{y} / \partial \omega$ is shown in [Figure 14.7](#fig-14-7). Because it goes to infinity as $\omega \rightarrow g / v$ and as $\omega \rightarrow \infty$, in these two limits the group velocity goes to zero, and its direction goes to $\hat{y}$. The minimum of $\partial k_{y} / \partial \omega$ corresponds to the maximum of $\left|\vec{v}_{g}\right|$, and also to the maximum angle of the wake wave propagation from the $y$ direction. This maximum angle is particularly important for two reasons. Not only does the maximum angle correspond to the edge of the disturbance produced by the boat, but more importantly, at all smaller angles, the energy is spread over neighboring angles. At the maximum, because the angle is stationary with respect to $\omega$, neighboring $\omega$ contribute constructively and the wave at the edge is generically much more intense than for smaller angles.<sup>6</sup>
 
 :::{figure} ../images/lt-32819-clipboard_eb849efaab5d53edf1a1195948b836413.png
 :label: fig-14-6
 :enumerator: 14.6
-:alt: Wave packets (red) and phase waves (blue) for \omega \approx 1.001 \mathrm{~g} / \mathrm{v} ..
+:alt: Wave packets (red) and phase waves (blue) for ω ≈ 1.001 g / v.
 
 Wave packets (red) and phase waves (blue) for $\omega \approx 1.001 \mathrm{~g} / \mathrm{v} .$.
 :::
+
 :::{figure} ../images/lt-32820-clipboard_e6e78c8cf62c9469d4b3f91c48f594805.png
 :label: fig-14-7
 :enumerator: 14.7
-:alt: disturbance produced by the boat, but more importantly, at all smaller angles, the energy is spread over neighboring angles. At the maximum, because the angle is stationary with respect to $\omega$, neighboring $\omega$ contribute constructively and the wave at the edge is generically much more intense than for smaller angles.<sup>6</sup>
-
-disturbance produced by the boat, but more importantly, at all smaller angles, the energy is spread over neighboring angles. At the maximum, because the angle is stationary with respect to $\omega$, neighboring $\omega$ contribute constructively and the wave at the edge is generically much more intense than for smaller angles.<sup>6</sup>
+:alt: Graph of v ∂k_y/∂ω against ωv/g. The curve falls steeply near 1, reaches a minimum near 1.2, and then rises slowly.
 :::
+
 To determine the maximum angle explicitly, we differentiate $\partial k_{y} / \partial \omega$ again, which gives 
 $$
 \frac{\partial^{2} k_{y}}{\partial \omega^{2}}=\frac{\left(\omega^{2} / g^{2}\right)\left(2 \omega^{4} / g^{2}-3 \omega^{2} / v^{2}\right)}{\left(\omega^{4} / g^{2}-\omega^{2} / v^{2}\right)^{3 / 2}} \tag{14.28} \label{eq-14-28}
@@ -285,7 +285,7 @@ Even at low speeds like a meter per second (about 2 knots), this wavelength is l
 :::{figure} ../images/lt-32821-clipboard_eef83a7f5591e57141067d6126bfb2074.png
 :label: fig-14-8
 :enumerator: 14.8
-:alt: Wave packets (red) and phase waves (blue) for the critical value \omega \approx \sqrt{3 / 2} g / v.
+:alt: Wave packets (red) and phase waves (blue) for the critical value ω ≈ √(3 / 2) g / v.
 
 Wave packets (red) and phase waves (blue) for the critical value $\omega \approx \sqrt{3 / 2} g / v$.
 :::
@@ -293,12 +293,12 @@ At the critical angle, our wave packets and phase waves are shown in [Figure 14.
 
 For $\omega$ larger than $\sqrt{3 / 2} g / v$, the wave packet angles start to decrease again but the phase waves continue to get closer together, as shown in [Figure 14.9](#fig-14-9) for $\omega=2 g / v$.
 
-We can now put these together for a range of $\omega$ from $g / v$ up past the critical value. The result is shown in [Figure 14.10](#fig-14-10). It may be easier to see what is happening if we do not draw the wave packets, but just the phase waves. These, after all, show the places where the oscillation is a maximum. The result is shown in [Figure 14.11](#fig-14-11). This gives nearly the same
+We can now put these together for a range of $\omega$ from $g / v$ up past the critical value. The result is shown in [Figure 14.10](#fig-14-10). It may be easier to see what is happening if we do not draw the wave packets, but just the phase waves. These, after all, show the places where the oscillation is a maximum. The result is shown in [Figure 14.11](#fig-14-11). This gives nearly the same picture as a parametric plot of the points on the wave packets where the phase waves have their maxima, which is shown in [Figure 14.12](#fig-14-12). You should be able to recognize the basic features of [Figure 14.11](#fig-14-11) both in our numerical construction, [Figure 14.3](#fig-14-3) and in the beautiful picture of a real wake from Wikipedia shown in [Figure 14.13](#fig-14-13) on page 436. We can make this even more obvious by rotating [Figure 14.12](#fig-14-12) in three dimensions, as shown in [Figure 14.14](#fig-14-14). In the wake in [Figure 14.13](#fig-14-13), the phase waves are clearly visible both for small $\omega$ (the forward-moving waves in the center) and for large $\omega$ (the outward-moving and closely spaced waves just inside the maximum angle). From [Figure 14.11](#fig-14-11) and [Figure 14.13](#fig-14-13) you should be able to see why the phase waves are sometimes called “featherlet waves.” The phase waves for $\omega>\sqrt{3 / 2} g / v$ look like delicate feathers on the wing of the wake.
 
 :::{figure} ../images/lt-32822-clipboard_e32811f5718a5e1073e71dea3234d6b2e.png
 :label: fig-14-9
 :enumerator: 14.9
-:alt: Wave packets (red) and phase waves (blue) for \omega \approx 2 g / v .
+:alt: Wave packets (red) and phase waves (blue) for ω ≈ 2 g / v.
 
 Wave packets (red) and phase waves (blue) for $\omega \approx 2 g / v .$
 :::
@@ -309,7 +309,6 @@ Wave packets (red) and phase waves (blue) for $\omega \approx 2 g / v .$
 
 Combined wave packets and phase waves for a range of frequencies.
 :::
-picture as a parametric plot of the points on the wave packets where the phase waves have their maxima, which is shown in [Figure 14.12](#fig-14-12). You should be able to recognize the basic features of [Figure 14.11](#fig-14-11) both in our numerical construction, [Figure 14.3](#fig-14-3) and in the beautiful picture of a real wake from Wikipedia shown in [Figure 14.13](#fig-14-13) on page 436. We can make this even more obvious by rotating [Figure 14.12](#fig-14-12) in three dimensions, as shown in [Figure 14.14](#fig-14-14). In the wake in [Figure 14.13](#fig-14-13), the phase waves are clearly visible both for small $\omega$ (the forward-moving waves in the center) and for large $\omega$ (the outward-moving and closely spaced waves just inside the maximum angle). From [Figure 14.11](#fig-14-11) and [Figure 14.13](#fig-14-13) you should be able to see why the phase waves are sometimes called “featherlet waves.” The phase waves for $\omega>\sqrt{3 / 2} g / v$ look like delicate feathers on the wing of the wake.
 
 It is worth making one more comment about [Figure 14.11](#fig-14-11). You have probably already noticed that the phase waves fit together into continuous curves. This is not an accident. Physically, of course, the position at which the oscillation is maximum must certainly vary
 
@@ -340,7 +339,7 @@ $$
 :::{figure} ../images/lt-32824-clipboard_e158f6c5859e1d20dec936a9f17b823cf.png
 :label: fig-14-13
 :enumerator: 14.13
-:alt: Compare Figures \text { } 14.3 \text {, } 14.11 \text {, } 14.12 and 14.14 with a real wake.
+:alt: Compare Figures 14.3, 14.11, 14.12 and 14.14 with a real wake.
 
 Compare $Figures \text { } 14.3 \text {, } 14.11 \text {, } 14.12$ and $14.14$ with a real wake.
 :::

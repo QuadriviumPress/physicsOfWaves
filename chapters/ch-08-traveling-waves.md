@@ -34,7 +34,7 @@ In an infinite translation invariant system, traveling waves arise naturally fro
 
 ### What is It That is Moving?
 
-![Figure](../images/lt-33464-clipboard_e43174861a96abcfe661f68fe06eef527.png)8-1
+![Program icon](../images/lt-33464-clipboard_e43174861a96abcfe661f68fe06eef527.png)8-1
 
 We have seen that an infinite system with translation invariance has complex solutions of the form 
 $$
@@ -88,7 +88,7 @@ The other side of this coin is that traveling waves exist for systems with any d
 
 ### Boundary Conditions
 
-![Figure](../images/lt-33465-clipboard_e92c03d205852ee550a03817fce860e35.png)8-2
+![Program icon](../images/lt-33465-clipboard_e92c03d205852ee550a03817fce860e35.png)8-2
 
 Traveling waves can be produced in finite systems by forced oscillation with an appropriate phase for the oscillations at the two ends. A simple example involves a stretched string with tension $T$ and linear mass density $\rho$. Given boundary conditions on the system so that 
 $$
@@ -143,21 +143,21 @@ $t = 0$.
 :::{figure} ../images/lt-33469-clipboard_e0e1398bfc77497470523c1541561744f.png
 :label: fig-8-2
 :enumerator: 8.2
-:alt: t = \pi / 4.
+:alt: t = π / 4.
 
 $t = \pi / 4$.
 :::
 :::{figure} ../images/lt-33468-clipboard_e8ce6b07512b24f0b222f59767a459a18.png
 :label: fig-8-3
 :enumerator: 8.3
-:alt: t = \pi / 2.
+:alt: t = π / 2.
 
 $t = \pi / 2$.
 :::
 :::{figure} ../images/lt-33467-clipboard_e6f6bd116a1fb098ddc0e33b1e05d450d.png
 :label: fig-8-4
 :enumerator: 8.4
-:alt: t = 3 \pi / 4.
+:alt: t = 3 π / 4.
 
 $t = 3 \pi / 4$.
 :::
@@ -406,7 +406,7 @@ The treatment of plane wave electromagnetic waves traveling in the $z$ direction
 
 ### Interferometers
 
-One of the wonderful features of light waves is that it is relatively easy to split them up and reassemble them. This feature is used in many optical devices, one of the simplest of
+One of the wonderful features of light waves is that it is relatively easy to split them up and reassemble them. This feature is used in many optical devices, one of the simplest of which is an **“interferometer,”** one version of which (the Michelson interferometer) is shown in schematic form in [Figure 8.8](#fig-8-8). A source produces a plane wave (as we will discuss in chapter 13, it cannot be quite a plane wave, but never mind that for now). The partially silvered mirror serves as a “beam splitter” by allowing some of the light to pass through, while reflecting the rest. Then the mirrors at the top and the right reflect the beams back. Then the partially silvered mirror serves as a “beam reassembler,” combining the beams from the top and the right into a single beam that travels on to the detector screen where the beam intensity (proportional to the square of the electric field) is measured. The important thing is that the light wave reaching the detector screen is the sum of two components that are coherent and yet have traveled different paths. What “coherent” means in this context is not only that the frequency is the same, but that the phase of the waves is correlated. In this case, that happens simply because the two components reaching the screen arise from the same incoming plane wave.
 
 :::{figure} ../images/lt-33473-clipboard_ef694abf6d6f0dc834306c2e7478458ad.png
 :label: fig-8-8
@@ -415,7 +415,6 @@ One of the wonderful features of light waves is that it is relatively easy to sp
 
 A schematic diagram of a Michelson interferometer.
 :::
-which is an **“interferometer,”** one version of which (the Michelson interferometer) is shown in schematic form in [Figure 8.8](#fig-8-8). A source produces a plane wave (as we will discuss in chapter 13, it cannot be quite a plane wave, but never mind that for now). The partially silvered mirror serves as a “beam splitter” by allowing some of the light to pass through, while reflecting the rest. Then the mirrors at the top and the right reflect the beams back. Then the partially silvered mirror serves as a “beam reassembler,” combining the beams from the top and the right into a single beam that travels on to the detector screen where the beam intensity (proportional to the square of the electric field) is measured. The important thing is that the light wave reaching the detector screen is the sum of two components that are coherent and yet have traveled different paths. What “coherent” means in this context is not only that the frequency is the same, but that the phase of the waves is correlated. In this case, that happens simply because the two components reaching the screen arise from the same incoming plane wave.
 
 Now the intensity of the light reaching the screen depends on the relative length of the two paths. Different path lengths will produce different phases. If the two components are in phase, the amplitudes will add and the screen will be bright. This is called “constructive interference”. If the two components are $180^{\circ}$ out of phase, the amplitudes will subtract and the screen will be dark. There will be what is called “destructive interference.”
 
@@ -678,7 +677,7 @@ This describes a solution that dies out exponentially in time. Whether it oscill
 
 ### Forced Oscillation
 
-![Figure](../images/lt-33478-clipboard_e05b8a71c51e5ed00284b6daa7ff9eca7.png)8-3 – 8-5
+![Program icon](../images/lt-33478-clipboard_e05b8a71c51e5ed00284b6daa7ff9eca7.png)8-3 – 8-5
 
 Now consider a forced oscillation, in which we drive one end of a translation invariant system with angular frequency $\omega$. After the free oscillations have died away, we are left with oscillation at the single, real angular frequency $\omega$. As always, in forced oscillation problems, we think of the real displacement of the end of the system as the real part of a complex displacement, proportional to $e^{-i \omega t}$. Then the dispersion relation, [8.83](#eq-8-83), applies. Now the dispersion relation determines $k$, and $k$ must be complex.
 
@@ -737,7 +736,7 @@ ______________________
 
 ### More on Coupled Pendulums
 
-![Figure](../images/lt-33479-clipboard_e2b90e05fb33576a39ab9caf9089dace1.png)8-6
+![Program icon](../images/lt-33479-clipboard_e2b90e05fb33576a39ab9caf9089dace1.png)8-6
 
 In the previous section, we saw how the angular wave number, $k$, can become complex in a system with friction. There is another important way in which $k$ can become complex. Consider the dispersion relation for the system of coupled pendulums, [5.35](#eq-5-35), which we can rewrite as follows: 
 $$
@@ -783,7 +782,7 @@ For any $\omega$, we can always solve the dispersion relation. However, in some 
 :::{figure} ../images/lt-33480-clipboard_eac03cc36e29bce24a9ab39ca6827b56b.png
 :label: fig-8-12
 :enumerator: 8.12
-:alt: k_{r}a and k_{i}a versus \omega.
+:alt: kᵣa and kᵢa versus ω.
 
 $k_{r}a$ and $k_{i}a$ versus $\omega$.
 :::
@@ -901,7 +900,7 @@ For air at standard temperature and pressure, the pressure is $1.01 \times 10^{6
 
 Consider the following circuit:
 
-![Figure](../images/lt-33561-clipboard_e7c9c7a9af8d669f4527052eac1d89bd9.png)
+![Program icon](../images/lt-33561-clipboard_e7c9c7a9af8d669f4527052eac1d89bd9.png)
 
 All the capacitors have the same capacitance, $C \approx 0.00667 \mu F,$, and all the inductors have the same inductance, $L \approx 150 \mu H$ and the same resistance, $R \approx 15 \Omega$ (this is the same problem as [5.4](#eq-5-4), but with nonzero resistance). The wire at the bottom is grounded so that $V_{0} = 0$. This circuit is an electrical analog of the translation invariant systems of coupled mechanical oscillators that we have discussed in this chapter.
 

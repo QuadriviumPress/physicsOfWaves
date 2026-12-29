@@ -218,7 +218,7 @@ Thus the solution for the real force is a sum of two terms. The term proportiona
 :::{figure} ../images/lt-34041-clipboard_ec1708d97d6bbe09eff1062f4dd4293a6.png
 :label: fig-2-4
 :enumerator: 2.4
-:alt: The elastic and absorptive amplitudes, plotted versus \omega_{d}. The absorptive amplitude is the dotted line.
+:alt: The elastic and absorptive amplitudes, plotted versus ω_d. The absorptive amplitude is the dotted line.
 
 The elastic and absorptive amplitudes, plotted versus $\omega_{d}$. The absorptive amplitude is the dotted line.
 :::
@@ -256,7 +256,7 @@ This is why $B$ is called the absorptive amplitude. It measures how fast energy 
 :::{figure} ../images/lt-34042-clipboard_e8ca031846509c308364060eef18b0ac5.png
 :label: fig-2-5
 :enumerator: 2.5
-:alt: The average power lost to the frictional force as a function of \omega_{d} for \Gamma=\omega_{0} / 2.
+:alt: The average power lost to the frictional force as a function of ω_d for Γ=ω₀ / 2.
 
 The average power lost to the frictional force as a function of $\omega_{d}$ for $\Gamma=\omega_{0} / 2$.
 :::
@@ -277,14 +277,14 @@ The $\Gamma$ is the “full width at half-maximum” of the power curve. In [Fig
 :::{figure} ../images/lt-34043-clipboard_e74d46b66dc2928fe81cf61b46e91524f.png
 :label: fig-2-6
 :enumerator: 2.6
-:alt: The average power lost to the frictional force as a function of \omega_{d} for \Gamma = \omega_{0} / 4.
+:alt: The average power lost to the frictional force as a function of ω_d for Γ = ω₀ / 4.
 
 The average power lost to the frictional force as a function of $\omega_{d}$ for $\Gamma = \omega_{0} / 4$.
 :::
 :::{figure} ../images/lt-34044-clipboard_eb129d5ce141f6fb1d7d7517ec557852b.png
 :label: fig-2-7
 :enumerator: 2.7
-:alt: The average power lost to the frictional force as a function of \omega_{d} for \Gamma = \omega_{0}.
+:alt: The average power lost to the frictional force as a function of ω_d for Γ = ω₀.
 
 The average power lost to the frictional force as a function of $\omega_{d}$ for $\Gamma = \omega_{0}$.
 :::
@@ -328,7 +328,7 @@ A plot of the phase lag versus frequency in a damped forced oscillator.
 
 ### Feeling It In Your Bones
 
-![Figure](../images/lt-34046-clipboard_e2e9f9c239387f42e03cc3e4c2b60f55c.png)2-1
+![Program icon](../images/lt-34046-clipboard_e2e9f9c239387f42e03cc3e4c2b60f55c.png)2-1
 
 We will discuss the physics of forced oscillations further in the context of the simple system shown in [Figure 2.9](#fig-2-9). The block has mass $m$. The block moves in a viscous fluid that provides a frictional force. We will imagine that the fluid is something like a thick silicone oil, so that the steady state solution is reached very quickly. The block is attached to a cord that runs over a pulley and is attached to a spring, as shown. The spring has spring constant $K$. You hold on to the other end of the spring and move it back and forth with displacement 
 $$
@@ -365,7 +365,7 @@ Now we will go over the solution again, stressing the physics of this system as 
 
 The first step is to go over to the complex force, as in [2.16](#eq-2-16). The result looks like
 
-![Figure](../images/lt-34049-clipboard_e4c4b4e55fdad338e4056d1e4e00be6c9.png)
+![Braces name the terms of the equation below, from left to right: inertial, frictional, spring and driving.](../images/lt-34049-clipboard_e4c4b4e55fdad338e4056d1e4e00be6c9.png)
 
 $$
 \frac{d^{2}}{d t^{2}} z(t)+\Gamma \frac{d}{d t} z(t)+\omega_{0}^{2} z(t)=\omega_{0}^{2} d_{0} e^{-i \omega_{d} t} \tag{2.39} \label{eq-2-39}

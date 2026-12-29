@@ -185,7 +185,7 @@ corresponding to $\beta=\pm 1$. The fact that there are at most two normal modes
 
 ### Boundary Conditions
 
-![Figure](../images/lt-33665-clipboard_ead07373d1448987617825d88c5561d5b.png)5-1
+![Program icon](../images/lt-33665-clipboard_ead07373d1448987617825d88c5561d5b.png)5-1
 
 We have now solved the problem of the oscillation of the infinite system. Armed with this result, we can put back in the physics of the walls. Any $\beta$ (except $\beta=\pm 1$) gives a pair of normal modes for the infinite system of [Figure 5.2](#fig-5-2). But only special values of $\beta$ will work for the finite system shown in [Figure 5.1](#fig-5-1). To find the normal modes of the system shown in [Figure 5.1](#fig-5-1), we use (4.56), the fact that **any linear combination of the two normal modes with the same angular frequency,** $\omega$**, is also a normal mode.** If we can find a linear combination that vanishes for $j = 0$ and for $j = N + 1$, it will be a normal mode of the system shown in [Figure 5.1](#fig-5-1). It is the vanishing of the normal mode at $j = 0$ and $j = N + 1$ that is the “boundary conditions” for this particular finite system.
 
@@ -371,7 +371,7 @@ The second mode here describes a situation in which each subsequent bead is more
 
 ### Fixed Ends
 
-![Figure](../images/lt-33669-clipboard_e114f9675e7ed90952ea1dfb4a8cd2aec.png)5-2
+![Program icon](../images/lt-33669-clipboard_e114f9675e7ed90952ea1dfb4a8cd2aec.png)5-2
 
 :::{figure} ../images/lt-33670-clipboard_eed2de40da54ca802361fe04ba290db55.png
 :label: fig-5-6
@@ -395,7 +395,7 @@ This is a very nice example of the standing wave normal modes, [5.33](#eq-5-33),
 
 $n = 1$.
 :::
-**![Figure](../images/lt-33672-clipboard_eba3d2a91f801e073aa5a72f0ddc7b73f.png)**
+**![Beads 1 to 4 lie along a dotted wave that passes through imaginary beads 0 and 5, drawn as dashed circles.](../images/lt-33672-clipboard_eba3d2a91f801e073aa5a72f0ddc7b73f.png)**
 
 :::{figure} ../images/book-fig-5-8.png
 :label: fig-5-8
@@ -443,7 +443,7 @@ A beaded string with free ends.
 
 ### Normal Modes for Free Ends
 
-![Figure](../images/lt-33676-clipboard_e0b666daa462074d8b039be7a2b135fe8.png)5-3
+![Program icon](../images/lt-33676-clipboard_e0b666daa462074d8b039be7a2b135fe8.png)5-3
 
 As before, we imagine that this is part of an infinite system of beads with space translation invariance. This is shown in [Figure 5.12](#fig-5-12). Here, the massless rings sliding on frictionless rods have been replaced by the imaginary (dashed) beads, 0 and 5. The dispersion relation is just the same as for any other infinite beaded string, [5.39](#eq-5-39). The question is, then, what kind of boundary condition on the infinite system corresponds to the physical boundary condition, that the end beads are free on one side? The answer is that we must have the first imaginary bead on either side move up and down with the last real bead, so that the coupling string from bead 0 is horizontal and exerts no transverse restoring force on bead 1 and the coupling string from bead 5 is horizontal and exerts no transverse restoring force on bead 4: 
 $$
@@ -506,14 +506,14 @@ In [5.48](#eq-5-48), $n = 0$ is the trivial mode in which all the beads move up 
 :::{figure} ../images/lt-33679-clipboard_e809451da9b927de31dcfc6fa4e6e022e.png
 :label: fig-5-14
 :enumerator: 5.14
-:alt: n = 1, A_{j}=\cos [(j-1 / 2) \pi / 4].
+:alt: n = 1, Aⱼ=cos [(j-1 / 2) π / 4].
 
 $n = 1$, $A_{j}=\cos [(j-1 / 2) \pi / 4]$.
 :::
 :::{figure} ../images/lt-33680-clipboard_e44462c816973c3334f3bba038b60a8ae.png
 :label: fig-5-15
 :enumerator: 5.15
-:alt: n = 2, A_{j}=\cos [(j-1 / 2) 2 \pi / 4].
+:alt: n = 2, Aⱼ=cos [(j-1 / 2) 2 π / 4].
 
 $n = 2$, $A_{j}=\cos [(j-1 / 2) 2 \pi / 4]$.
 :::
@@ -524,7 +524,7 @@ Forced oscillations can be analyzed using the methods of chapter 3. This always 
 :::{figure} ../images/lt-33681-clipboard_e1717d6e66e023e5c05547051fd705365.png
 :label: fig-5-16
 :enumerator: 5.16
-:alt: n = 3, A_{j}=\cos [(j-1 / 2) 3 \pi / 4] ..
+:alt: n = 3, Aⱼ=cos [(j-1 / 2) 3 π / 4].
 
 $n = 3$, $A_{j}=\cos [(j-1 / 2) 3 \pi / 4] .$.
 :::
@@ -724,7 +724,7 @@ where $x_{j}$ is the displacement of the $j$th block to the right and $Q_{j}$ is
 :::{figure} ../images/lt-33690-clipboard_e4e343c6c9829c7620ba1d57e3952fb24.png
 :label: fig-5-24
 :enumerator: 5.24
-:alt: A mechanical system analogous to [Figure 5.23](#fig-5-23).
+:alt: A mechanical system analogous to Figure 5.23.
 
 A mechanical system analogous to [Figure 5.23](#fig-5-23).
 :::
@@ -783,7 +783,7 @@ Let us use the results of this section to study a finite example, with boundary 
 :::{figure} ../images/lt-33693-clipboard_efaa62d991c6a7c000b7dd640bc519c53.png
 :label: fig-5-27
 :enumerator: 5.27
-:alt: A mechanical system analogous to [Figure 5.26](#fig-5-26).
+:alt: A mechanical system analogous to Figure 5.26.
 
 A mechanical system analogous to [Figure 5.26](#fig-5-26).
 :::
@@ -802,7 +802,7 @@ $$
 :::{figure} ../images/lt-33694-clipboard_e847f73fdbfa8ead5ffe0f9fd785ade93.png
 :label: fig-5-28
 :enumerator: 5.28
-:alt: A labeling of the inductors in [Figure 5.26](#fig-5-26).
+:alt: A labeling of the inductors in Figure 5.26.
 
 A labeling of the inductors in [Figure 5.26](#fig-5-26).
 :::
@@ -817,7 +817,7 @@ for $n$ = 1 to 3.
 
 A forced oscillation with three inductors.
 :::
-One more somewhat more practical example may be instructive. Consider the circuit shown in [Figure 5.29](#fig-5-29). The ![Figure](../images/lt-33696-clipboard_e2831b32e1f4ea50449b64252e54aac2d.png) in [Figure 5.29](#fig-5-29) stands for a source of harmonically varying voltage. We will assume that the voltage at this point in the circuit is fixed by the source, ![Figure](../images/lt-33696-clipboard_e2831b32e1f4ea50449b64252e54aac2d.png), to be 
+One more somewhat more practical example may be instructive. Consider the circuit shown in [Figure 5.29](#fig-5-29). The ![AC voltage source symbol](../images/lt-33696-clipboard_e2831b32e1f4ea50449b64252e54aac2d.png) in [Figure 5.29](#fig-5-29) stands for a source of harmonically varying voltage. We will assume that the voltage at this point in the circuit is fixed by the source, ![AC voltage source symbol](../images/lt-33696-clipboard_e2831b32e1f4ea50449b64252e54aac2d.png), to be 
 $$
 V \cos \omega t . \tag{5.76} \label{eq-5-76}
 $$
@@ -837,7 +837,7 @@ $$
 :::{figure} ../images/lt-33697-clipboard_e037ed30072030bba6450f537d480ab6c.png
 :label: fig-5-30
 :enumerator: 5.30
-:alt: The voltages in the system of [Figure 5.29](#fig-5-29).
+:alt: The voltages in the system of Figure 5.29.
 
 The voltages in the system of [Figure 5.29](#fig-5-29).
 :::
@@ -887,7 +887,7 @@ You should now be able to:
 
 Consider the small longitudinal oscillations of the system shown below:
 
-![Figure](../images/lt-33698-clipboard_e9a25279507dab24a62d972e41a14895a.png)
+![Four hanging blocks, numbered 1 to 4, are joined in a row by springs. Block 1 is also joined by a spring to a fixed support, and block 4 has a free right side.](../images/lt-33698-clipboard_e9a25279507dab24a62d972e41a14895a.png)
 
 In the picture above, each bob has mass $m$, each pendulum has length $\ell$, each spring has spring constant $\kappa$, and the equilibrium separation between bobs is $a$.
 
@@ -925,7 +925,7 @@ $$
 :label: prb-5-2
 :enumerator: 5.2
 
-![Figure](../images/lt-33699-clipboard_e89d3d32a981332605cb08261f797964b.png)
+![Five blocks between two walls overlap in staggered rows. Springs join each block to its nearest and next-nearest neighbors, and the end blocks to the walls.](../images/lt-33699-clipboard_e89d3d32a981332605cb08261f797964b.png)
 
 In the system shown above, all the blocks have mass m and they are constrained to move only horizontally. The long springs with six loops have spring constant $K$. The shorter springs, with three loops, have spring constant $2K$. The shortest springs, with two loops, have spring constant $3K$. As you will see in chapter 7, this is what we expect if the springs are all made out of the same material (see [Figure 7.1](#fig-7-1)). Find the normal modes of the system and the corresponding frequencies. Make sure that you justify any assumptions you make about the normal modes. **Hint:** Try to find an infinite system with space translation invariance that contains this in such a way that you can put in the physics of the walls as a boundary condition. **Another Hint:** This works simply only if the three loop springs have exactly twice the spring constant of the long springs. Your answer should explain why.
 
@@ -937,7 +937,7 @@ In the system shown above, all the blocks have mass m and they are constrained t
 
 In the beaded string shown below, the interval between neighboring beads is $a$, and the distance from the end beads to the walls is $a / 2$. All the beads have mass $m$ and are constrained to move only vertically, in the plane of the paper.
 
-![Figure](../images/lt-33700-clipboard_e9205720537722eafbf7b8c55cf5dc9b1.png)
+![Five beads on a string between two walls. The first and last beads are a/2 from the walls and neighboring beads are a apart.](../images/lt-33700-clipboard_e9205720537722eafbf7b8c55cf5dc9b1.png)
 
 Show that the physics of the left-hand wall can be incorporated by going to an infinite system and requiring the boundary condition $A_{0} = -A_{1}$.
 
@@ -953,7 +953,7 @@ Show that the physics of the left-hand wall can be incorporated by going to an i
 
 Consider the following circuit:
 
-![Figure](../images/lt-33701-clipboard_e0dd5eab05e0daecf6285648e663eac6e.png)
+![A ladder of six inductors along the top, joining points at voltages V₆ through V₀, with a capacitor from each of V₆ through V₁ to the bottom wire. V₀ is connected directly to the bottom wire.](../images/lt-33701-clipboard_e0dd5eab05e0daecf6285648e663eac6e.png)
 
 All the capacitors have the same capacitance, $C \approx 0.00667 \mu F$, and all the inductors have the same inductance, $L \approx 150 \mu H$ and no resistance. The center wire is grounded. This circuit is an electrical analog of the space translation invariant systems of coupled mechanical oscillators that we have discussed in this chapter.
 

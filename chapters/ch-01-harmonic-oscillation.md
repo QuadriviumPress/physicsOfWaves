@@ -271,7 +271,7 @@ In other words, the closer you are to the equilibrium point, the closer the actu
 :::{figure} ../images/lt-23882-screen_shot_2021-03-24_at_9.17.43_pm.png
 :label: fig-1-3
 :enumerator: 1.3
-:alt: The small dashed rectangle in [figure 1.2](#fig-1-2) expanded
+:alt: The small dashed rectangle in figure 1.2 expanded
 
 The small dashed rectangle in [figure 1.2](#fig-1-2) expanded
 :::
@@ -610,7 +610,7 @@ In the complex plane, [1.65](#eq-1-65) expresses the fact that a two-dimensional
 :::{figure} ../images/book-fig-1-7.png
 :label: fig-1-7
 :enumerator: 1.7
-:alt: The complex number 1 + i = \sqrt{2}e^{i\pi/4}.
+:alt: The complex number 1 + i = √2e^(iπ/4).
 
 The complex number $1 + i = \sqrt{2}e^{i\pi/4}$.
 :::
@@ -633,7 +633,7 @@ Equation [1.57](#eq-1-57) yields a number of relations that may seem surprising 
 
 ## 1.5: Exponential Solutions
 
-We are now ready to translate the conditions of linearity and time translation invariance into mathematics. What we will see is that the two properties of linearity and time translation invariance lead automatically to irreducible solutions satisfying [1.37](#eq-1-37), and furthermore that
+We are now ready to translate the conditions of linearity and time translation invariance into mathematics. What we will see is that the two properties of linearity and time translation invariance lead automatically to irreducible solutions satisfying [1.37](#eq-1-37), and furthermore that these irreducible solutions are just exponential. We do not need to use any other details about the equation of motion to get this result. Therefore our arguments will apply to much more complicated situations, in which there is damping or more degrees of freedom or both. **So long as the system has time translation invariance and linearity, the solutions will be sums of irreducible exponential solutions.**
 
 :::{figure} ../images/book-fig-1-8.png
 :label: fig-1-8
@@ -642,8 +642,6 @@ We are now ready to translate the conditions of linearity and time translation i
 
 Some special complex exponentials in the complex plane.
 :::
-
-these irreducible solutions are just exponential. We do not need to use any other details about the equation of motion to get this result. Therefore our arguments will apply to much more complicated situations, in which there is damping or more degrees of freedom or both. **So long as the system has time translation invariance and linearity, the solutions will be sums of irreducible exponential solutions.**
 
 We have seen that the solutions of homogeneous linear differential equations with constant coefficients, of the form,
 
@@ -915,8 +913,6 @@ $$
 I=\frac{dQ}{dt} \tag{1.112} \label{eq-1-112}
 $$
 
-To see how the LC circuit works, we can examine the voltages at various points in the system, as shown in [figure 1.13](#fig-1-13). For an inductor, the voltage drop across it is the rate of change of current through it, or
-
 :::{figure} ../images/book-fig-1-13.png
 :label: fig-1-13
 :enumerator: 1.13
@@ -925,7 +921,7 @@ To see how the LC circuit works, we can examine the voltages at various points i
 Voltages at various points in the LC circuit.
 :::
 
-
+To see how the LC circuit works, we can examine the voltages at various points in the system, as shown in [figure 1.13](#fig-1-13). For an inductor, the voltage drop across it is the rate of change of current through it, or
 $$
 -L\frac{dI}{dt}=V \tag{1.113} \label{eq-1-113}
 $$
@@ -1221,7 +1217,7 @@ You should use complex exponentials to derive the solutions, but express the res
 
 A block of mass M slides without friction between two springs of spring constant K and 2K, as shown. The block is constrained to move only left and right on the paper, so the system has only one degree of freedom.
 
-![Figure](../images/lt-24250-screen_shot_2021-04-28_at_12.31.01_am.png)
+![A block of mass M sits between two walls, joined to the left wall by a spring of constant K and to the right wall by a spring of constant 2K.](../images/lt-24250-screen_shot_2021-04-28_at_12.31.01_am.png)
 
 Calculate the oscillation angular frequency. If the velocity of the block when it is at its equilibrium position is v, calculate the amplitude of the oscillation.
 

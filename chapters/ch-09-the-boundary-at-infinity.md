@@ -278,7 +278,7 @@ Using [9.16](#eq-9-16), you can check that these are equal.
 
 ### Mass on a String
 
-![Figure](../images/lt-33451-clipboard_e4dbfb1e8322c96fac4643f42837e7efc.png)9-2
+![Program icon](../images/lt-33451-clipboard_e4dbfb1e8322c96fac4643f42837e7efc.png)9-2
 
 :::{figure} ../images/lt-33452-clipboard_eb1abd3e65236a9df70b1aef1b93fc81e.png
 :label: fig-9-3
@@ -615,7 +615,7 @@ In [Figure 9.7](#fig-9-7), $|\tau|$ and $|R|$ are plotted versus $\epsilon$ for 
 :::{figure} ../images/lt-33456-clipboard_eb9643aa72cfa02949364edc4eb572738.png
 :label: fig-9-7
 :enumerator: 9.7
-:alt: |\tau| and |R| plotted versus \epsilon for two masses on a string.
+:alt: |τ| and |R| plotted versus ε for two masses on a string.
 
 $|\tau|$ and $|R|$ plotted versus $\epsilon$ for two masses on a string.
 :::
@@ -811,7 +811,7 @@ The reflection in [9.98](#eq-9-98) varies rapidly with $k_{2}$, as shown in [Fig
 :::{figure} ../images/book-fig-9-10.png
 :label: fig-9-10
 :enumerator: 9.10
-:alt: Graph of |R|^{2} versus k_{2} for k_{1} / k_{2} = 3.
+:alt: Graph of |R|² versus k₂ for k₁ / k₂ = 3.
 
 Graph of $|R|^{2}$ versus $k_{2}$ for $k_{1} / k_{2} = 3$.
 :::
@@ -877,7 +877,7 @@ You should now be able to:
 :label: prb-9-1
 :enumerator: 9.1
 
-![Figure](../images/lt-33458-clipboard_e78a19b2e812c452c6105e1a8143131e2.png)
+![An infinite row of blocks joined by springs of constant K. Blocks have mass m in Region I and mass M in Region II. The last block m is at x = 0 and the first block M is at x = a.](../images/lt-33458-clipboard_e78a19b2e812c452c6105e1a8143131e2.png)
 
 Shown above is the boundary between two semi-infinite systems. To the left, there are identical blocks of mass $m$. To the right, there are identical blocks of mass $M$. They are connected as shown by identical massless springs with spring constant $K$, such that the equilibrium separation between neighboring blocks is $a$. Consider the reflection of a traveling longitudinal wave from the boundary between these two regions. That is, assume that in region I there is an incident wave of amplitude $A$ traveling to the right and a reflected wave traveling to the left. In a complex notation, the displacement of the mass with equilibrium position $x$ is 
 $$
@@ -901,7 +901,7 @@ for $x \geq 0$. What is the relation between $\omega$ and $k^{\prime}$? Find the
 
 An infinite line of coupled pendulums supports traveling waves, but it has no standing wave normal modes in which the displacement of the pendulums goes to zero at infinity. Consider, however, the system shown below:
 
-![Figure](../images/lt-33459-clipboard_ee2555a7419869d9b2a24716da8863a50.png)
+![An infinite row of blocks numbered through −3 to 3 and joined by springs. Every block hangs as a pendulum except block 0, which has no support string.](../images/lt-33459-clipboard_ee2555a7419869d9b2a24716da8863a50.png)
 
 Here block 0 is free to slide longitudinally with no gravitational restoring force, only the coupling due to the springs. If the blocks have mass $M$, the springs’ spring constant $K$, the separation between neighboring blocks is $a$, and the pendulums have length $\ell$, find the frequency of the standing wave normal mode of the system in which the displacements are $A e^{-\kappa x}$ for $x \geq 0$ and $A e^{\kappa x}$ for $x \leq 0$. **Hint:** Consider the subsystem, $-a \leq x \leq a$, as part of an infinite system with appropriate boundary conditions. Then you can get the answer directly from the dispersion relation.
 
@@ -911,7 +911,7 @@ Here block 0 is free to slide longitudinally with no gravitational restoring for
 :label: prb-9-3
 :enumerator: 9.3
 
-**![Figure](../images/lt-33460-clipboard_e8aff25ffcf7d8aa4a18726b0f9bdb5d9.png)**
+**![Two strings meet at a massless ring that slides on a vertical rod at x = 0.](../images/lt-33460-clipboard_e8aff25ffcf7d8aa4a18726b0f9bdb5d9.png)**
 
 Consider a string with linear mass density $\rho$, split into two pieces. The two halves are attached to a massless ring which slides vertically without friction on a rod at $x = 0$. One of the two halves is stretched in the negative $x$ direction with tension $T$. The other is stretched in the positive $x$ direction with tension $T^{\prime}$. Note that the vertical rod is necessary to balance the horizontal forces on the massless ring from the two strings with different tensions.
 
@@ -935,7 +935,7 @@ $$
 
 Consider traveling waves in an infinite system, part of which is shown below, for longitudinal (horizontal) motion of the blocks.
 
-![Figure](../images/lt-33461-clipboard_ef0aa9eb4f49091ef54bcb6e3c6ae3627.png)
+![Part of an infinite row of blocks numbered −3 to 3, joined by identical springs.](../images/lt-33461-clipboard_ef0aa9eb4f49091ef54bcb6e3c6ae3627.png)
 
 All the blocks have mass $m$, except for block 0 **which is massless**. The springs are massless and have spring constant $K$. The separation between neighboring blocks is $a$. To the left of block 0, which we will take to be at $x = 0$, there is an incoming and a reflected wave, so that the longitudinal displacement of the blocks for $x \leq 0$ has the form 
 $$
@@ -964,7 +964,7 @@ $$
 
 Consider a semi-infinite system of two kinds of massive string with different densities, shown below:
 
-![Figure](../images/lt-33462-clipboard_e9cf3167dc38e890edb89592840ba4823.png)
+![A string of density ρ runs from a driven end at x = −L to x = 0 in region I. It joins a string of density ρ′ that continues indefinitely to the right in region II.](../images/lt-33462-clipboard_e9cf3167dc38e890edb89592840ba4823.png)
 
 The density of the string in region $I$ is $\rho$ and in region $II$ is $\rho^{\prime}$. The tension in both strings is $T$. Suppose that the end at $x = −L$ is oscillated in the transverse direction with displacement $\chi \sin \omega t$. This produces an outgoing wave (moving to the right) in region $II$ with no incoming wave. Suppose that $\omega=\frac{\pi}{2 L} \sqrt{\frac{T}{\rho}}$. Find the displacement at the point $x = 0$ as a function of time.
 

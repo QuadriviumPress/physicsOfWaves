@@ -402,15 +402,13 @@ $$
 \psi(\vec{r}, t)=\int d k_{x} d k_{y} C\left(k_{x}, k_{y}\right) e^{i \vec{k} \cdot \vec{r}-i \omega t} \text { for } z>0 \tag{13.49} \label{eq-13-49}
 $$
 
-is very rapidly varying as a function of $k_{x}$ and $k_{y}$ **except for special values of** $k_{x}$ **and** $k_{y}$ **where the derivatives of the phase with respect to** $k_{x}$ **and** $k_{y}$ **vanish.** If the function is centered at $x = y = 0$ and is smooth,[^13-3-5] the $k$ derivatives of $C(k_{x}, k_{y})$ are of order $L$ and are
-
 :::{figure} ../images/lt-32775-clipboard_ea18f1b1113c21956dbc2932571da305a.png
 :label: fig-13-4
 :enumerator: 13.4
-:alt: irrelevant. Thus the contribution comes from k_{x}, k_{y} such that
-
-irrelevant. Thus the contribution comes from $k_{x}$, $k_{y}$ such that
+:alt: A distant observation point lies at angle θₓ from the normal to an opaque screen with a small opening. A triangle shows k with components kₓ and k_z in the same proportions.
 :::
+
+is very rapidly varying as a function of $k_{x}$ and $k_{y}$ **except for special values of** $k_{x}$ **and** $k_{y}$ **where the derivatives of the phase with respect to** $k_{x}$ **and** $k_{y}$ **vanish.** If the function is centered at $x = y = 0$ and is smooth,[^13-3-5] the $k$ derivatives of $C(k_{x}, k_{y})$ are of order $L$ and are irrelevant. Thus the contribution comes from $k_{x}$, $k_{y}$ such that
 $$
 \begin{aligned}
 \frac{\partial}{\partial k_{x}}\left(X k_{x}+Y k_{y}+Z \sqrt{\omega^{2} / v^{2}-k_{x}^{2}-k_{y}^{2}}\right) &=X-\frac{Z k_{x}}{\sqrt{\omega^{2} / v^{2}-k_{x}^{2}-k_{y}^{2}}}=0, \\
@@ -586,21 +584,21 @@ This determines the intensity distribution at large $z$. However, unlike the pre
 :::{figure} ../images/lt-32780-clipboard_ee71d31b2ca320b876001726b7ebc6055.png
 :label: fig-13-9
 :enumerator: 13.9
-:alt: The intensity distribution from [13.56](#eq-13-56) for small z.
+:alt: The intensity distribution from equation 13.56 for small z.
 
 The intensity distribution from [13.56](#eq-13-56) for small $z$.
 :::
 :::{figure} ../images/lt-32781-clipboard_e8a07f3b49fcff0399cf568096148cf99.png
 :label: fig-13-10
 :enumerator: 13.10
-:alt: The intensity distribution from [13.56](#eq-13-56) for intermediate z.
+:alt: The intensity distribution from equation 13.56 for intermediate z.
 
 The intensity distribution from [13.56](#eq-13-56) for intermediate $z$.
 :::
 :::{figure} ../images/lt-32782-clipboard_e95b42a8e621ba7810d44c8934d3271f2.png
 :label: fig-13-11
 :enumerator: 13.11
-:alt: The intensity distribution from [13.56](#eq-13-56) for large z.
+:alt: The intensity distribution from equation 13.56 for large z.
 
 The intensity distribution from [13.56](#eq-13-56) for large $z$.
 :::
@@ -709,7 +707,7 @@ $$
 :::{figure} ../images/lt-32783-clipboard_eaa137338f224850f55a5d87a3217eb8b.png
 :label: fig-13-12
 :enumerator: 13.12
-:alt: If b k_{x} / k=n \lambda, the interference is constructive.
+:alt: If b kₓ / k=n λ, the interference is constructive.
 
 If $b k_{x} / k=n \lambda$, the interference is constructive.
 :::
@@ -906,7 +904,7 @@ Note also the dependence of [13.94](#eq-13-94) on wavelength. The larger the wav
 
 13.6.1 Twisting the Grating
 
-Some interesting examples of the effects discussed in [13.48](#eq-13-48) occur when the incoming light wave comes at the grating at an angle with respect to the perpendicular. Starting with the
+Some interesting examples of the effects discussed in [13.48](#eq-13-48) occur when the incoming light wave comes at the grating at an angle with respect to the perpendicular. Starting with the grating lines in the $y$ direction and the grating in the $x$-$y$ plane, there are two different effects.
 
 :::{figure} ../images/lt-32788-clipboard_edc4ae5587ab8b98725cb354e47e11c64.png
 :label: fig-13-17
@@ -922,7 +920,6 @@ A transmission diffraction grating splits a beam of a single frequency.
 
 The pattern of three frequencies of light from a grating.
 :::
-grating lines in the $y$ direction and the grating in the $x$-$y$ plane, there are two different effects.
 
 #### Twisting Around the $y$ Axis
 
@@ -981,7 +978,7 @@ $$
 :::{figure} ../images/lt-32790-clipboard_ef9f285ca9608a9ff6f35750b4eddaf25.png
 :label: fig-13-19
 :enumerator: 13.19
-:alt: The pattern for a beam at an angle, \theta_{\text {in }}=\arcsin \lambda / a.
+:alt: The pattern for a beam at an angle, θᵢₙ=arcsin λ / a.
 
 The pattern for a beam at an angle, $\theta_{\text {in }}=\arcsin \lambda / a$.
 :::
@@ -995,7 +992,7 @@ Thus the diffraction pattern appears curved. What one sees on a screen or a reti
 
 ### Resolving Power
 
-The discussion so far has assumed that the diffraction grating is truly periodic. But this is only possible if the grating is infinite! In a finite grating, only the middle is periodic. The edges break the periodicity. In a grating consisting of only a finite number of grooves, $n$, the diffraction peaks are not infinitely sharp. They are not delta functions. However, as discussed at the beginning of this section, we actually already know what they look like in the finite
+The discussion so far has assumed that the diffraction grating is truly periodic. But this is only possible if the grating is infinite! In a finite grating, only the middle is periodic. The edges break the periodicity. In a grating consisting of only a finite number of grooves, $n$, the diffraction peaks are not infinitely sharp. They are not delta functions. However, as discussed at the beginning of this section, we actually already know what they look like in the finite case because we have solved the problem of diffraction from $n$ evenly spaced narrow slits, in [13.74](#eq-13-74). In the general situation for $n$ identical grooves, the intensity looks like [13.74](#eq-13-74) multiplied by some slowly varying function that depends on the shape of the grooves (by the convolution theorem, [13.79](#eq-13-79)). The important consequence of this is that the shape of a diffraction peak for an $n$-slit grating is roughly given by [13.74](#eq-13-74).
 
 :::{figure} ../images/lt-32791-clipboard_ed5e9440ef94715a05772719e88bfa3f8.png
 :label: fig-13-20
@@ -1004,7 +1001,6 @@ The discussion so far has assumed that the diffraction grating is truly periodic
 
 The diffraction pattern from a twisted grating.
 :::
-case because we have solved the problem of diffraction from $n$ evenly spaced narrow slits, in [13.74](#eq-13-74). In the general situation for $n$ identical grooves, the intensity looks like [13.74](#eq-13-74) multiplied by some slowly varying function that depends on the shape of the grooves (by the convolution theorem, [13.79](#eq-13-79)). The important consequence of this is that the shape of a diffraction peak for an $n$-slit grating is roughly given by [13.74](#eq-13-74).
 
 The shape of the diffraction peak is important for the following practical question. Suppose that you have a beam of light that consists of a superposition of light of two different frequencies. How close together do the frequencies have to be before their nontrivial diffraction peaks melt together, so that you cannot use your diffraction grating to distinguish them? The larger the number of grooves in the grating, the sharper the diffraction peaks and the easier it is to distinguish different frequencies.
 
@@ -1051,7 +1047,7 @@ The grooves of a blazed grating.
 :::{figure} ../images/lt-32796-clipboard_ea27ea2f5264a2fd59bc74c5a71dd920e.png
 :label: fig-13-25
 :enumerator: 13.25
-:alt: \theta \approx \theta_{1} / 2.
+:alt: θ ≈ θ₁ / 2.
 
 $\theta \approx \theta_{1} / 2.$
 :::
@@ -1195,8 +1191,6 @@ $$
 |\vec{k}+2 \pi \vec{d}|^{2}=|\vec{k}|^{2} \Rightarrow \vec{d} \cdot(\vec{k}+\pi \vec{d})=0. \tag{13.133} \label{eq-13-133}
 $$
 
-This relation is shown in [Figure 13.30](#fig-13-30). This shows that the $k$ vector of the refracted wave, $\vec{k}+2 \pi \vec{d}$, is just $\vec{k}$ reflected in a plane perpendicular to $\vec{d}$. We have seen that there are an
-
 :::{figure} ../images/lt-32803-clipboard_e90a8eebd6431d8b0be900f9a779af889.png
 :label: fig-13-30
 :enumerator: 13.30
@@ -1204,7 +1198,8 @@ This relation is shown in [Figure 13.30](#fig-13-30). This shows that the $k$ ve
 
 The Bragg scattering condition.
 :::
-infinite number of such planes in the lattice, separated by $1 /|\vec{d}|$. The contribution to the scattered wave from each of these planes adds **constructively** to the refracted wave. To see this, consider the phase difference between the incoming wave, $e^{i \vec{k} \cdot \vec{r}-i \omega t}$ and the diffracted wave $e^{i \vec{k}_{\alpha} \cdot \vec{r}-i \omega t}$ for $\vec{k}_{\alpha}=\vec{k}+2 \pi \vec{d}$. Evidently, the phase difference at any point $\vec{r}$ is 
+
+This relation is shown in [Figure 13.30](#fig-13-30). This shows that the $k$ vector of the refracted wave, $\vec{k}+2 \pi \vec{d}$, is just $\vec{k}$ reflected in a plane perpendicular to $\vec{d}$. We have seen that there are an infinite number of such planes in the lattice, separated by $1 /|\vec{d}|$. The contribution to the scattered wave from each of these planes adds **constructively** to the refracted wave. To see this, consider the phase difference between the incoming wave, $e^{i \vec{k} \cdot \vec{r}-i \omega t}$ and the diffracted wave $e^{i \vec{k}_{\alpha} \cdot \vec{r}-i \omega t}$ for $\vec{k}_{\alpha}=\vec{k}+2 \pi \vec{d}$. Evidently, the phase difference at any point $\vec{r}$ is 
 $$
 2 \pi \vec{d} \cdot \vec{r}. \tag{13.134} \label{eq-13-134}
 $$
@@ -1504,8 +1499,6 @@ If the plate is developed and illuminated by a plane wave, the original spherica
 
 ### Zone Plates
 
-The hologram of [Figure 13.34](#fig-13-34) can be used to bring part of a plane wave to a focus. The converging spherical wave shown in [Figure 13.36](#fig-13-36) is much stronger than the rest of the wave disturbance at the focus, $z=2 z_{0}$, $x=y=0$, because the amplitude of this part of the wave
-
 :::{figure} ../images/lt-32809-clipboard_ece5518fdd156d190a1417c5ca5e5b0d9.png
 :label: fig-13-36
 :enumerator: 13.36
@@ -1513,7 +1506,8 @@ The hologram of [Figure 13.34](#fig-13-34) can be used to bring part of a plane 
 
 A plane wave illuminating the photographic plate.
 :::
-increases as it approaches the focus. It has the form 
+
+The hologram of [Figure 13.34](#fig-13-34) can be used to bring part of a plane wave to a focus. The converging spherical wave shown in [Figure 13.36](#fig-13-36) is much stronger than the rest of the wave disturbance at the focus, $z=2 z_{0}$, $x=y=0$, because the amplitude of this part of the wave increases as it approaches the focus. It has the form 
 $$
 \frac{1}{r^{\prime}} e^{i k r^{\prime}}
 $$
@@ -1544,7 +1538,7 @@ $$
 k=|\vec{k}|=\omega / v.
 $$
 
-[13.127](#eq-13-127) describes the two coherent parts of the light wave incident on the photographic plate. For simplicity, we will assume that the signal in which we are actually interested, the reflected wave with Fourier transform $C(k_{x}, k_{y})$, is small compared to the reference wave $e^{i k z}$. This signal is what we would see if the photographic plate were removed and we placed
+[13.127](#eq-13-127) describes the two coherent parts of the light wave incident on the photographic plate. For simplicity, we will assume that the signal in which we are actually interested, the reflected wave with Fourier transform $C(k_{x}, k_{y})$, is small compared to the reference wave $e^{i k z}$. This signal is what we would see if the photographic plate were removed and we placed our eyes in the path of the reflected wave, but out of the path of the laser beam, as shown in [Figure 13.32](#fig-13-32).
 
 :::{figure} ../images/lt-32804-clipboard_e09e8ecb09982ab0e8f8eb4d65deb7d24.png
 :label: fig-13-31
@@ -1553,7 +1547,6 @@ $$
 
 Making a hologram.
 :::
-our eyes in the path of the reflected wave, but out of the path of the laser beam, as shown in [Figure 13.32](#fig-13-32).
 
 :::{figure} ../images/lt-32805-clipboard_e80386216468e0e99b2cb25c6d0c08dff.png
 :label: fig-13-32

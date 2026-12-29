@@ -168,7 +168,7 @@ $$
 :::{figure} ../images/lt-33565-clipboard_e1fa8d9b58934f9c80ab87c8e878df571.png
 :label: fig-7-2
 :enumerator: 7.2
-:alt: The stretching of the last spring is \psi(\ell, t)-\psi(\ell-a, t)
+:alt: The stretching of the last spring is ψ(ℓ, t)-ψ(ℓ-a, t)
 
 The stretching of the last spring is $\psi(\ell, t)-\psi(\ell-a, t)$
 :::

@@ -212,7 +212,7 @@ What we have seen here, in a simple example, is how to use the symmetry of an os
 
 ### Beats
 
-![Figure](../images/lt-33704-clipboard_e0b4aeb316b1bbb9da63e941d70fd1dc3.png)4-1
+![Program icon](../images/lt-33704-clipboard_e0b4aeb316b1bbb9da63e941d70fd1dc3.png)4-1
 
 The beginnings of wave phenomena can already be seen in this simple example. Suppose that we start the system oscillating by displacing block 1 an amount $d$ with block 2 held fixed in its equilibrium position, and then releasing both blocks from rest at time $t = 0$. The general solution has the form 
 $$
@@ -282,9 +282,9 @@ The complete transfer of energy back and forth from block 1 to block 2 is a feat
 
 ### Less Trivial Example
 
-![Figure](../images/lt-33705-clipboard_e535d6dbe79dafd2bda01bc0ff47d1199.png)4-2
+![Program icon](../images/lt-33705-clipboard_e535d6dbe79dafd2bda01bc0ff47d1199.png)4-2
 
-Take a hacksaw blade, fix one end and attach a mass to the other. This makes a nice oscillator with essentially only one degree of freedom (because the hacksaw blade will only bend back and forth easily in one way). Now take six identical blades and fix one end of each at a single point so that the blades fan out at $60^{\circ}$ angles from the center with their orientation such that they can bend back and forth **in the plane formed by the blades.** If you put a mass at the end of each, in a hexagonal pattern, you will have six uncoupled oscillators. But if instead you put identical magnets at the ends, the oscillators will be coupled together in some complicated way. You can see what the oscillations of this system look like in program 4-2 on the program
+Take a hacksaw blade, fix one end and attach a mass to the other. This makes a nice oscillator with essentially only one degree of freedom (because the hacksaw blade will only bend back and forth easily in one way). Now take six identical blades and fix one end of each at a single point so that the blades fan out at $60^{\circ}$ angles from the center with their orientation such that they can bend back and forth **in the plane formed by the blades.** If you put a mass at the end of each, in a hexagonal pattern, you will have six uncoupled oscillators. But if instead you put identical magnets at the ends, the oscillators will be coupled together in some complicated way. You can see what the oscillations of this system look like in program 4-2 on the program disk. If the displacements from the symmetrical equilibrium positions are small, the system is approximately linear. Despite the apparent complexity of this system, we can write down the normal modes and the corresponding angular frequencies with almost no work! The trick is to make clever use of the symmetry of this system.
 
 :::{figure} ../images/lt-33706-clipboard_e4826214db2ce93f8b8d65df2ae398d47.png
 :label: fig-4-3
@@ -293,7 +293,6 @@ Take a hacksaw blade, fix one end and attach a mass to the other. This makes a n
 
 A system of six coupled hacksaw blade oscillators. The arrows indicate the directions in which the displacements are measured.
 :::
-disk. If the displacements from the symmetrical equilibrium positions are small, the system is approximately linear. Despite the apparent complexity of this system, we can write down the normal modes and the corresponding angular frequencies with almost no work! The trick is to make clever use of the symmetry of this system.
 
 This system looks exactly the same if we rotate it by $60^{\circ}$ about its center. We should, therefore, take pains to analyze it in a manifestly symmetrical way. Let us label the masses 1 through 6 starting any place and going around counterclockwise. Let $x_{j}$ be the counterclockwise displacement of the $j$th block from its equilibrium position. As usual, we will arrange these coordinates in a vector:<sup>3</sup>
 $$

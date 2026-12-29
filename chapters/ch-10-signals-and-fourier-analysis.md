@@ -30,7 +30,7 @@ In this chapter, we will see how this works in the context of a forced oscillati
 
 ### Pulse on a String
 
-![Figure](../images/lt-33391-clipboard_e87ce6f99a3cc797fd6049cdbf011e374.png)10-1
+![Program icon](../images/lt-33391-clipboard_e87ce6f99a3cc797fd6049cdbf011e374.png)10-1
 
 We begin with the following illustrative problem: the transverse oscillations of a semiinfinite string stretched from $x = 0$ to $\infty$, driven at $x = 0$ with some arbitrary transverse signal $f(t)$, and with a boundary condition at infinity that there are no incoming traveling waves. This simple system is shown in [Figure 10.1](#fig-10-1).
 
@@ -165,7 +165,7 @@ For any other dispersion relation, the signal changes shape as it propagates, be
 
 ### Group Velocity
 
-![Figure](../images/lt-33394-clipboard_eeb7b7f9cb62720149d80c85b203f5164.png)10-2
+![Program icon](../images/lt-33394-clipboard_eeb7b7f9cb62720149d80c85b203f5164.png)10-2
 
 If you are clever, you can send signals in a dispersive medium. The trick is to send the signal not directly as the function, $f(t)$, but as a modulation of a harmonic signal, of the form 
 $$
@@ -199,7 +199,7 @@ Because of [10.20](#eq-10-20), the first factor varies slowly in $x$ and $t$ com
 :::{figure} ../images/lt-33395-clipboard_e6828adbbe7ec8c1a968daa1d82d4fb8e.png
 :label: fig-10-3
 :enumerator: 10.3
-:alt: The function [10.21](#eq-10-21) for t = 0 and k0/ks = 10.
+:alt: The function in equation 10.21 for t = 0 and k0/ks = 10.
 
 The function [10.21](#eq-10-21) for t = 0 and k0/ks = 10.
 :::
@@ -433,14 +433,14 @@ The pair [10.39](#eq-10-39)-[10.40](#eq-10-40) illustrates a very general fact a
 :::{figure} ../images/lt-33396-clipboard_ec92f55715cef3f7a47400819b829905e.png
 :label: fig-10-4
 :enumerator: 10.4
-:alt: f(t)=e^{-|\Gamma t|} for \Gamma=0.5 and \Gamma=2.
+:alt: f(t)=e^(-|Γ t|) for Γ=0.5 and Γ=2.
 
 $f(t)=e^{-|\Gamma t|}$ for $\Gamma=0.5$ and $\Gamma=2$.
 :::
 :::{figure} ../images/lt-33397-clipboard_e361f4a04ce6400cbe38c0c03e1743b97.png
 :label: fig-10-5
 :enumerator: 10.5
-:alt: C(\omega) for the same values of \Gamma.
+:alt: C(ω) for the same values of Γ.
 
 $C(\omega)$ for the same values of $\Gamma$.
 :::
@@ -568,7 +568,7 @@ In a real scattering experiment, we are interested not in an incoming harmonic w
 
 ### Scattering from a Boundary
 
-![Figure](../images/lt-33398-clipboard_e9a8b0c3d96b1f6275e02962df5cf5c88.png)10-3
+![Program icon](../images/lt-33398-clipboard_e9a8b0c3d96b1f6275e02962df5cf5c88.png)10-3
 
 We begin with the easier of the two examples. Consider the scattering of a wave packet from the boundary between two semi-infinite dispersionless strings both with tension $T$ and different densities, $\rho_{I}$ and $\rho_{II}$, as shown in [Figure 9.1](#fig-9-1). The dispersion relations are: 
 $$
@@ -645,9 +645,9 @@ This scattering process is animated in program 10-3. Here you can input differen
 
 ### Mass on a String
 
-![Figure](../images/lt-33399-clipboard_e02d07f438238a9841044b801fd0f1e60.png)10-4
+![Program icon](../images/lt-33399-clipboard_e02d07f438238a9841044b801fd0f1e60.png)10-4
 
-A more interesting example of the scattering of wave packets that can be worked out using the mathematics we have already done is the scattering of an incoming wave packet with the shape of [10.39](#eq-10-39) encountering a mass on a string. Here the dispersion relation is trivial, so the wave packet propagates without change of shape until it “hits” the mass. But then interesting things happen. This time, when we decompose the wave packet into its harmonic components, the reflection and transmission coefficients depend on $\omega$. When we add them
+A more interesting example of the scattering of wave packets that can be worked out using the mathematics we have already done is the scattering of an incoming wave packet with the shape of [10.39](#eq-10-39) encountering a mass on a string. Here the dispersion relation is trivial, so the wave packet propagates without change of shape until it “hits” the mass. But then interesting things happen. This time, when we decompose the wave packet into its harmonic components, the reflection and transmission coefficients depend on $\omega$. When we add them back up again to get the reflected and transmitted wave packets, we will find that the shape has changed. We will work this out in detail. The familiar setup is shown in [Figure 10.6](#fig-10-6).
 
 :::{figure} ../images/lt-33400-clipboard_ee34aa76e9c98d4d387470ce97a4d1b18.png
 :label: fig-10-6
@@ -656,7 +656,6 @@ A more interesting example of the scattering of wave packets that can be worked 
 
 A mass on a string.
 :::
-back up again to get the reflected and transmitted wave packets, we will find that the shape has changed. We will work this out in detail. The familiar setup is shown in [Figure 10.6](#fig-10-6).
 
 For an incoming harmonic wave of amplitude $A$, the displacement looks like 
 $$
@@ -1000,7 +999,7 @@ where $g$ is the acceleration of gravity, 980 in cgs units, $T$ is the surface t
 
 Consider the longitudinal oscillations of the system of blocks and **massless** springs shown below:
 
-![Figure](../images/lt-33411-clipboard_ead5c5ac485aa6049bc2d1b35bc75d12b.png)
+![A driven end on the left is joined by a spring to a semi-infinite row of identical blocks and springs. An arrow shows its motion along the row.](../images/lt-33411-clipboard_ead5c5ac485aa6049bc2d1b35bc75d12b.png)
 
 Each block has mass $m$. Each spring has spring constant $K$. The equilibrium separation between the blocks is $a$. The ring on the left is moved back and forth with displacement $B \cos \omega t$. This produces a traveling wave in the system moving to the right for $\omega<2 \sqrt{K / m}$. There is no traveling wave moving to the left.
 

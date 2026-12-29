@@ -102,18 +102,15 @@ This is just the method of normal coordinates adapted to the continuous situatio
 
 ### Free Ends
 
-Equation [6.8](#eq-6-8) is called the Fourier series for a function satisfying [6.7](#eq-6-7). Other boundary conditions yield different series. For example, consider a string with the $x = 0$ end fixed at
+Equation [6.8](#eq-6-8) is called the Fourier series for a function satisfying [6.7](#eq-6-7). Other boundary conditions yield different series. For example, consider a string with the $x = 0$ end fixed at $z = 0$. Suppose that the other end, at $x = \ell$ is attached to a massless ring that is free to slide along a frictionless rod in the $z$ direction, as shown in [Figure 6.1](#fig-6-1). We say that this system has one “free end” because the end at $x = \ell$ is free to slide in the transverse direction, even though it is fixed in the $x$ direction.
 
 :::{figure} ../images/lt-33584-clipboard_eb79f99020141fc62e62a83cf38881cf7.png
 :label: fig-6-1
 :enumerator: 6.1
 :alt: The string is fixed at the left wall. Its right end is attached to a massless ring free to slide along a vertical rod.
 
+A continuous string with one end free to oscillate in the transverse direction.
 :::
-
-[Figure 6.1](#fig-6-1): A continuous string with one end free to oscillate in the transverse direction.
-
-$z = 0$. Suppose that the other end, at $x = \ell$ is attached to a massless ring that is free to slide along a frictionless rod in the $z$ direction, as shown in [Figure 6.1](#fig-6-1). We say that this system has one “free end” because the end at $x = \ell$ is free to slide in the transverse direction, even though it is fixed in the $x$ direction.
 
 Because the rod is frictionless, the force on the ring due to the rod must have no component in the $z$ direction. But because the ring is massless, the total force on the ring must vanish. Therefore, the force on the ring due to the string must have no component in the $z$ direction. That implies that the string is horizontal at $x = \ell$. But the shape of the string at any given time is given by the graph of the transverse displacement, $\psi(x,t)$ versus $x^{2}$. Thus the slope of $\psi(x,t)$ at $x = \ell$ must vanish. Therefore, the appropriate boundary conditions for the displacement are 
 $$
@@ -182,14 +179,14 @@ $$
 :::{figure} ../images/lt-33588-clipboard_ed6ce394dc0714e3b288e7224e794c6ea.png
 :label: fig-6-2
 :enumerator: 6.2
-:alt: The function \psi(x) for w = 0.75.
+:alt: The function ψ(x) for w = 0.75.
 
 The function $\psi(x)$ for $w = 0.75$.
 :::
 :::{figure} ../images/lt-33589-clipboard_eb477af756e4713984436eb17e36c4097.png
 :label: fig-6-3
 :enumerator: 6.3
-:alt: The first term in the Fourier series for \psi(x). The dotted line is \psi(x).
+:alt: The first term in the Fourier series for ψ(x). The dotted line is ψ(x).
 
 The first term in the Fourier series for $\psi(x)$. The dotted line is $\psi(x)$.
 :::
@@ -198,7 +195,7 @@ We can reconstruct the function, $\psi(x)$, as a sum over the normal modes of th
 :::{figure} ../images/lt-33590-clipboard_ec57e04db948dc4c6cc0009da218fc5db.png
 :label: fig-6-4
 :enumerator: 6.4
-:alt: The sum of the first two terms in the Fourier series for \psi(x). The dotted line is \psi(x).
+:alt: The sum of the first two terms in the Fourier series for ψ(x). The dotted line is ψ(x).
 
 The sum of the first two terms in the Fourier series for $\psi(x)$. The dotted line is $\psi(x)$.
 :::
@@ -207,7 +204,7 @@ The first six terms are shown in [Figure 6.5](#fig-6-5). This is now a pretty go
 :::{figure} ../images/lt-33591-clipboard_eaa7e2b61dae815cefe1b70096fc0a3a2.png
 :label: fig-6-5
 :enumerator: 6.5
-:alt: The sum of the first six terms in the Fourier series for \psi(x). The dotted line is \psi(x).
+:alt: The sum of the first six terms in the Fourier series for ψ(x). The dotted line is ψ(x).
 
 The sum of the first six terms in the Fourier series for $\psi(x)$. The dotted line is $\psi(x)$.
 :::
@@ -221,7 +218,7 @@ does not include any modes with very small wavelengths. The smallest wavelength 
 :::{figure} ../images/lt-33592-clipboard_e0e7470d0e0722dac2e7428a8176e12b7.png
 :label: fig-6-6
 :enumerator: 6.6
-:alt: The first two terms in the Fourier series for \psi(x) and their sum.
+:alt: The first two terms in the Fourier series for ψ(x) and their sum.
 
 The first two terms in the Fourier series for $\psi(x)$ and their sum.
 :::
@@ -331,7 +328,7 @@ and $\operatorname{frac}(x)$ denotes the fractional part, i.e. $\operatorname{fr
 :::{figure} ../images/lt-33593-clipboard_e52244c12e9dcbd84e235cb6b710b7511.png
 :label: fig-6-8
 :enumerator: 6.8
-:alt: The h^{0} term in f(t) for h = 1 / 2 and w = 1 / 4.
+:alt: The h⁰ term in f(t) for h = 1 / 2 and w = 1 / 4.
 
 The $h^{0}$ term in $f(t)$ for $h = 1 / 2$ and $w = 1 / 4$.
 :::
@@ -346,8 +343,6 @@ The first two terms in $f(t)$ for $h = 1 / 2$ and $w = 1 / 4$.
 :::
 Adding the $h^{2}$ term gives the picture in [Figure 6.10](#fig-6-10), and so on.
 
-The final result is a very bumpy function, called a “fractal.” You cannot compute this function exactly, but you can include enough terms to get to any desired accuracy. Because
-
 :::{figure} ../images/lt-33595-clipboard_e88f8fe8eef9e46ca7592203a3c29a18a.png
 :label: fig-6-10
 :enumerator: 6.10
@@ -355,7 +350,8 @@ The final result is a very bumpy function, called a “fractal.” You cannot co
 
 The first three terms in $(f(t)$ for $h = 1 / 2$ and $w = 1 / 4$.
 :::
-the function is symmetric about $t = 1 / 2$, it is really only necessary to plot it from $0$ to $1 / 2$. Also because of the symmetry, it can be expressed in terms of a Fourier series of cosines, 
+
+The final result is a very bumpy function, called a “fractal.” You cannot compute this function exactly, but you can include enough terms to get to any desired accuracy. Because the function is symmetric about $t = 1 / 2$, it is really only necessary to plot it from $0$ to $1 / 2$. Also because of the symmetry, it can be expressed in terms of a Fourier series of cosines, 
 $$
 f(t)=\sum_{k=0}^{\infty} b_{k} \cos 2 \pi k t .
 $$
