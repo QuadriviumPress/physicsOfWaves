@@ -60,6 +60,13 @@ Read the [Preface](front/preface.md) or begin with
 [Harmonic Oscillation](chapters/ch-01-harmonic-oscillation.md).
 Use the chapter checklist to review the main ideas before trying the problems.
 
+## Downloadable editions
+
+<!-- export-downloads:start -->
+The published site lists the available PDF and Word editions here, with their
+export dates and source revisions. The website may contain more recent changes.
+<!-- export-downloads:end -->
+
 ## Source and license
 
 © Howard Georgi. Originally published by Prentice Hall (1993); rights returned
