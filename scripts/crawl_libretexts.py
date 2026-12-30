@@ -15,7 +15,7 @@ from urllib.parse import unquote, urljoin
 from bs4 import BeautifulSoup
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from config import HTML_CACHE, LIBRETEXTS_BASE, OUTLINE, USER_AGENT
+from config import BOOK, HTML_CACHE, LIBRETEXTS_BASE, OUTLINE, USER_AGENT
 from html_to_myst import slugify
 
 DELAY_S = 0.35
@@ -115,13 +115,7 @@ def crawl() -> dict:
 
     top = child_pages(LIBRETEXTS_BASE, root_html)
     outline: dict = {
-        "book": {
-            "title": "The Physics of Waves",
-            "authors": ["Howard Georgi"],
-            "license": "CC-BY-NC-SA-4.0",
-            "source_url": LIBRETEXTS_BASE,
-            "libretexts_url": LIBRETEXTS_BASE,
-        },
+        "book": BOOK,
         "front": [],
         "chapters": [],
         "back": [],
@@ -144,13 +138,10 @@ def crawl() -> dict:
                 {
                     "title": stitle,
                     "url": surl,
-                    "cache": str(cache_path_for(surl).relative_to(Path(HTML_CACHE).parent.parent)
-                                  if False else cache_path_for(surl).name),
+                    "cache": cache_path_for(surl).name,
                     "slug": section_slug(stitle, meta.get("number")),
                 }
             )
-            # fix cache field properly
-            sections[-1]["cache"] = cache_path_for(surl).name
 
         entry = {
             **meta,

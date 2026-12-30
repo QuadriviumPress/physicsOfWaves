@@ -10,6 +10,8 @@ from urllib.parse import urljoin, urlparse, unquote
 
 from bs4 import BeautifulSoup, NavigableString, Tag
 
+from libretexts_rules import FOOTER_AUTHORS, finish_math, render_box
+
 SKIP_FOOTER_RE = re.compile(
     r"^(Contributors and Attributions|Footnotes|References|This page titled)",
     re.I,
@@ -58,17 +60,8 @@ def clean_math(tex: str) -> str:
     # The source uses a bare % as a soft line break, but it is a LaTeX comment:
     # everything after it — including the closing delimiter — is swallowed.
     tex = re.sub(r"(?<!\\)%", "", tex)
-    # Blank lines inside $$…$$ break CommonMark/MyST math fencing, so KaTeX
-    # never sees the equation and raw $$ / \begin{array} leak into the HTML.
-    tex = re.sub(r"\n\s*\n+", "\n", tex)
-    # Bare sin/cos/tan render as italic variables; use operator macros.
-    # Also split single-letter coefficients (isin → i\sin) without touching arcsin.
-    tex = re.sub(r"(?<![\\a-zA-Z])(sin|cos|tan)(?![a-zA-Z])", r"\\\1", tex)
-    tex = re.sub(
-        r"(?<=(?<![a-zA-Z\\])[A-Za-z])(sin|cos|tan)(?![a-zA-Z])", r"\\\1", tex
-    )
     # LibreTexts often uses \[4pt] spacing in align — keep as-is (valid amsmath)
-    return tex.strip()
+    return finish_math(tex)
 
 
 # A row break inside amsmath is "\\", so "\\(" is a break followed by an open
@@ -346,7 +339,7 @@ class HtmlToMyst:
                 return ""
             if SKIP_FOOTER_RE.match(text):
                 return ""
-            if text.startswith("Howard Georgi") or text.startswith("Douglas Cline"):
+            if text.startswith(FOOTER_AUTHORS):
                 return ""
             return text
 
@@ -504,36 +497,7 @@ class HtmlToMyst:
         if not body and not title:
             return ""
 
-        # Four colons so nested figures (which use three) still close cleanly.
-        if kind in ("exercise", "problem"):
-            return self._exercise_box(title, body)
-        head = f"::::{{admonition}} {title}" if title else "::::{note}"
-        lines = [head]
-        if title:
-            lines.append(f":class: {kind}")
-        lines.append("")
-        lines.append(body)
-        lines.append("::::")
-        return "\n".join(lines)
-
-    def _exercise_box(self, title: str, body: str) -> str:
-        """LibreTexts box-exercise → MyST ``{exercise}`` admonition."""
-        enumerator = ""
-        m = re.search(r"(\d+(?:\.[0-9A-Za-z]+)+)\s*$", title)
-        if m:
-            enumerator = m.group(1)
-            title = title[: m.start()].strip(" :")
-        title = re.sub(r"^(Exercise|Problem)\s*", "", title, flags=re.I).strip()
-        lines = ["::::{exercise}" + (f" {title}" if title else "")]
-        if enumerator:
-            lines.append(f":label: prb-{enumerator.replace('.', '-')}")
-            lines.append(f":enumerator: {enumerator}")
-        lines.append("")
-        if body:
-            lines.append(body)
-            lines.append("")
-        lines.append("::::")
-        return "\n".join(lines)
+        return render_box(kind, title, body)
 
     def _figure(self, node: Tag) -> str:
         img = node.find("img")

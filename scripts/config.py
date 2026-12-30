@@ -19,3 +19,11 @@ LIBRETEXTS_BASE = (
 SOURCE_HOME = LIBRETEXTS_BASE
 USER_AGENT = "QuadriviumPress-myst-converter/0.1 (OER CC BY-NC-SA reuse)"
 AUTHOR_NAME = "Howard Georgi"
+
+BOOK = {
+    "title": "The Physics of Waves",
+    "authors": ["Howard Georgi"],
+    "license": "CC-BY-NC-SA-4.0",
+    "source_url": LIBRETEXTS_BASE,
+    "libretexts_url": LIBRETEXTS_BASE,
+}
