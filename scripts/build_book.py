@@ -99,6 +99,12 @@ def write_myst_yml(outline: dict) -> None:
         "    content: CC-BY-NC-SA-4.0",
         "  open_access: true",
         "  github: QuadriviumPress/physicsOfWaves",
+        "  thumbnail: images/social-card.png",
+        "  subject: Physics",
+        "  # Bindery media configuration",
+        "  plugins:",
+        "    - node_modules/@quadriviumpress/myst-media/export.mjs",
+        "  # End Bindery media configuration",
         "  keywords:",
         "    - waves",
         "    - vibrations",
@@ -112,6 +118,48 @@ def write_myst_yml(outline: dict) -> None:
         # as \tag{}. Auto-numbering would renumber every display equation from
         # 1 per page — including the ones marked \notag.
         "    equation: false",
+        "    exercise:",
+        "      enabled: true",
+        "      template: Problem %s",
+        "  error_rules:",
+        "    - id: static-action-file-copied",
+        "      severity: warn",
+        "    - rule: link-resolves",
+        "      severity: ignore",
+        "      keys:",
+        '        - "{http,https}://**"',
+        "    - rule: doi-link-valid",
+        "      severity: ignore",
+        "  downloads:",
+        "    - file: exports/physics-of-waves.pdf",
+        "      title: Download the book (PDF)",
+        "      static: true",
+        "    - file: exports/physics-of-waves.docx",
+        "      title: Download the book (Word)",
+        "      static: true",
+        "  exports:",
+        "    - id: book",
+        "      format: pdf+tex",
+        "      template: ./templates/book",
+        "      output: exports/physics-of-waves.pdf",
+        "      articles:",
+    ]
+    front_dir = Path(ROOT) / "front"
+    if front_dir.is_dir():
+        for path in sorted(front_dir.glob("*.md")):
+            lines.append(f"        - file: front/{path.name}")
+            lines.append("          level: 0")
+    for ch in outline["chapters"]:
+        lines.append(f"        - file: chapters/{ch['slug']}.md")
+        lines.append("          level: 0")
+    back_dir = Path(ROOT) / "back"
+    if back_dir.is_dir() and any(back_dir.glob("*.md")):
+        lines.append('        - title: "Closing"')
+        lines.append("          level: -1")
+        for path in sorted(back_dir.glob("*.md")):
+            lines.append(f"        - file: back/{path.name}")
+            lines.append("          level: 0")
+    lines += [
         "  abbreviations:",
         "    SI: International System of Units",
         "  toc:",
@@ -133,14 +181,28 @@ def write_myst_yml(outline: dict) -> None:
             for path in back_files:
                 lines.append(f"        - file: back/{path.name}")
     lines += [
+        "    - file: SOURCES.md",
+        "      searchable: false",
         "site:",
         f"  title: {book['title']}",
         "  options:",
         "    outline_maxdepth: 2",
         "    favicon: images/favicon.svg",
+        "    style: css/custom.css",
+        "    logo: images/logo.svg",
+        "    logo_dark: images/logo-dark.svg",
+        "    logo_alt: Sine wave crest over a green field",
+        "    logo_text: Physics of Waves",
         "  actions:",
         "    - title: LibreTexts edition",
         f"      url: {book['source_url']}",
+        "  nav:",
+        "    - title: Book catalogue",
+        "      url: https://quadriviumpress.github.io/",
+        "    - title: Sources & Attribution",
+        "      url: /sources",
+        "    - title: Contribute",
+        "      url: https://github.com/QuadriviumPress/physicsOfWaves/issues/new?labels=correction",
         "",
     ]
     Path(ROOT, "myst.yml").write_text("\n".join(lines), encoding="utf-8")

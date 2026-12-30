@@ -10,7 +10,7 @@ label: ch-05-waves
 
 [Chapter checklist](#review-05-checklist) · [Problems](#review-05-problems)
 
-The climax of this book comes early. Here we identify the crucial features of a system that supports waves — space translation invariance and local interactions.
+The climax of this book comes early. Here we identify the crucial features of a system that supports waves — space translation invariance and {term}`local interactions`.
 
 ::::{admonition} Chapter Preview
 :class: preview

@@ -16,6 +16,12 @@ project:
     content: CC-BY-NC-SA-4.0
   open_access: true
   github: QuadriviumPress/physicsOfWaves
+  thumbnail: images/social-card.png
+  subject: Physics
+  # Bindery media configuration
+  plugins:
+    - node_modules/@quadriviumpress/myst-media/export.mjs
+  # End Bindery media configuration
   keywords:
     - waves
     - vibrations
@@ -29,6 +35,62 @@ project:
     exercise:
       enabled: true
       template: Problem %s
+  error_rules:
+    - id: static-action-file-copied
+      severity: warn
+    - rule: link-resolves
+      severity: ignore
+      keys:
+        - "{http,https}://**"
+    - rule: doi-link-valid
+      severity: ignore
+  downloads:
+    - file: exports/physics-of-waves.pdf
+      title: Download the book (PDF)
+      static: true
+    - file: exports/physics-of-waves.docx
+      title: Download the book (Word)
+      static: true
+  exports:
+    - id: book
+      format: pdf+tex
+      template: ./templates/book
+      output: exports/physics-of-waves.pdf
+      articles:
+        - file: front/preface.md
+          level: 0
+        - file: chapters/ch-01-harmonic-oscillation.md
+          level: 0
+        - file: chapters/ch-02-forced-oscillation-and-resonance.md
+          level: 0
+        - file: chapters/ch-03-normal-modes.md
+          level: 0
+        - file: chapters/ch-04-symmetries.md
+          level: 0
+        - file: chapters/ch-05-waves.md
+          level: 0
+        - file: chapters/ch-06-continuum-limit-and-fourier-series.md
+          level: 0
+        - file: chapters/ch-07-longitudinal-oscillations-and-sound.md
+          level: 0
+        - file: chapters/ch-08-traveling-waves.md
+          level: 0
+        - file: chapters/ch-09-the-boundary-at-infinity.md
+          level: 0
+        - file: chapters/ch-10-signals-and-fourier-analysis.md
+          level: 0
+        - file: chapters/ch-11-two-and-three-dimensions.md
+          level: 0
+        - file: chapters/ch-12-polarization.md
+          level: 0
+        - file: chapters/ch-13-interference-and-diffraction.md
+          level: 0
+        - file: chapters/ch-14-shocks-and-wakes.md
+          level: 0
+        - title: "Closing"
+          level: -1
+        - file: back/glossary.md
+          level: 0
   abbreviations:
     SI: International System of Units
   toc:
@@ -66,3 +128,10 @@ site:
   actions:
     - title: LibreTexts edition
       url: https://phys.libretexts.org/Bookshelves/Waves_and_Acoustics/The_Physics_of_Waves_(Goergi)
+  nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
+    - title: Sources & Attribution
+      url: /sources
+    - title: Contribute
+      url: https://github.com/QuadriviumPress/physicsOfWaves/issues/new?labels=correction

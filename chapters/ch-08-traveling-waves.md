@@ -19,7 +19,7 @@ In an infinite translation invariant system, traveling waves arise naturally fro
 
 1. We begin by showing the connection between standing waves and traveling waves in infinite systems. A traveling wave in a linear system is a pair of standing waves put together with a special phase relation. We show how traveling waves can be produced in finite systems by appropriate forced oscillations.
 
-2. We then go on to discuss the force and power required to produce a traveling wave on a string, and introduce the useful idea of “impedance.”
+2. We then go on to discuss the force and power required to produce a traveling wave on a string, and introduce the useful idea of “{term}`impedance`.”
 
 3. We introduce and discuss the most important classical example of wave phenomena, electromagnetic waves and light.
 

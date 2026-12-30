@@ -222,7 +222,7 @@ Thus the solution for the real force is a sum of two terms. The term proportiona
 
 The elastic and absorptive amplitudes, plotted versus $\omega_{d}$. The absorptive amplitude is the dotted line.
 :::
-**The real part of** $\mathcal{A}$, $A=\operatorname{Re} \mathcal{A}$, **is called the elastic amplitude and the imaginary part of** $\mathcal{A}$, $B=\operatorname{Im} \mathcal{A}$, **is called the absorptive amplitude.** The reason for these names will become apparent below, when we consider the work done by the driving force.
+**The real part of** $\mathcal{A}$, $A=\operatorname{Re} \mathcal{A}$, **is called the {term}`elastic amplitude` and the imaginary part of** $\mathcal{A}$, $B=\operatorname{Im} \mathcal{A}$, **is called the absorptive amplitude.** The reason for these names will become apparent below, when we consider the work done by the driving force.
 
 ## 2.3: Resonance
 
@@ -288,7 +288,7 @@ The average power lost to the frictional force as a function of $\omega_{d}$ for
 
 The average power lost to the frictional force as a function of $\omega_{d}$ for $\Gamma = \omega_{0}$.
 :::
-This relation is even more interesting in view of the relationship between $\Gamma$ and the time dependence of the free oscillation. The lifetime of the state in free oscillation is of order $1 / \Gamma$. In other words, the width of the resonance peak in forced oscillation is inversely proportional to the lifetime of the corresponding normal mode of free oscillation. This inverse relation is important in many fields of physics. An extreme example is particle physics, where very short-lived particles can be described as resonances. The quantum mechanical waves associated with these particles have angular frequencies proportional to their energies, 
+This relation is even more interesting in view of the relationship between $\Gamma$ and the time dependence of the free oscillation. The lifetime of the state in free oscillation is of order $1 / \Gamma$. In other words, the width of the resonance peak in forced oscillation is inversely proportional to the lifetime of the corresponding {term}`normal mode` of free oscillation. This inverse relation is important in many fields of physics. An extreme example is particle physics, where very short-lived particles can be described as resonances. The quantum mechanical waves associated with these particles have angular frequencies proportional to their energies, 
 $$
 E=\hbar \omega \tag{2.31} \label{eq-2-31}
 $$

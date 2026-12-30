@@ -10,7 +10,7 @@ label: ch-01-harmonic-oscillation
 
 [Chapter checklist](#review-01-checklist) · [Problems](#review-01-problems)
 
-Oscillators are the basic building blocks of waves. We begin by discussing the harmonic oscillator. We will identify the general principles that make the harmonic oscillator so special and important. To make use of these principles, we must introduce the mathematical device of complex numbers. But the advantage of introducing this mathematics is that we can understand the solution to the harmonic oscillator problem in a new way. We show that the properties of linearity and time translation invariance lead to solutions that are complex exponential functions of time.
+Oscillators are the basic building blocks of waves. We begin by discussing the harmonic oscillator. We will identify the general principles that make the harmonic oscillator so special and important. To make use of these principles, we must introduce the mathematical device of complex numbers. But the advantage of introducing this mathematics is that we can understand the solution to the harmonic oscillator problem in a new way. We show that the properties of {term}`linearity` and {term}`time translation invariance` lead to solutions that are complex exponential functions of time.
 
 ::::{admonition} Chapter Preview
 :class: preview
@@ -21,7 +21,7 @@ In this chapter, we discuss harmonic oscillation in systems with only one degree
 
 2. We discuss linearity in more detail, arguing that it is the generic situation for small oscillations about a point of stable equilibrium;
 
-3. We discuss time translation invariance of the harmonic oscillator, and the connection between harmonic oscillation and uniform circular motion;
+3. We discuss time {term}`translation invariance` of the harmonic oscillator, and the connection between harmonic oscillation and uniform circular motion;
 
 4. We introduce complex numbers, and discuss their arithmetic;
 
@@ -78,7 +78,7 @@ $$
 ω ≡ \sqrt{\frac{K}{m}} \tag{1.5} \label{eq-1-5}
 $$
 
-is a constant with units of $T^{-1}$ called the “angular frequency.” The angular frequency will be a very important quantity in our study of wave phenomena. We will almost always denote it by the lower case Greek letter, ω (omega).
+is a constant with units of $T^{-1}$ called the “{term}`angular frequency`.” The angular frequency will be a very important quantity in our study of wave phenomena. We will almost always denote it by the lower case Greek letter, ω (omega).
 
 Because the equation involves a second time derivative but no higher derivatives, the most general solution involves two constants. This is just what we expect from the physics, because we can get a different solution for each value of the position and velocity of the block at the starting time. Generally, we will think about determining the solution in terms of the position and velocity of the block when we first get the motion started, at a time that we conventionally take to be t=0. For this reason, the process of determining the solution in terms of the position and velocity at a given time is called the “initial value problem.” The values of position and velocity at t = 0 are called initial conditions. For example, we can write the **most general solution**, (1.1.4), in terms of x(0) and x'(0), the displacement and velocity of the block at time t = 0. Setting t = 0 in (1.1.4) gives a = x(0). Differentiating and then setting t = 0 gives $b = ω x'(0)$. Thus
 
@@ -350,7 +350,7 @@ It turns out that for systems whose equations of motion are linear and time tran
 
 *________________________*
 
-*<sup>3</sup>The word “irreducible” is borrowed from the theory of group representations. In the language of group theory, the irreducible solution is an “irreducible representation of the translation group.” It just means “as simple as possible.”*
+*<sup>3</sup>The word “irreducible” is borrowed from the theory of group representations. In the language of group theory, the {term}`irreducible solution` is an “irreducible representation of the translation group.” It just means “as simple as possible.”*
 
 have the property, [1.38](#eq-1-38). However, for simple harmonic motion, this requires complex numbers. You can see this by noting that changing the clock setting by $π/ω$ just changes the sign of the solution with angular frequency $ω$, because both the $\cos$ and $\sin$ terms change sign:
 

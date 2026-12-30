@@ -373,7 +373,7 @@ Compare $Figures \text { } 14.3 \text {, } 14.11 \text {, } 14.12$ and $14.14$ w
 
 You should now be able to:
 
-1. ****
+1. 
 ::::
 
 (review-14-problems)=
