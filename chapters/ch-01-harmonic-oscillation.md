@@ -10,6 +10,12 @@ label: ch-01-harmonic-oscillation
 
 [Chapter checklist](#review-01-checklist) · [Problems](#review-01-problems)
 
+```{admonition} Can a harmonic oscillator have zero speed and nonzero acceleration?
+:class: dropdown qp-review qp-chapter
+
+Yes. At a turning point the restoring force is greatest in magnitude even though the velocity vanishes.
+```
+
 Oscillators are the basic building blocks of waves. We begin by discussing the harmonic oscillator. We will identify the general principles that make the harmonic oscillator so special and important. To make use of these principles, we must introduce the mathematical device of complex numbers. But the advantage of introducing this mathematics is that we can understand the solution to the harmonic oscillator problem in a new way. We show that the properties of {term}`linearity` and {term}`time translation invariance` lead to solutions that are complex exponential functions of time.
 
 ::::{admonition} Chapter Preview

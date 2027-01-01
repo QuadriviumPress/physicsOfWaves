@@ -10,6 +10,12 @@ label: ch-13-interference-and-diffraction
 
 [Chapter checklist](#review-13-checklist) · [Problems](#review-13-problems)
 
+```{admonition} What happens to double-slit fringe spacing if the slit separation doubles at fixed wavelength and screen distance?
+:class: dropdown qp-review qp-chapter
+
+In the small-angle limit the spacing halves because the path difference changes twice as fast with angle.
+```
+
 A “beam” of light is very familiar. A laser pointer, for example, produces a pattern of light that is almost like a transverse section of a plane wave. But not quite. The laser beam spreads as it travels. You might think that this is simply due to the imperfections in the laser. But, in fact, no matter how hard you try to perfect your laser, you cannot avoid some spreading. The problem is “diffraction.”
 
 Interference is a crucial part of the physics of diffraction. We have seen it already in one-dimensional situations such as interferometers and reflection from thin films. Here we begin to see what amazing things it does in more than one dimension.

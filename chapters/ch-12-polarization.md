@@ -10,6 +10,12 @@ label: ch-12-polarization
 
 [Chapter checklist](#review-12-checklist) · [Problems](#review-12-problems)
 
+```{admonition} What distinguishes circular polarization from linear polarization?
+:class: dropdown qp-review qp-chapter
+
+At a fixed location the transverse displacement rotates with constant magnitude instead of oscillating along one line.
+```
+
 In this chapter, we return to (9.46)-(9.48) and examine the consequences of Maxwell’s equations in a homogeneous material for a general traveling electromagnetic plane wave. The extra complication is polarization.
 
 ::::{admonition} Chapter Preview

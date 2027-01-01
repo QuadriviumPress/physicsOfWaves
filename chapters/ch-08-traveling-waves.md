@@ -10,6 +10,12 @@ label: ch-08-traveling-waves
 
 [Chapter checklist](#review-08-checklist) · [Problems](#review-08-problems)
 
+```{admonition} Which direction does a fixed crest move if its position satisfies x minus vt equals a constant, with v positive?
+:class: dropdown qp-review qp-chapter
+
+Solving for position gives a constant plus vt, so the crest moves toward increasing x.
+```
+
 In this chapter, we show how the same physics that leads to standing wave oscillations also gives rise to waves that move in space as well as time. We then go on to introduce the important physical example of light waves.
 
 ::::{admonition} Chapter Preview

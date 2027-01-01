@@ -10,6 +10,12 @@ label: ch-03-normal-modes
 
 [Chapter checklist](#review-03-checklist) · [Problems](#review-03-problems)
 
+```{admonition} How can you recognize a single normal mode from displacement graphs?
+:class: dropdown qp-review qp-chapter
+
+All coordinates oscillate at the same frequency with fixed relative amplitudes and phases.
+```
+
 Systems with several degrees of freedom appear to be much more complicated than the simple harmonic oscillator. What we will see in this chapter is that this is an illusion. When we look at it in the right way, we can see the simple oscillators inside the more complicated system.
 
 ::::{admonition} Chapter Preview

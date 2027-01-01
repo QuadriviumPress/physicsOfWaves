@@ -10,6 +10,12 @@ label: ch-05-waves
 
 [Chapter checklist](#review-05-checklist) · [Problems](#review-05-problems)
 
+```{admonition} Can a wave carry energy without carrying material along with it?
+:class: dropdown qp-review qp-chapter
+
+Yes. A traveling disturbance on a taut string transfers energy while each point oscillates transversely.
+```
+
 The climax of this book comes early. Here we identify the crucial features of a system that supports waves — space translation invariance and {term}`local interactions`.
 
 ::::{admonition} Chapter Preview

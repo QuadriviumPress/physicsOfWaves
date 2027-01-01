@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from config import BUILD, ROOT
 from libretexts_sections import (
-    convert_section, download_images, front_matter, load_outline, write_back, write_front,
+    convert_section, download_images, front_matter, load_outline, quick_review, write_back, write_front,
 )
 
 
@@ -60,7 +60,7 @@ Read the [Preface](front/preface.md) or begin with
 [Harmonic Oscillation](chapters/ch-01-harmonic-oscillation.md).
 Use the chapter checklist to review the main ideas before trying the problems.
 
-## Downloadable editions
+{quick_review(Path(ROOT, "index.md"))}## Downloadable editions
 
 <!-- export-downloads:start -->
 The published site lists the available PDF and Word editions here, with their

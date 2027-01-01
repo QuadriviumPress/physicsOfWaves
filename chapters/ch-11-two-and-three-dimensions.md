@@ -10,6 +10,12 @@ label: ch-11-two-and-three-dimensions
 
 [Chapter checklist](#review-11-checklist) · [Problems](#review-11-problems)
 
+```{admonition} Which direction does a plane wave travel relative to its constant-phase surfaces in an isotropic medium?
+:class: dropdown qp-review qp-chapter
+
+The wave vector points perpendicular to those surfaces.
+```
+
 The concepts of space translation invariance and local interactions can be extended to systems with more than one space dimension in a straightforward way. But in two and three dimensions, these ideas alone are not enough to determine the normal modes of an arbitrary system. One needs extra tricks, or plain hard work.
 
 ::::{admonition} Chapter Preview

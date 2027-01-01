@@ -10,6 +10,12 @@ label: ch-09-the-boundary-at-infinity
 
 [Chapter checklist](#review-09-checklist) · [Problems](#review-09-problems)
 
+```{admonition} Why does an outgoing wave on a semi-infinite string carry energy away from a driver?
+:class: dropdown qp-review qp-chapter
+
+There is no distant end to reflect it. Successive portions of the string receive the disturbance.
+```
+
 Although the wave phenomena we can see in the laboratory live in finite regions of space, it is often convenient to analyze them as if the traveling waves come in from and go out to infinity. We have described traveling waves in infinite translation invariant systems. But traveling waves are more complicated and more interesting in systems in which there are boundaries that break the translation symmetry.
 
 ::::{admonition} Chapter Preview

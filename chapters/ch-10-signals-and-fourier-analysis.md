@@ -10,6 +10,12 @@ label: ch-10-signals-and-fourier-analysis
 
 [Chapter checklist](#review-10-checklist) · [Problems](#review-10-problems)
 
+```{admonition} What happens to spectral width when a pulse is compressed in time?
+:class: dropdown qp-review qp-chapter
+
+The spectrum broadens. Faster changes require higher frequency components.
+```
+
 Traveling waves with a definite frequency carry energy but no information. They are just there, always have been and always will be. To send information, we must send a nonharmonic signal.
 
 ::::{admonition} Chapter Preview

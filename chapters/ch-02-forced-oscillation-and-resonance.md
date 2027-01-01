@@ -10,6 +10,12 @@ label: ch-02-forced-oscillation-and-resonance
 
 [Chapter checklist](#review-02-checklist) · [Problems](#review-02-problems)
 
+```{admonition} What happens to the width of a resonance peak as weak damping increases?
+:class: dropdown qp-review qp-chapter
+
+It broadens. Energy is lost more rapidly, so the response becomes less sharply tuned.
+```
+
 The forced oscillation problem will be crucial to our understanding of wave phenomena. Complex exponentials are even more useful for the discussion of damping and forced oscillations. They will help us to discuss forced oscillations without getting lost in algebra.
 
 ::::{admonition} Chapter Preview

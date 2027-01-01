@@ -10,6 +10,12 @@ label: ch-14-shocks-and-wakes
 
 [Chapter checklist](#review-14-checklist) · [Problems](#review-14-problems)
 
+```{admonition} Why can a source moving faster than the wave speed produce a wake?
+:class: dropdown qp-review qp-chapter
+
+The source outruns earlier disturbances. Their expanding wavefronts form a common envelope behind it.
+```
+
 In this chapter, we apply the tools of the previous chapter to analyze some beautiful and interesting phenomena — shock waves and the Kelvin boat wake.
 
 ## 14.1: Boat Wakes

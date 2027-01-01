@@ -10,6 +10,12 @@ label: ch-06-continuum-limit-and-fourier-series
 
 [Chapter checklist](#review-06-checklist) · [Problems](#review-06-problems)
 
+```{admonition} Why can a sum of smooth sinusoids approximate a sharp corner?
+:class: dropdown qp-review qp-chapter
+
+Higher harmonics introduce progressively shorter length scales. More terms resolve finer detail.
+```
+
 “Continuous” is in the eye of the beholder. Most systems that we think of as continuous are actually made up of discrete pieces. In this chapter, we show that a discrete system can look continuous at distance scales much larger than the separation between the parts. We will also explore the physics and mathematics of Fourier series.
 
 ::::{admonition} Chapter Preview

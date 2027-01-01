@@ -10,6 +10,12 @@ label: ch-07-longitudinal-oscillations-and-sound
 
 [Chapter checklist](#review-07-checklist) · [Problems](#review-07-problems)
 
+```{admonition} Which way do air particles move in a plane sound wave?
+:class: dropdown qp-review qp-chapter
+
+They oscillate parallel to the propagation direction, creating compressions and rarefactions.
+```
+
 Transverse oscillations of a continuous system are easy to visualize because you can see directly the function that describes the displacement. The mathematics of longitudinal oscillations of a continuous linear space translation invariant system is the same. It must be, because it is completely determined by the space translation invariance. But the physics is different.
 
 ::::{admonition} Chapter Preview

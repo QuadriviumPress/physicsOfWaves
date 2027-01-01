@@ -10,6 +10,12 @@ label: ch-04-symmetries
 
 [Chapter checklist](#review-04-checklist) · [Problems](#review-04-problems)
 
+```{admonition} What happens when the two masses in an antisymmetric mode of a symmetric pair are exchanged?
+:class: dropdown qp-review qp-chapter
+
+The displacement vector changes sign. Its shape and frequency are unchanged.
+```
+
 Symmetry is an important concept in physics and mathematics (and art!). In this chapter, we show how the mathematics of symmetry can be used to simplify the analysis of the normal modes of symmetrical systems.
 
 ::::{admonition} Chapter Preview
