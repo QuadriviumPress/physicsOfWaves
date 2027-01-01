@@ -1,6 +1,6 @@
 ---
 title: "4. Symmetries"
-short_title: "Chapter 4"
+short_title: "Chapter 4. Symmetries"
 label: ch-04-symmetries
 ---
 

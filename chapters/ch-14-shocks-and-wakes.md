@@ -1,6 +1,6 @@
 ---
 title: "14. Shocks and Wakes"
-short_title: "Chapter 14"
+short_title: "Chapter 14. Shocks and Wakes"
 label: ch-14-shocks-and-wakes
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "5. Waves"
-short_title: "Chapter 5"
+short_title: "Chapter 5. Waves"
 label: ch-05-waves
 ---
 

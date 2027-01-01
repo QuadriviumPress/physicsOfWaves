@@ -1,6 +1,6 @@
 ---
 title: "7. Longitudinal Oscillations and Sound"
-short_title: "Chapter 7"
+short_title: "Chapter 7. Longitudinal Oscillations and Sound"
 label: ch-07-longitudinal-oscillations-and-sound
 ---
 

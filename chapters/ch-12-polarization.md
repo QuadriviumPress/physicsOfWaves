@@ -1,6 +1,6 @@
 ---
 title: "12. Polarization"
-short_title: "Chapter 12"
+short_title: "Chapter 12. Polarization"
 label: ch-12-polarization
 ---
 

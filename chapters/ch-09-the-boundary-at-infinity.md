@@ -1,6 +1,6 @@
 ---
 title: "9. The Boundary at Infinity"
-short_title: "Chapter 9"
+short_title: "Chapter 9. The Boundary at Infinity"
 label: ch-09-the-boundary-at-infinity
 ---
 

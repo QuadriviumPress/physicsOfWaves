@@ -1,6 +1,6 @@
 ---
 title: "3. Normal Modes"
-short_title: "Chapter 3"
+short_title: "Chapter 3. Normal Modes"
 label: ch-03-normal-modes
 ---
 

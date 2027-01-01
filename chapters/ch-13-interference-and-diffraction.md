@@ -1,6 +1,6 @@
 ---
 title: "13. Interference and Diffraction"
-short_title: "Chapter 13"
+short_title: "Chapter 13. Interference and Diffraction"
 label: ch-13-interference-and-diffraction
 ---
 

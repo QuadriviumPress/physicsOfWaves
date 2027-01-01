@@ -22,7 +22,7 @@ def write_chapter(ch: dict, image_map: dict) -> list:
     label = ch["slug"]
     # A MyST target labels what *follows* it, so it has to precede the H1.
     parts = [
-        front_matter(title, f"Chapter {num}", label),
+        front_matter(title, f"Chapter {title}", label),
         f"(ch-{num})=\n",
         f"# {title}\n",
     ]

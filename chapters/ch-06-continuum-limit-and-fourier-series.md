@@ -1,6 +1,6 @@
 ---
 title: "6. Continuum Limit and Fourier Series"
-short_title: "Chapter 6"
+short_title: "Chapter 6. Continuum Limit and Fourier Series"
 label: ch-06-continuum-limit-and-fourier-series
 ---
 

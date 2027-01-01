@@ -1,6 +1,6 @@
 ---
 title: "1. Harmonic Oscillation"
-short_title: "Chapter 1"
+short_title: "Chapter 1. Harmonic Oscillation"
 label: ch-01-harmonic-oscillation
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "8. Traveling Waves"
-short_title: "Chapter 8"
+short_title: "Chapter 8. Traveling Waves"
 label: ch-08-traveling-waves
 ---
 

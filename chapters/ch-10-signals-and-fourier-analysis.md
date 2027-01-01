@@ -1,6 +1,6 @@
 ---
 title: "10. Signals and Fourier Analysis"
-short_title: "Chapter 10"
+short_title: "Chapter 10. Signals and Fourier Analysis"
 label: ch-10-signals-and-fourier-analysis
 ---
 

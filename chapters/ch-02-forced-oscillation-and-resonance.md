@@ -1,6 +1,6 @@
 ---
 title: "2. Forced Oscillation and Resonance"
-short_title: "Chapter 2"
+short_title: "Chapter 2. Forced Oscillation and Resonance"
 label: ch-02-forced-oscillation-and-resonance
 ---
 
