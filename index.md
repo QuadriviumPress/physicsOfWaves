@@ -20,6 +20,8 @@ Read the [Preface](front/preface.md) or begin with
 [Harmonic Oscillation](chapters/ch-01-harmonic-oscillation.md).
 Use the chapter checklist to review the main ideas before trying the problems.
 
+**Worked examples** · [From period to angular frequency](chapters/ch-01-harmonic-oscillation.md#worked-01) · [Measuring resonance width](chapters/ch-02-forced-oscillation-and-resonance.md#worked-02) · [Following a crest](chapters/ch-08-traveling-waves.md#worked-08)
+
 ## Quick review
 
 Try each question before opening it. Follow the link inside to review the topic.

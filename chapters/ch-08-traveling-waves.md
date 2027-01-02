@@ -8,7 +8,7 @@ label: ch-08-traveling-waves
 
 # 8. Traveling Waves
 
-[Chapter checklist](#review-08-checklist) · [Problems](#review-08-problems) · [Before you move on](#check-08)
+[Chapter checklist](#review-08-checklist) · [Problems](#review-08-problems) · [Following a crest](#worked-08) · [Before you move on](#check-08)
 
 ```{admonition} Which direction does a fixed crest move if its position satisfies x minus vt equals a constant, with v positive?
 :class: dropdown qp-review qp-chapter
@@ -940,6 +940,27 @@ ___________________
 [^8-7-6]: This hint dates from the days before Mathematica was generally available. You may choose to do the problem differently, and that is OK as long as you explain clearly what you are doing and understand it!
 
 ::::
+
+(worked-08)=
+## Following a crest
+
+**Quick reference** — For a sinusoidal traveling wave, phase speed satisfies $v=f\lambda$.
+
+```{admonition} Worked example
+**Problem** — Successive crests are 0.80 m apart and pass a marker every 0.20 s. What is the phase speed?
+
+**Strategy** — Use the time for one whole wavelength to pass.
+
+**Solution** — The frequency is 5.0 Hz, so the speed is $5.0(0.80)=4.0$ m/s.
+
+**Check** — In 0.20 s a crest advances 0.80 m.
+```
+
+```{warning} Common mistake
+A crest tracks a phase of the wave. A marked particle on the string can move transversely while the crest travels along it.
+```
+
+**Explore further** — See [wave motion and sound speed](https://quadriviumpress.com/physicsOfMusic/ch-02-wave-motion-and-the-speed-of-sound/) in *Physics of Music*.
 
 (check-08)=
 ## Before you move on

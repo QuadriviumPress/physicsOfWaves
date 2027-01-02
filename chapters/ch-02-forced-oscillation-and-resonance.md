@@ -8,7 +8,7 @@ label: ch-02-forced-oscillation-and-resonance
 
 # 2. Forced Oscillation and Resonance
 
-[Resonance width and lifetime](#study-check-02-resonance) · [Chapter checklist](#review-02-checklist) · [Problems](#review-02-problems) · [Before you move on](#check-02)
+[Resonance width and lifetime](#study-check-02-resonance) · [Chapter checklist](#review-02-checklist) · [Problems](#review-02-problems) · [Measuring resonance width](#worked-02) · [Before you move on](#check-02)
 
 ```{admonition} What happens to the width of a resonance peak as weak damping increases?
 :class: dropdown qp-review qp-chapter
@@ -501,6 +501,27 @@ $$
 For the $LC$ circuit shown in [Figure 1.10](#fig-1-10), suppose that the inductor has nonzero resistance, $R$. Write down the equation of motion for this system and find the relation between the friction term, $m \Gamma$, in the damped harmonic oscillator and the resistance, $R$, that completes the correspondence of [1.105](#eq-1-105). Suppose that the capacitors have capacitance, $C \approx 0.00667 \mu F$, the inductor has inductance, $L \approx 150 \mu H$ and the resistance, $R \approx 15 \Omega$. Solve the equation of motion and evaluate the constants that appear in your solution in units of seconds.
 
 ::::
+
+(worked-02)=
+## Measuring resonance width
+
+**Quick reference** — The full width at half maximum of a power peak is the separation of its two half-power frequencies.
+
+```{admonition} Worked example
+**Problem** — A power curve peaks at 80 W and crosses 40 W at 48 and 52 Hz. What is its width?
+
+**Strategy** — Subtract the lower crossing frequency from the upper one.
+
+**Solution** — The full width is $52-48=4$ Hz.
+
+**Check** — The angular frequency width is $2\pi(4)=8\pi$ rad/s.
+```
+
+```{warning} Common mistake
+For power proportional to squared amplitude, half power occurs at about 71% of peak amplitude. Half amplitude gives only a quarter of peak power.
+```
+
+**Explore further** — See [simulating a driven oscillator](https://quadriviumpress.com/modernClassicalMechanics/ch-10-driven-oscillations/) in *Modern Classical Mechanics*.
 
 (check-02)=
 ## Before you move on

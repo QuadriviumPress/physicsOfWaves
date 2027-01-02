@@ -8,7 +8,7 @@ label: ch-01-harmonic-oscillation
 
 # 1. Harmonic Oscillation
 
-[Chapter checklist](#review-01-checklist) · [Problems](#review-01-problems) · [Before you move on](#check-01)
+[Chapter checklist](#review-01-checklist) · [Problems](#review-01-problems) · [From period to angular frequency](#worked-01) · [Before you move on](#check-01)
 
 ```{admonition} Can a harmonic oscillator have zero speed and nonzero acceleration?
 :class: dropdown qp-review qp-chapter
@@ -1276,6 +1276,27 @@ Find the positions at which the particle is in stable equilibrium. Find the angu
 For the torsion pendulum of [figure 1.14](#fig-1-14), suppose that the pendulum consists of two 0.01 kg masses on a light rod of total length 0.1 m. If the generalized spring constant, α, is $5 × 10^{−7}$ N m, find the angular frequency of the oscillator.
 
 ::::
+
+(worked-01)=
+## From period to angular frequency
+
+**Quick reference** — For a periodic oscillation, $f=1/T$ and $\omega=2\pi f$.
+
+```{admonition} Worked example
+**Problem** — An oscillator completes 12 cycles in 6.0 s. What is its angular frequency?
+
+**Strategy** — Count cycles per second before converting to radians.
+
+**Solution** — The frequency is 2.0 Hz, so $\omega=4\pi$ rad/s.
+
+**Check** — Multiplying by the 0.50 s period gives $2\pi$ radians.
+```
+
+```{warning} Common mistake
+Using the cycle frequency as the coefficient of time in a cosine makes the predicted period too long by a factor of $2\pi$.
+```
+
+**Explore further** — See [simple harmonic motion](https://quadriviumpress.com/dynamicsTextbook/ch-03-simple-harmonic-motion/) in *Second-Year Dynamics*.
 
 (check-01)=
 ## Before you move on
