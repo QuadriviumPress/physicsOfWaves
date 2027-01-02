@@ -8,7 +8,7 @@ label: ch-03-normal-modes
 
 # 3. Normal Modes
 
-[Chapter checklist](#review-03-checklist) · [Problems](#review-03-problems)
+[Chapter checklist](#review-03-checklist) · [Problems](#review-03-problems) · [Before you move on](#check-03)
 
 ```{admonition} How can you recognize a single normal mode from displacement graphs?
 :class: dropdown qp-review qp-chapter
@@ -122,6 +122,7 @@ We will see below that this is an example of a very general relation.
 
 The forces on the two blocks in [Figure 3.3](#fig-3-3).
 :::
+(quick-review-2)=
 ### Linearity and Normal Modes
 
 ![Program icon](../images/lt-33731-clipboard_eab6f8664555cd092fb83f2135f6b6e46.png)3-1
@@ -1659,3 +1660,10 @@ $$
 Find and graph the average power lost to the frictional force as a function of $\omega$ from $\omega = 0$ to $10 s^{-1}$.
 
 ::::
+
+(check-03)=
+## Before you move on
+
+Which initial conditions excite just one normal mode of two identical coupled oscillators?
+
+Next · [4. Symmetries](ch-04-symmetries.md)

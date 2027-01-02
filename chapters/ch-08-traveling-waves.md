@@ -8,7 +8,7 @@ label: ch-08-traveling-waves
 
 # 8. Traveling Waves
 
-[Chapter checklist](#review-08-checklist) · [Problems](#review-08-problems)
+[Chapter checklist](#review-08-checklist) · [Problems](#review-08-problems) · [Before you move on](#check-08)
 
 ```{admonition} Which direction does a fixed crest move if its position satisfies x minus vt equals a constant, with v positive?
 :class: dropdown qp-review qp-chapter
@@ -36,6 +36,7 @@ In an infinite translation invariant system, traveling waves arise naturally fro
 6. We discuss traveling waves in systems with damping and in systems with high and/or low frequency cut-offs.
 ::::
 
+(quick-review-3)=
 ## 8.1: Standing and Traveling Waves
 
 ### What is It That is Moving?
@@ -939,3 +940,10 @@ ___________________
 [^8-7-6]: This hint dates from the days before Mathematica was generally available. You may choose to do the problem differently, and that is OK as long as you explain clearly what you are doing and understand it!
 
 ::::
+
+(check-08)=
+## Before you move on
+
+How can you tell the direction of travel from the sign of the time term in the phase?
+
+Next · [9. The Boundary at Infinity](ch-09-the-boundary-at-infinity.md)

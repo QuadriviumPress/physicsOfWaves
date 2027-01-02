@@ -8,7 +8,7 @@ label: ch-11-two-and-three-dimensions
 
 # 11. Two and Three Dimensions
 
-[Chapter checklist](#review-11-checklist) · [Problems](#review-11-problems)
+[Chapter checklist](#review-11-checklist) · [Problems](#review-11-problems) · [Before you move on](#check-11)
 
 ```{admonition} Which direction does a plane wave travel relative to its constant-phase surfaces in an isotropic medium?
 :class: dropdown qp-review qp-chapter
@@ -2290,3 +2290,10 @@ The focal length of the convex lens is $f_{1}$ and the focal length of the conca
 The appearance of the rainbows depends dramatically on the index of refraction of water. Describe in detail what the rainbows look like if $n$ were decreased by 0.03 for each frequency of light? Discuss the first and second rainbows and Alexander’s dark band.
 
 ::::
+
+(check-11)=
+## Before you move on
+
+How would you identify the direction of propagation from a wave vector?
+
+Next · [12. Polarization](ch-12-polarization.md)

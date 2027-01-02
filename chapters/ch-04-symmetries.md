@@ -8,7 +8,7 @@ label: ch-04-symmetries
 
 # 4. Symmetries
 
-[Chapter checklist](#review-04-checklist) · [Problems](#review-04-problems)
+[Chapter checklist](#review-04-checklist) · [Problems](#review-04-problems) · [Before you move on](#check-04)
 
 ```{admonition} What happens when the two masses in an antisymmetric mode of a symmetric pair are exchanged?
 :class: dropdown qp-review qp-chapter
@@ -523,3 +523,10 @@ Consider a system of six identical masses that are free to slide without frictio
 Show that [4.43](#eq-4-43) is the most general symmetric $6 \times 6$ matrix satisfying [4.44](#eq-4-44).
 
 ::::
+
+(check-04)=
+## Before you move on
+
+How does a symmetry of the system restrict the possible mode shapes?
+
+Next · [5. Waves](ch-05-waves.md)

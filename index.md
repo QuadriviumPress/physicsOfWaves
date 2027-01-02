@@ -10,6 +10,10 @@ This MyST edition is a web-native conversion of the structured
 [LibreTexts](https://phys.libretexts.org/Bookshelves/Waves_and_Acoustics/The_Physics_of_Waves_(Goergi)) edition of Georgi's open textbook
 on vibrations and waves.
 
+## Who this book is for
+
+Students who have studied introductory mechanics and calculus can use this book to connect the motion of one oscillator to waves in continuous systems. The early chapters develop complex exponentials and the matrix methods used for normal modes.
+
 ## Start reading
 
 Read the [Preface](front/preface.md) or begin with
@@ -25,7 +29,7 @@ Try each question before opening it. Follow the link inside to review the topic.
 
 At equilibrium. The spring potential energy is then at its minimum, leaving the greatest share of the energy in motion.
 
-[Review harmonic oscillation](chapters/ch-01-harmonic-oscillation.md)
+[Review motion of a harmonic oscillator](chapters/ch-01-harmonic-oscillation.md#quick-review-1)
 ```
 
 ```{admonition} Can two coupled oscillators move at just one frequency?
@@ -33,7 +37,7 @@ At equilibrium. The spring potential energy is then at its minimum, leaving the 
 
 Yes. Start them in a single normal mode with the correct relative displacements and velocities. Both then oscillate at that mode’s frequency.
 
-[Review normal modes](chapters/ch-03-normal-modes.md)
+[Review linearity and normal modes](chapters/ch-03-normal-modes.md#quick-review-2)
 ```
 
 ```{admonition} A crest moves 6 m in 2 s. If crests are 1.5 m apart, how often do they pass a fixed point?
@@ -41,7 +45,7 @@ Yes. Start them in a single normal mode with the correct relative displacements 
 
 The wave travels at 3 m/s. Dividing by the spacing gives two crests per second.
 
-[Review traveling waves](chapters/ch-08-traveling-waves.md)
+[Review traveling waves and wave speed](chapters/ch-08-traveling-waves.md#quick-review-3)
 ```
 
 ## Downloadable editions

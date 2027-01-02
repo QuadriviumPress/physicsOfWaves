@@ -8,7 +8,7 @@ label: ch-06-continuum-limit-and-fourier-series
 
 # 6. Continuum Limit and Fourier Series
 
-[Chapter checklist](#review-06-checklist) · [Problems](#review-06-problems)
+[Chapter checklist](#review-06-checklist) · [Problems](#review-06-problems) · [Before you move on](#check-06)
 
 ```{admonition} Why can a sum of smooth sinusoids approximate a sharp corner?
 :class: dropdown qp-review qp-chapter
@@ -387,3 +387,10 @@ $$
 with m terms, for $m = 5$, $10$, and $20$ (or more if you have a fast computer).
 
 ::::
+
+(check-06)=
+## Before you move on
+
+Which Fourier components vanish for an odd periodic function?
+
+Next · [7. Longitudinal Oscillations and Sound](ch-07-longitudinal-oscillations-and-sound.md)

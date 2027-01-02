@@ -8,7 +8,7 @@ label: ch-13-interference-and-diffraction
 
 # 13. Interference and Diffraction
 
-[Chapter checklist](#review-13-checklist) · [Problems](#review-13-problems)
+[Chapter checklist](#review-13-checklist) · [Problems](#review-13-problems) · [Before you move on](#check-13)
 
 ```{admonition} What happens to double-slit fringe spacing if the slit separation doubles at fixed wavelength and screen distance?
 :class: dropdown qp-review qp-chapter
@@ -1606,3 +1606,10 @@ $$
 where $\lambda$ is the wavelength of the light. Since $\lambda$ is a very small distance, it pays to pick $\theta$ small to spread out the pattern on the photographic plate.
 
 Note, also, that the order $C^{2}$ terms that we dropped really don’t do any harm even if $C$ is not small. Because their $x$ and $y$ dependence is proportional to that of the signal times its complex conjugate, the typical $k_{x}$ and $k_{y}$ for these terms are zero and they travel roughly in the direction of the reference beam. They don’t reach your eye in [13.33](#eq-13-33).
+
+(check-13)=
+## Before you move on
+
+How does changing the slit separation affect the fringe spacing?
+
+Next · [14. Shocks and Wakes](ch-14-shocks-and-wakes.md)

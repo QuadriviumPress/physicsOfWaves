@@ -8,7 +8,7 @@ label: ch-05-waves
 
 # 5. Waves
 
-[Chapter checklist](#review-05-checklist) · [Problems](#review-05-problems)
+[Chapter checklist](#review-05-checklist) · [Problems](#review-05-problems) · [Before you move on](#check-05)
 
 ```{admonition} Can a wave carry energy without carrying material along with it?
 :class: dropdown qp-review qp-chapter
@@ -985,3 +985,10 @@ $$
 Find $A_{j}$ and $B_{j}$.
 
 ::::
+
+(check-05)=
+## Before you move on
+
+How can the phase of a wave change while the medium stays near equilibrium?
+
+Next · [6. Continuum Limit and Fourier Series](ch-06-continuum-limit-and-fourier-series.md)

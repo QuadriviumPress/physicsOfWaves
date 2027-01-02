@@ -8,7 +8,7 @@ label: ch-14-shocks-and-wakes
 
 # 14. Shocks and Wakes
 
-[Chapter checklist](#review-14-checklist) · [Problems](#review-14-problems)
+[Chapter checklist](#review-14-checklist) · [Problems](#review-14-problems) · [Before you move on](#check-14)
 
 ```{admonition} Why can a source moving faster than the wave speed produce a wake?
 :class: dropdown qp-review qp-chapter
@@ -384,3 +384,8 @@ You should now be able to:
 
 (review-14-problems)=
 ## Problems
+
+(check-14)=
+## Before you move on
+
+Sketch the wake as the source moves faster relative to the wave speed.

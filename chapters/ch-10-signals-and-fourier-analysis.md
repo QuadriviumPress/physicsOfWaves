@@ -8,7 +8,7 @@ label: ch-10-signals-and-fourier-analysis
 
 # 10. Signals and Fourier Analysis
 
-[Chapter checklist](#review-10-checklist) · [Problems](#review-10-problems)
+[Chapter checklist](#review-10-checklist) · [Problems](#review-10-problems) · [Before you move on](#check-10)
 
 ```{admonition} What happens to spectral width when a pulse is compressed in time?
 :class: dropdown qp-review qp-chapter
@@ -1029,3 +1029,10 @@ $$
 5. Explain the relation between the answers to parts c. and d. You may be able to do this part even if you have gotten confused in the algebra. Think about the physics and try to understand what must be going on.
 
 ::::
+
+(check-10)=
+## Before you move on
+
+How does shortening a pulse affect the spread of its frequencies?
+
+Next · [11. Two and Three Dimensions](ch-11-two-and-three-dimensions.md)

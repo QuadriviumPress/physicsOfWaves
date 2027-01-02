@@ -8,7 +8,7 @@ label: ch-09-the-boundary-at-infinity
 
 # 9. The Boundary at Infinity
 
-[Chapter checklist](#review-09-checklist) · [Problems](#review-09-problems)
+[Chapter checklist](#review-09-checklist) · [Problems](#review-09-problems) · [Before you move on](#check-09)
 
 ```{admonition} Why does an outgoing wave on a semi-infinite string carry energy away from a driver?
 :class: dropdown qp-review qp-chapter
@@ -999,3 +999,10 @@ If possible, you should present the results in the form of a graph of the absolu
 **Hint:** For $n = 3$, the result should look like the graph in [Figure 9.11](#fig-9-11).
 
 ::::
+
+(check-09)=
+## Before you move on
+
+What boundary condition selects an outgoing wave?
+
+Next · [10. Signals and Fourier Analysis](ch-10-signals-and-fourier-analysis.md)

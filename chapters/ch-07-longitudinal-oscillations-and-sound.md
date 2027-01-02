@@ -8,7 +8,7 @@ label: ch-07-longitudinal-oscillations-and-sound
 
 # 7. Longitudinal Oscillations and Sound
 
-[Chapter checklist](#review-07-checklist) · [Problems](#review-07-problems)
+[Chapter checklist](#review-07-checklist) · [Problems](#review-07-problems) · [Before you move on](#check-07)
 
 ```{admonition} Which way do air particles move in a plane sound wave?
 :class: dropdown qp-review qp-chapter
@@ -600,3 +600,10 @@ Show that when $\omega \ell / v$ is small, [7.64](#eq-7-64) reduces to the Helmh
 See whether you can see the end effect, [7.59](#eq-7-59), or distinguish the area of the top of the neck from the bottom — that is, see which works better in [7.57](#eq-7-57). Comment, as quantitatively as you can, on the errors in your experiment, and on the relative merits of the approximate expressions that you have tested.
 
 ::::
+
+(check-07)=
+## Before you move on
+
+Where are pressure variations largest relative to displacement nodes in a standing sound wave?
+
+Next · [8. Traveling Waves](ch-08-traveling-waves.md)

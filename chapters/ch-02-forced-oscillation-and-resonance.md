@@ -8,7 +8,7 @@ label: ch-02-forced-oscillation-and-resonance
 
 # 2. Forced Oscillation and Resonance
 
-[Chapter checklist](#review-02-checklist) · [Problems](#review-02-problems)
+[Resonance width and lifetime](#study-check-02-resonance) · [Chapter checklist](#review-02-checklist) · [Problems](#review-02-problems) · [Before you move on](#check-02)
 
 ```{admonition} What happens to the width of a resonance peak as weak damping increases?
 :class: dropdown qp-review qp-chapter
@@ -266,6 +266,7 @@ This is why $B$ is called the absorptive amplitude. It measures how fast energy 
 
 The average power lost to the frictional force as a function of $\omega_{d}$ for $\Gamma=\omega_{0} / 2$.
 :::
+(study-check-02-resonance)=
 ### Resonance Width and Lifetime
 
 Both the height and the width of the resonance curve in [Figure 2.5](#fig-2-5) are determined by the frictional term, $\Gamma$, in the equation of motion. The maximum average power is inversely proportional to $\Gamma$, 
@@ -500,3 +501,10 @@ $$
 For the $LC$ circuit shown in [Figure 1.10](#fig-1-10), suppose that the inductor has nonzero resistance, $R$. Write down the equation of motion for this system and find the relation between the friction term, $m \Gamma$, in the damped harmonic oscillator and the resistance, $R$, that completes the correspondence of [1.105](#eq-1-105). Suppose that the capacitors have capacitance, $C \approx 0.00667 \mu F$, the inductor has inductance, $L \approx 150 \mu H$ and the resistance, $R \approx 15 \Omega$. Solve the equation of motion and evaluate the constants that appear in your solution in units of seconds.
 
 ::::
+
+(check-02)=
+## Before you move on
+
+How would you infer relative damping from two resonance curves?
+
+Next · [3. Normal Modes](ch-03-normal-modes.md)

@@ -8,7 +8,7 @@ label: ch-12-polarization
 
 # 12. Polarization
 
-[Chapter checklist](#review-12-checklist) · [Problems](#review-12-problems)
+[Chapter checklist](#review-12-checklist) · [Problems](#review-12-problems) · [Before you move on](#check-12)
 
 ```{admonition} What distinguishes circular polarization from linear polarization?
 :class: dropdown qp-review qp-chapter
@@ -1308,3 +1308,10 @@ Suppose that a charge $Q$ is stationary at the origin until $t = 0$. From time $
 2. How does this compare with what you see in the animation PURCELL?
 
 ::::
+
+(check-12)=
+## Before you move on
+
+What phase difference produces circular polarization from two equal perpendicular components?
+
+Next · [13. Interference and Diffraction](ch-13-interference-and-diffraction.md)
