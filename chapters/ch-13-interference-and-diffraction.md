@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-13-interference-and-diffraction.pdf
+    title: Download chapter PDF
+    static: true
 title: "13. Interference and Diffraction"
 short_title: "Chapter 13. Interference and Diffraction"
 label: ch-13-interference-and-diffraction

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-09-the-boundary-at-infinity.pdf
+    title: Download chapter PDF
+    static: true
 title: "9. The Boundary at Infinity"
 short_title: "Chapter 9. The Boundary at Infinity"
 label: ch-09-the-boundary-at-infinity

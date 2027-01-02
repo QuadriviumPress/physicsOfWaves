@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-07-longitudinal-oscillations-and-sound.pdf
+    title: Download chapter PDF
+    static: true
 title: "7. Longitudinal Oscillations and Sound"
 short_title: "Chapter 7. Longitudinal Oscillations and Sound"
 label: ch-07-longitudinal-oscillations-and-sound

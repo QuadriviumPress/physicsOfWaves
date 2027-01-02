@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-04-symmetries.pdf
+    title: Download chapter PDF
+    static: true
 title: "4. Symmetries"
 short_title: "Chapter 4. Symmetries"
 label: ch-04-symmetries

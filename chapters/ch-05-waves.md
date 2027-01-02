@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-05-waves.pdf
+    title: Download chapter PDF
+    static: true
 title: "5. Waves"
 short_title: "Chapter 5. Waves"
 label: ch-05-waves

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-12-polarization.pdf
+    title: Download chapter PDF
+    static: true
 title: "12. Polarization"
 short_title: "Chapter 12. Polarization"
 label: ch-12-polarization

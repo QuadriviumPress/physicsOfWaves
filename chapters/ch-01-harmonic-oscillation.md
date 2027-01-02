@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-01-harmonic-oscillation.pdf
+    title: Download chapter PDF
+    static: true
 title: "1. Harmonic Oscillation"
 short_title: "Chapter 1. Harmonic Oscillation"
 label: ch-01-harmonic-oscillation

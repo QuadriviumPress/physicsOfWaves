@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-10-signals-and-fourier-analysis.pdf
+    title: Download chapter PDF
+    static: true
 title: "10. Signals and Fourier Analysis"
 short_title: "Chapter 10. Signals and Fourier Analysis"
 label: ch-10-signals-and-fourier-analysis

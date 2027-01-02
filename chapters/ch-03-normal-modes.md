@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-03-normal-modes.pdf
+    title: Download chapter PDF
+    static: true
 title: "3. Normal Modes"
 short_title: "Chapter 3. Normal Modes"
 label: ch-03-normal-modes

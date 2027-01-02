@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-14-shocks-and-wakes.pdf
+    title: Download chapter PDF
+    static: true
 title: "14. Shocks and Wakes"
 short_title: "Chapter 14. Shocks and Wakes"
 label: ch-14-shocks-and-wakes

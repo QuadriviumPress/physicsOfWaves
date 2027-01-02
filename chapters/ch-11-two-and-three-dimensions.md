@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-11-two-and-three-dimensions.pdf
+    title: Download chapter PDF
+    static: true
 title: "11. Two and Three Dimensions"
 short_title: "Chapter 11. Two and Three Dimensions"
 label: ch-11-two-and-three-dimensions

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-08-traveling-waves.pdf
+    title: Download chapter PDF
+    static: true
 title: "8. Traveling Waves"
 short_title: "Chapter 8. Traveling Waves"
 label: ch-08-traveling-waves

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-02-forced-oscillation-and-resonance.pdf
+    title: Download chapter PDF
+    static: true
 title: "2. Forced Oscillation and Resonance"
 short_title: "Chapter 2. Forced Oscillation and Resonance"
 label: ch-02-forced-oscillation-and-resonance
